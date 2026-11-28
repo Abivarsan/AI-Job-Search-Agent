@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T17:29:16.978807Z",
+    "generated_at": "2026-11-28T23:34:01.374699Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 588
+    "total_count": 591
   },
   "stats": {
-    "total_jobs": 588,
-    "evaluated_jobs": 588,
-    "high_matches": 588,
+    "total_jobs": 591,
+    "evaluated_jobs": 591,
+    "high_matches": 591,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -19,7 +19,7 @@
       "linkedin_posts": 105,
       "rooster_jobs": 18,
       "topjobs_lk": 84,
-      "xpress_jobs": 27
+      "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
   },
@@ -7948,6 +7948,116 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_356195",
+      "external_id": "356195",
+      "source": "xpress_jobs",
+      "title": "Sales Officer Real Estate One Realty Developers",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/356195/sales-officer-real-estate-one-realty-developers",
+      "description": "Vacancy on Xpress.jobs: Sales Officer Real Estate One Realty Developers. Apply directly at https://xpress.jobs/jobs/view/356195/sales-officer-real-estate-one-realty-developers.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T23:33:58.241990",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sales Officer Real Estate One Realty Developers",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sales Officer Real Estate One Realty Developers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_357206",
+      "external_id": "357206",
+      "source": "xpress_jobs",
+      "title": "Commi 123 Hot Kitchen Pastry Bakery Cake Department Ambuldeniya Java L",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/357206/commi-123-hot-kitchen-pastry-bakery-cake-department-ambuldeniya-java-lounge",
+      "description": "Vacancy on Xpress.jobs: Commi 123 Hot Kitchen Pastry Bakery Cake Department Ambuldeniya Java Lounge. Apply directly at https://xpress.jobs/jobs/view/357206/commi-123-hot-kitchen-pastry-bakery-cake-department-ambuldeniya-java-lounge.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T23:33:56.506172",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Commi 123 Hot Kitchen Pastry Bakery Cake Department Ambuldeniya Java L",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Commi 123 Hot Kitchen Pastry Bakery Cake Department Ambuldeniya Java L. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_357236",
+      "external_id": "357236",
+      "source": "xpress_jobs",
+      "title": "Sericenow Developer Hcl Technologies Lanka Private Limited",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/357236/sericenow-developer-hcl-technologies-lanka-private-limited",
+      "description": "Vacancy on Xpress.jobs: Sericenow Developer Hcl Technologies Lanka Private Limited. Apply directly at https://xpress.jobs/jobs/view/357236/sericenow-developer-hcl-technologies-lanka-private-limited.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T23:33:54.724461",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sericenow Developer Hcl Technologies Lanka Private Limited",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sericenow Developer Hcl Technologies Lanka Private Limited. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
