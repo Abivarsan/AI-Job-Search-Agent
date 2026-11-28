@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T07:28:34.901008Z",
+    "generated_at": "2026-11-28T17:29:16.978807Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 583
+    "total_count": 588
   },
   "stats": {
-    "total_jobs": 583,
-    "evaluated_jobs": 583,
-    "high_matches": 583,
+    "total_jobs": 588,
+    "evaluated_jobs": 588,
+    "high_matches": 588,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 107,
-      "linkedin_guest": 242,
+      "itpro_lk": 110,
+      "linkedin_guest": 244,
       "linkedin_posts": 105,
       "rooster_jobs": 18,
       "topjobs_lk": 84,
@@ -924,6 +924,157 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_14841",
+      "external_id": "14841",
+      "source": "itpro_lk",
+      "title": "Software Engineer (Associate / Mid-Level)",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/14841/software-engineer-associate-mid-level/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer (Associate / Mid-Level) at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T17:29:13.144429",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer (Associate / Mid-Level)",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer (Associate / Mid-Level). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15919",
+      "external_id": "15919",
+      "source": "itpro_lk",
+      "title": "Associate Software Engineer - Node.js / TypeScript",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15919/associate-software-engineer-nodejs-typescript-at-efutures/",
+      "description": "Software engineering opening on ITPro.lk: Associate Software Engineer - Node.js / TypeScript at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T17:29:11.218597",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer - Node.js / TypeScript",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Associate Software Engineer - Node.js / TypeScript. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495362615",
+      "external_id": "4495362615",
+      "source": "linkedin_guest",
+      "title": "Software Developement Intern - Remote",
+      "company": "Octick HR",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-developement-intern-remote-at-octick-hr-4495362615",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-11-28T17:29:03.671061",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Developement Intern - Remote",
+          "Company: Octick HR"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Octick HR for Software Developement Intern - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495396054",
+      "external_id": "4495396054",
+      "source": "linkedin_guest",
+      "title": "Software Intern",
+      "company": "InstalPay.lk",
+      "location": "Baduraliya, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-intern-at-instalpay-lk-4495396054",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "49 minutes ago",
+      "discovered_at": "2026-11-28T17:28:57.725690",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "Java",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Software Intern",
+          "Company: InstalPay.lk"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InstalPay.lk for Software Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -7797,6 +7948,42 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15924",
+      "external_id": "15924",
+      "source": "itpro_lk",
+      "title": "Java Full Stack Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15924/java-full-stack-developer-at-directfn/",
+      "description": "Software engineering opening on ITPro.lk: Java Full Stack Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-28T17:29:09.250711",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Java Full Stack Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Java Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
