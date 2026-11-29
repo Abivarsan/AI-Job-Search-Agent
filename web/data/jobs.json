@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T17:38:39.361026Z",
+    "generated_at": "2026-11-29T23:56:46.513653Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 594
+    "total_count": 595
   },
   "stats": {
-    "total_jobs": 594,
-    "evaluated_jobs": 594,
-    "high_matches": 594,
+    "total_jobs": 595,
+    "evaluated_jobs": 595,
+    "high_matches": 595,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 111,
       "linkedin_guest": 245,
-      "linkedin_posts": 106,
+      "linkedin_posts": 107,
       "rooster_jobs": 18,
       "topjobs_lk": 84,
       "xpress_jobs": 30
@@ -24,6 +24,45 @@
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "lipost_7532845595288461312",
+      "external_id": "7532845595288461312",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "Varhavix",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/mahidhar07_were-hiring-associate-software-engineer-activity-7532845595288461312-Hmh8",
+      "description": "📩 Apply / Contact Email: careers@varhavix.com\n🔗 Direct Link in Post: https://lnkd.in/g7KRskke\n👤 Posted by: Mahidhar A\n\n---\n🚀 We're Hiring: Associate Software Engineer \n\n📍 Remote (India) | Full-time | 1–2 yrs | Immediate joiners preferred\n🌎 US client | Partial overlap with US Central Time\n💼 The Role:\nBuild features for a live US CRM platform: workflows, approvals, role-based access, integrations, dashboards and data. You'll work across front end, back end and cloud.\n✅ Must-Haves:\n• Backend: Python / Node.js / TypeScript / C#\n• Frontend: React or similar\n• Strong SQL + REST APIs\n• Git, SDLC, Agile\n• Clean code, SOLID, refactoring\n• Cloud: AWS / Azure / GCP\n• Docker, CI/CD, NoSQL/Redis, message queues\n• Exposure to ETL/data tools and CRM/ERP products\n• GitHub or projects with real code\n🧠 You Are\nA fast learner, critical thinker and owner, with clear English communication.\n🎯 Why Join\nLive US product from day one • Mentorship • Fixed monthly pay • Long-term growth\n🔁 Process\nProfile review → 2 Technical rounds → Manager discussion → Client round → Offer\n🎓 B.E/B.Tech in CS/IT or equivalent experience with 1 - 2 years of experience\n\n📩 Apply: Send your resume, GitHub/portfolio and 2 lines on a project you're proud of to careers@varhavix.com\n\nFollow the NexusHub valut channel on WhatsApp: https://lnkd.in/g7KRskke",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-29",
+      "discovered_at": "2026-11-29T23:56:42.649872",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Varhavix"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Varhavix for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "lipost_7526495707449466880",
       "external_id": "7526495707449466880",
