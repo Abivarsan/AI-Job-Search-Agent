@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T06:59:30.121357Z",
+    "generated_at": "2026-11-29T17:38:39.361026Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 591
+    "total_count": 594
   },
   "stats": {
-    "total_jobs": 591,
-    "evaluated_jobs": 591,
-    "high_matches": 591,
+    "total_jobs": 594,
+    "evaluated_jobs": 594,
+    "high_matches": 594,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 110,
-      "linkedin_guest": 244,
-      "linkedin_posts": 105,
+      "itpro_lk": 111,
+      "linkedin_guest": 245,
+      "linkedin_posts": 106,
       "rooster_jobs": 18,
       "topjobs_lk": 84,
       "xpress_jobs": 30
@@ -7948,6 +7948,116 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15933",
+      "external_id": "15933",
+      "source": "itpro_lk",
+      "title": "Python Backend Developer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15933/python-backend-developer-intern-at-era-biz-solutions/",
+      "description": "Software engineering opening on ITPro.lk: Python Backend Developer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-11-29T17:38:35.368272",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Python Backend Developer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Python Backend Developer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7530983011329323009",
+      "external_id": "7530983011329323009",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Vadzim Plaksitski (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ru.linkedin.com/posts/vadimhenb_hiring-golang-sre-activity-7530983011329323009-TnSe",
+      "description": "👤 Posted by: Vadzim Plaksitski\n\n---\nИщу двух человек(удалённо) в работающий финтех-продукт. \nJunior / Middle Software Engineer — Go, продуктовые сценарии.\nLead / Senior SRE — Kubernetes, Terraform, AWS и др, надёжность платформы.\n\nЕсли мы уже пересекались по работе — это большой плюс. Маякни мне в личку  😉 \n#hiring #golang #sre #remote #fintech",
+      "experience_level": "Junior (1-2 Years)",
+      "posted_date": "2026-11-24",
+      "discovered_at": "2026-11-29T17:38:33.426673",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Vadzim Plaksitski (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Vadzim Plaksitski (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4494293061",
+      "external_id": "4494293061",
+      "source": "linkedin_guest",
+      "title": "AI Engineer (Applied Generative AI)",
+      "company": "Mind Plus",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-engineer-applied-generative-ai-at-mind-plus-4494293061",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-11-29T17:38:26.311568",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Engineer (Applied Generative AI)",
+          "Company: Mind Plus"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mind Plus for AI Engineer (Applied Generative AI). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
