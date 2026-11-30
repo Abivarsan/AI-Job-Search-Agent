@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T23:56:46.513653Z",
+    "generated_at": "2026-11-30T07:54:30.566647Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 595
+    "total_count": 601
   },
   "stats": {
-    "total_jobs": 595,
-    "evaluated_jobs": 595,
-    "high_matches": 595,
+    "total_jobs": 601,
+    "evaluated_jobs": 601,
+    "high_matches": 601,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 111,
-      "linkedin_guest": 245,
-      "linkedin_posts": 107,
+      "linkedin_guest": 248,
+      "linkedin_posts": 109,
       "rooster_jobs": 18,
-      "topjobs_lk": 84,
+      "topjobs_lk": 85,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
@@ -963,6 +963,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496310747",
+      "external_id": "4496310747",
+      "source": "linkedin_guest",
+      "title": "Java Engineers – Multiple Seniority Levels",
+      "company": "99x",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/java-engineers-%E2%80%93-multiple-seniority-levels-at-99x-4496310747",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-11-30T07:54:11.541286",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Java Engineers – Multiple Seniority Levels",
+          "Company: 99x"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at 99x for Java Engineers – Multiple Seniority Levels. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -7987,6 +8026,191 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001576816",
+      "external_id": "0001576816",
+      "source": "topjobs_lk",
+      "title": "Creative Designer & Web Developer",
+      "company": "Beauty Essentials.lk",
+      "location": "Sri Jayawardanepura, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001576816&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Beauty Essentials.lk. Location: Sri Jayawardanepura, Sri Lanka. Closing: Mon Dec 14 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Nov 30 2026",
+      "discovered_at": "2026-11-30T07:54:26.695470",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Creative Designer & Web Developer",
+          "Company: Beauty Essentials.lk"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Beauty Essentials.lk for Creative Designer & Web Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7532117109380829184",
+      "external_id": "7532117109380829184",
+      "source": "linkedin_posts",
+      "title": "Full-stack Developer",
+      "company": "Adamant.Pro",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ua.linkedin.com/posts/adamant-pro_вакансія-middle-fullstack-activity-7532117109380829184-pHMd",
+      "description": "👤 Posted by: Adamant.Pro\n\n---\n🛠 Шукаємо розробника, який хоче розвивати продукт, а не просто закривати задачі.\nAdamant.Pro — українська електромонтажна компанія, яка з 2016 року реалізує проєкти по всій Україні. Ми створюємо власну ERP-систему, яка працює з реальними фінансовими даними та взаємопов'язаними документами. Це не MVP, а робочий інструмент, яким щодня користується вся компанія.\n\nШукаємо Middle Full-stack Developer (Backend-oriented: PHP / Symfony + React / TypeScript).\n\n🔧 Над чим працюватимете:\n• модулі кошторисів, договорів, актів і оплат\n• повний цикл: структура БД, API, бізнес-логіка, інтерфейс, тести\n• фінансова логіка: суми, ПДВ, округлення, статуси\n• участь у проєктуванні архітектури\n\n✅ Що для нас важливо:\n• від 2 років комерційного досвіду з PHP\n• впевнене володіння Symfony та Doctrine ORM\n• React і TypeScript на практиці\n• PostgreSQL: структура БД, міграції, оптимізація\n• системне мислення та робота з AI-інструментами\n\n💼 Що пропонуємо:\n• $1 700–2 300\n• повністю віддалено, ПН–ПТ 9:00–18:00 (Київ)\n• один власний продукт без перемикання між клієнтами\n• невелику команду та реальний вплив на технічні рішення\n\n📩 Надсилайте резюме в особисті повідомлення або відгукуйтеся на вакансію. Давайте знайомитися!\n\n#вакансія #middle #fullstack #php #symfony #react #typescript #remote #hiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-27",
+      "discovered_at": "2026-11-30T07:54:24.760445",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-stack Developer",
+          "Company: Adamant.Pro"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Adamant.Pro for Full-stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7529338909508403200",
+      "external_id": "7529338909508403200",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Yendri Casado (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/yendricasado_senior-software-engineers-microsoft-is-hiring-activity-7529338909508403200-04IX",
+      "description": "👤 Posted by: Yendri Casado\n\n---\nSENIOR SOFTWARE ENGINEERS: Microsoft is hiring a Senior Software Engineer.\n\nRemote | United States | Full-time\n\nFrom a hiring perspective, show what happened after your code reached production. Highlight a system you owned, the technical tradeoffs you made, and how you handled reliability or performance issues. Where available, quantify the improvement in latency, throughput, recovery time, or infrastructure cost, and make your individual contribution clear.\n\nStart FREE with Journey to Hired. Complete your Career Snapshot and upload your resume for a personalized Founder Review and a role recommendation selected for your background and goals.\n\nI’m not the recruiter for this role. I share opportunities and practical hiring insights to help you make informed career decisions.\n\nWhat’s one engineering improvement you made that had a measurable impact in production?",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-20",
+      "discovered_at": "2026-11-30T07:54:22.785069",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Yendri Casado (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Yendri Casado (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495693855",
+      "external_id": "4495693855",
+      "source": "linkedin_guest",
+      "title": "Presales Engineer",
+      "company": "Afisol Private Limited",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/presales-engineer-at-afisol-private-limited-4495693855",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-11-30T07:54:16.863552",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Presales Engineer",
+          "Company: Afisol Private Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Afisol Private Limited for Presales Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495926018",
+      "external_id": "4495926018",
+      "source": "linkedin_guest",
+      "title": "Software Engineer Intern",
+      "company": "MBiz Software",
+      "location": "Nittambuwa, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-at-mbiz-software-4495926018",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "15 minutes ago",
+      "discovered_at": "2026-11-30T07:54:05.811420",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: MBiz Software"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at MBiz Software for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
