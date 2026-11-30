@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T07:54:30.566647Z",
+    "generated_at": "2026-11-30T22:19:07.860434Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 601
+    "total_count": 606
   },
   "stats": {
-    "total_jobs": 601,
-    "evaluated_jobs": 601,
-    "high_matches": 601,
+    "total_jobs": 606,
+    "evaluated_jobs": 606,
+    "high_matches": 606,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 111,
-      "linkedin_guest": 248,
+      "linkedin_guest": 250,
       "linkedin_posts": 109,
       "rooster_jobs": 18,
-      "topjobs_lk": 85,
+      "topjobs_lk": 88,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
@@ -8026,6 +8026,191 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001576947",
+      "external_id": "0001576947",
+      "source": "topjobs_lk",
+      "title": "Full Stack Engineer - Java & React",
+      "company": "Acentura Pvt Ltd",
+      "location": "Colombo 4, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=8&ac=0000000494&jc=0001576947&ec=0000000666&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Acentura Pvt Ltd. Location: Colombo 4, Sri Lanka. Closing: Mon Dec 14 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Nov 30 2026",
+      "discovered_at": "2026-11-30T22:19:04.338197",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Engineer - Java & React",
+          "Company: Acentura Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Acentura Pvt Ltd for Full Stack Engineer - Java & React. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001577020",
+      "external_id": "0001577020",
+      "source": "topjobs_lk",
+      "title": "Full Stack Software Engineer",
+      "company": "Aexis Medical Lanka (PVT) Ltd",
+      "location": "Colombo 3, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=6&ac=DEFZZZ&jc=0001577020&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Aexis Medical Lanka (PVT) Ltd. Location: Colombo 3, Sri Lanka. Closing: Mon Dec 14 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Nov 30 2026",
+      "discovered_at": "2026-11-30T22:19:02.390970",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Software Engineer",
+          "Company: Aexis Medical Lanka (PVT) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Aexis Medical Lanka (PVT) Ltd for Full Stack Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001577073",
+      "external_id": "0001577073",
+      "source": "topjobs_lk",
+      "title": "DevSecOps Engineer",
+      "company": "Utech Technologies (Pvt) Ltd",
+      "location": "Wattala (Wattala), Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=4&ac=DEFZZZ&jc=0001577073&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Utech Technologies (Pvt) Ltd. Location: Wattala (Wattala), Sri Lanka. Closing: Mon Dec 14 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Nov 30 2026",
+      "discovered_at": "2026-11-30T22:19:00.461823",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevSecOps Engineer",
+          "Company: Utech Technologies (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Utech Technologies (Pvt) Ltd for DevSecOps Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496329374",
+      "external_id": "4496329374",
+      "source": "linkedin_guest",
+      "title": "Security Engineer - Offensive Security (PT)",
+      "company": "Axonect",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/security-engineer-offensive-security-pt-at-axonect-4496329374",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-11-30T22:18:54.974917",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Security Engineer - Offensive Security (PT)",
+          "Company: Axonect"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Axonect for Security Engineer - Offensive Security (PT). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496346233",
+      "external_id": "4496346233",
+      "source": "linkedin_guest",
+      "title": "Observability Support Engineer - Trust & Intelligence",
+      "company": "IFS",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/observability-support-engineer-trust-intelligence-at-ifs-4496346233",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "10 hours ago",
+      "discovered_at": "2026-11-30T22:18:49.186603",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Observability Support Engineer - Trust & Intelligence",
+          "Company: IFS"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at IFS for Observability Support Engineer - Trust & Intelligence. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
