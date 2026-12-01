@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T22:19:07.860434Z",
+    "generated_at": "2026-12-01T15:43:17.248122Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 606
+    "total_count": 614
   },
   "stats": {
-    "total_jobs": 606,
-    "evaluated_jobs": 606,
-    "high_matches": 606,
+    "total_jobs": 614,
+    "evaluated_jobs": 614,
+    "high_matches": 614,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 111,
-      "linkedin_guest": 250,
+      "itpro_lk": 113,
+      "linkedin_guest": 254,
       "linkedin_posts": 109,
       "rooster_jobs": 18,
-      "topjobs_lk": 88,
+      "topjobs_lk": 90,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
@@ -963,6 +963,118 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15962",
+      "external_id": "15962",
+      "source": "itpro_lk",
+      "title": "Associate Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15962/associate-software-engineer-at-dreamx-tech/",
+      "description": "Software engineering opening on ITPro.lk: Associate Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-01T15:43:11.290765",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496706799",
+      "external_id": "4496706799",
+      "source": "linkedin_guest",
+      "title": "Software Engineer",
+      "company": "H2O.ai",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-at-h2o-ai-4496706799",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "4 hours ago",
+      "discovered_at": "2026-12-01T15:42:50.528582",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: H2O.ai"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at H2O.ai for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496285135",
+      "external_id": "4496285135",
+      "source": "linkedin_guest",
+      "title": "Associate Consultant - Azure App Services & DevOps",
+      "company": "HCLTech Sri Lanka",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-consultant-azure-app-services-devops-at-hcltech-sri-lanka-4496285135",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-01T15:42:43.826303",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Consultant - Azure App Services & DevOps",
+          "Company: HCLTech Sri Lanka"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at HCLTech Sri Lanka for Associate Consultant - Azure App Services & DevOps. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8026,6 +8138,189 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15960",
+      "external_id": "15960",
+      "source": "itpro_lk",
+      "title": "Software Engineer (C# .NET)",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15960/software-engineer-c-net-at-factn-software/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer (C# .NET) at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-01T15:43:13.182789",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer (C# .NET)",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer (C# .NET). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001577358",
+      "external_id": "0001577358",
+      "source": "topjobs_lk",
+      "title": "Data Engineer (1)",
+      "company": "Micronet Global Services (Pvt) Ltd",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=5&ac=0000000419&jc=0001577358&ec=0000000552&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Micronet Global Services (Pvt) Ltd. Location: Colombo, Sri Lanka. Closing: Tue Dec 15 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 01 2026",
+      "discovered_at": "2026-12-01T15:43:09.369170",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Data Engineer (1)",
+          "Company: Micronet Global Services (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Micronet Global Services (Pvt) Ltd for Data Engineer (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001577481",
+      "external_id": "0001577481",
+      "source": "topjobs_lk",
+      "title": "Automation Engineer",
+      "company": "Dijital Team",
+      "location": "All island, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=DEFZZZ&jc=0001577481&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Dijital Team. Location: All island, Sri Lanka. Closing: Tue Dec 15 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 01 2026",
+      "discovered_at": "2026-12-01T15:43:07.543442",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Automation Engineer",
+          "Company: Dijital Team"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Dijital Team for Automation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496267831",
+      "external_id": "4496267831",
+      "source": "linkedin_guest",
+      "title": "BI Data Engineer",
+      "company": "Nations Trust Bank PLC",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/bi-data-engineer-at-nations-trust-bank-plc-4496267831",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-01T15:43:01.795164",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: BI Data Engineer",
+          "Company: Nations Trust Bank PLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Nations Trust Bank PLC for BI Data Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496588877",
+      "external_id": "4496588877",
+      "source": "linkedin_guest",
+      "title": "Embedded Software Engineer - Java/Kotlin (Android)",
+      "company": "Inivos",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/embedded-software-engineer-java-kotlin-android-at-inivos-4496588877",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-01T15:42:56.138289",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Embedded Software Engineer - Java/Kotlin (Android)",
+          "Company: Inivos"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Inivos for Embedded Software Engineer - Java/Kotlin (Android). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
