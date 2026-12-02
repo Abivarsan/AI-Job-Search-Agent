@@ -1,29 +1,68 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T15:43:17.248122Z",
+    "generated_at": "2026-12-02T15:02:01.113619Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 614
+    "total_count": 626
   },
   "stats": {
-    "total_jobs": 614,
-    "evaluated_jobs": 614,
-    "high_matches": 614,
+    "total_jobs": 626,
+    "evaluated_jobs": 626,
+    "high_matches": 626,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 113,
-      "linkedin_guest": 254,
-      "linkedin_posts": 109,
-      "rooster_jobs": 18,
+      "itpro_lk": 117,
+      "linkedin_guest": 258,
+      "linkedin_posts": 112,
+      "rooster_jobs": 19,
       "topjobs_lk": 90,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "lipost_7531974086256648192",
+      "external_id": "7531974086256648192",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "Varhavix",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/priyarha_hiring-immediatejoiners-softwareengineer-share-7531974086256648192-7n8n",
+      "description": "📩 Apply / Contact Email: careers@varhavix.com\n👤 Posted by: Priyarha Chowdary\n\n---\n🚀 We're Hiring: Associate Software Engineer \n\n📍 Remote (India) | Full-time | 1–2 yrs | Immediate joiners preferred\n🌎 US client | Partial overlap with US Central Time\n💼 The Role:\nBuild features for a live US CRM platform: workflows, approvals, role-based access, integrations, dashboards and data. You'll work across front end, back end and cloud.\n✅ Must-Haves:\n• Backend: Python / Node.js / TypeScript / C#\n• Frontend: React or similar\n• Strong SQL + REST APIs\n• Git, SDLC, Agile\n• Clean code, SOLID, refactoring\n• Cloud: AWS / Azure / GCP\n• Docker, CI/CD, NoSQL/Redis, message queues\n• Exposure to ETL/data tools and CRM/ERP products\n• GitHub or projects with real code\n🧠 You Are\nA fast learner, critical thinker and owner, with clear English communication.\n🎯 Why Join\nLive US product from day one • Mentorship • Fixed monthly pay • Long-term growth\n🔁 Process\nProfile review → 2 Technical rounds → Manager discussion → Client round → Offer\n🎓 B.E/B.Tech in CS/IT or equivalent experience with 1 - 2 years of experience\n📩 Apply: Send your resume, GitHub/portfolio and 2 lines on a project you're proud of to careers@varhavix.com\n#hiring #immediatejoiners #softwareengineer #fullstack #remotejobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-27",
+      "discovered_at": "2026-12-02T15:01:46.628469",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Varhavix"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Varhavix for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "lipost_7532845595288461312",
       "external_id": "7532845595288461312",
@@ -963,6 +1002,118 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15972",
+      "external_id": "15972",
+      "source": "itpro_lk",
+      "title": "Associate Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15972/associate-software-engineer-at-oak-integrated-systems/",
+      "description": "Software engineering opening on ITPro.lk: Associate Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-02T15:01:54.190481",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533770515363295232",
+      "external_id": "7533770515363295232",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Md. Tanvir (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/mdtanvirsiam_hiring-remotejobs-fullstackdeveloper-activity-7533770515363295232-g7-H",
+      "description": "👤 Posted by: Md. Tanvir\n\n---\n🚀 We’re Hiring a Full Stack Developer (Remote)\n\nHey Creative Developers! 👋\nOur agency, Full Stack Website Developer, is growing, and we’re looking for a skilled, reliable Full Stack Developer to join our remote team for long-term collaboration.\n\nWe work with international founders and businesses to build real, impactful products from the ground up ranging from SaaS MVPs and marketplaces to custom CRMs and AI-powered web apps.\n\nInstead of a stiff corporate checklist, here’s what working with us actually looks like:\n\nWhat you’ll be doing:\n-Building complete, responsive web apps from start to finish\n-Crafting clean frontends and solid backend APIs\n-Designing databases and integrating payments (like Stripe) or AI workflows\n-Working directly with us to turn client ideas into smooth, fast, production-ready products\n\nThe tech stack we love:\nFrontend: React.js, Next.js, TypeScript, Tailwind CSS\nBackend: Node.js, Express.js, or NestJS\nDatabase & Cloud: PostgreSQL, MongoDB, Supabase/Firebase, AWS, Vercel\nNice to have: Experience with OpenAI/Claude APIs or automation tools like n8n\n\nWho we’re looking for:\n-You have real-world experience shipping full-stack projects (not just tutorials)\n-You care about clean code, good UI/UX, and performance\n-You communicate clearly, take ownership, and hit deadlines without needing to be micromanaged\n-You want a steady, long-term partnership rather than a quick one-off gig\n\nWhat’s in it for you:\n-Competitive fixed monthly pay (or flexible project-based setup)\n-100% remote work from wherever you're most productive\n-Consistent international projects with zero boring filler work\n-A supportive, builder-first environment where you can grow with us\n\nWe’re not looking for someone who just closes tickets we want a true builder who takes pride in their craft.\n\n📩 Sound like you? \nShoot me a DM with a quick intro, your GitHub or portfolio link, and 1–2 projects you’re really proud of. Let’s chat!\n\nKnow someone who might be a good fit? Feel free to share this post! 🙌\n\nMd. Tanvir \nFounder & CEO, \nFull Stack Website Developer\n\n#Hiring #RemoteJobs #FullStackDeveloper #WebDevelopment #ReactJS #NextJS #NodeJS #TypeScript #TechJobs #RemoteWork #SaaS #SoftwareDeveloper #WorkFromHome #RemoteOpportunities #DeveloperJobs #HiringNow",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-02",
+      "discovered_at": "2026-12-02T15:01:48.486914",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Md. Tanvir (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Md. Tanvir (LinkedIn Post) for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7532516657173319681",
+      "external_id": "7532516657173319681",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "GlobalRemoteHQ",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/globalremotehq_hirehawk-associatesoftwareengineer-softwareengineer-activity-7532516657173319681-I55g",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/e2fcb4hR\n👤 Posted by: GlobalRemoteHQ\n\n---\n📝 Associate Software Engineer (Remote) | United States\n📍 Remote(United States)\n💼 Full-Time\nHireHawk is hiring an Associate Software Engineer (Remote) to help turn internal tools and manual workflows into reliable software\n\nWhat you'll do\n✅ Shadow current Data Engineer during transition\n✅ Work with tech lead on real systems\n✅ Improve pipelines and software quality\n✅ Build maintainable internal tools\n✅ Apply testing debugging code-quality practices\n✅ Document processes and knowledge sharing\n\nWhat they're looking for\n✔ Bachelor's degree in Computer Science\n✔ Strong software engineering fundamentals\n✔ Demonstrated programming ability via projects\n✔ Able to understand existing code\n✔ Clear technical communication skills\n\nWhy join?\n⭐ Flexible unlimited paid time off\n⭐ Employer-paid healthcare and 401k\n⭐ Learn from Data Engineer and tech lead\n\n📩 Apply here:\nhttps://lnkd.in/e2fcb4hR\n\n#HireHawk #AssociateSoftwareEngineer #SoftwareEngineer #DataEngineer #Python #DataEngineering #RemoteJobs #USARemoteJobs #CanadaRemoteJobs #UKRemoteJobs #WorkFromHome #Hiring",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-11-28",
+      "discovered_at": "2026-12-02T15:01:44.768064",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: GlobalRemoteHQ"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at GlobalRemoteHQ for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8138,6 +8289,300 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "rooster_520221",
+      "external_id": "520221",
+      "source": "rooster_jobs",
+      "title": "QA Intern (Software Testing)",
+      "company": "Sri Lankan Company",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://rooster.jobs/jobs/520221",
+      "description": "Stepio.ai is an award-winning AI platform (Gold, Best AI Solution in Media, National AI Awards 2026) that turns product walkthroughs into narrated training videos, step-by-step guides and documentation in 100+ languages. We are a small, fast-moving team and are looking for a QA Intern to help us ship a reliable product to customers worldwide.\n\nWhat you will do:\n\n- Test the Stepio web app, Chrome extension and desktop app before each release\n\n- Write and run test cases for new features and regression testing\n\n- Check generated videos, voiceovers and guides across multiple languages\n\n- Report bugs clearly with steps, screenshots and recordings in Jira\n\n- Verify fixes and work closely with the developers and founder\n\nWhat we are looking for:\n\n- Undergraduate or recent graduate in IT, Computer Science or Software Engineering\n\n- Basic understanding of software testing concepts and the SDLC\n\n- Strong attention to detail and clear written English\n\n- Curious, self-driven and comfortable working remotely\n\n- Bonus: knowledge of other languages, API testing (Postman) or automation (Playwright, Selenium)\n\nWhat you get:\n\n- Hands-on experience testing a real AI product used by global customers\n\n- Mentorship from a tech lead with 20 years of software experience\n\n- Fully remote work from anywhere in Sri Lanka\n\n- Service letter on completion, with a chance of a permanent role",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-02T15:01:57.980018",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Intern (Software Testing)",
+          "Company: Sri Lankan Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Company for QA Intern (Software Testing). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15965",
+      "external_id": "15965",
+      "source": "itpro_lk",
+      "title": "Full Stack Developer (TypeScript / Next.js), AI-assisted",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/15965/full-stack-developer-typescript-nextjs-ai-assisted-at-bc-outrageous-entertainment/",
+      "description": "Software engineering opening on ITPro.lk: Full Stack Developer (TypeScript / Next.js), AI-assisted at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-02T15:01:56.044507",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer (TypeScript / Next.js), AI-assisted",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full Stack Developer (TypeScript / Next.js), AI-assisted. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15973",
+      "external_id": "15973",
+      "source": "itpro_lk",
+      "title": "Intern Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15973/intern-software-engineer-at-oak-integrated-systems/",
+      "description": "Software engineering opening on ITPro.lk: Intern Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-02T15:01:52.326889",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15976",
+      "external_id": "15976",
+      "source": "itpro_lk",
+      "title": "Executive - Full Stack Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15976/executive-full-stack-developer-at-port-city-bpo/",
+      "description": "Software engineering opening on ITPro.lk: Executive - Full Stack Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-02T15:01:50.465260",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Executive - Full Stack Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Executive - Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495175588",
+      "external_id": "4495175588",
+      "source": "linkedin_guest",
+      "title": "Solutions Engineer",
+      "company": "Envoy Ortus",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/solutions-engineer-at-envoy-ortus-4495175588",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "4 hours ago",
+      "discovered_at": "2026-12-02T15:01:38.813740",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Solutions Engineer",
+          "Company: Envoy Ortus"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Envoy Ortus for Solutions Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497023150",
+      "external_id": "4497023150",
+      "source": "linkedin_guest",
+      "title": "Full Stack Developer (.NET & Bot Framework) - Remote Work | REF#311767",
+      "company": "BairesDev",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "workplace_type": "Remote",
+      "apply_url": "https://br.linkedin.com/jobs/view/full-stack-developer-net-bot-framework-remote-work-ref%23311767-at-bairesdev-4497023150",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "21 hours ago",
+      "discovered_at": "2026-12-02T15:01:33.251181",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer (.NET & Bot Framework) - Remote Work | REF#311767",
+          "Company: BairesDev"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at BairesDev for Full Stack Developer (.NET & Bot Framework) - Remote Work | REF#311767. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4472441728",
+      "external_id": "4472441728",
+      "source": "linkedin_guest",
+      "title": "C++ Engineer",
+      "company": "SME Careers",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/c%2B%2B-engineer-at-sme-careers-4472441728",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "22 hours ago",
+      "discovered_at": "2026-12-02T15:01:28.056978",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: C++ Engineer",
+          "Company: SME Careers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SME Careers for C++ Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495125961",
+      "external_id": "4495125961",
+      "source": "linkedin_guest",
+      "title": "Forward deployed engineer - M&A group",
+      "company": "IFS",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/forward-deployed-engineer-m-a-group-at-ifs-4495125961",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "10 hours ago",
+      "discovered_at": "2026-12-02T15:01:21.900055",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Forward deployed engineer - M&A group",
+          "Company: IFS"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at IFS for Forward deployed engineer - M&A group. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
