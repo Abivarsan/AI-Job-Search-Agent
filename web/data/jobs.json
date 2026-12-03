@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T15:02:01.113619Z",
+    "generated_at": "2026-12-03T19:28:12.423761Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 626
+    "total_count": 635
   },
   "stats": {
-    "total_jobs": 626,
-    "evaluated_jobs": 626,
-    "high_matches": 626,
+    "total_jobs": 635,
+    "evaluated_jobs": 635,
+    "high_matches": 635,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 117,
-      "linkedin_guest": 258,
+      "itpro_lk": 120,
+      "linkedin_guest": 260,
       "linkedin_posts": 112,
       "rooster_jobs": 19,
-      "topjobs_lk": 90,
+      "topjobs_lk": 94,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
@@ -1002,6 +1002,81 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15985",
+      "external_id": "15985",
+      "source": "itpro_lk",
+      "title": "Associate Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15985/associate-software-engineer-at-surecore-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Associate Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-03T19:28:09.018146",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497175152",
+      "external_id": "4497175152",
+      "source": "linkedin_guest",
+      "title": "Full Stack Software Engineer (AI-First)",
+      "company": "Recruitable",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-software-engineer-ai-first-at-recruitable-4497175152",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-03T19:27:50.564099",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net",
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Full Stack Software Engineer (AI-First)",
+          "Company: Recruitable"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Recruitable for Full Stack Software Engineer (AI-First). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8289,6 +8364,264 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15989",
+      "external_id": "15989",
+      "source": "itpro_lk",
+      "title": "React JS/Next JS Developer Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/15989/react-jsnext-js-developer-internship-at-app360-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: React JS/Next JS Developer Internship at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-03T19:28:06.974359",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: React JS/Next JS Developer Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for React JS/Next JS Developer Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15990",
+      "external_id": "15990",
+      "source": "itpro_lk",
+      "title": "Software Engineer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/15990/software-engineer-intern-at-the-astryd-labs/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-03T19:28:04.871376",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001578131",
+      "external_id": "0001578131",
+      "source": "topjobs_lk",
+      "title": "Web Developer",
+      "company": "Snow Soft (Pvt) Ltd",
+      "location": "Ja-Ela, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=23&ac=DEFZZZ&jc=0001578131&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Snow Soft (Pvt) Ltd. Location: Ja-Ela, Sri Lanka. Closing: Wed Dec 16 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Wed Dec 02 2026",
+      "discovered_at": "2026-12-03T19:28:02.792257",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Web Developer",
+          "Company: Snow Soft (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Snow Soft (Pvt) Ltd for Web Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001578448",
+      "external_id": "0001578448",
+      "source": "topjobs_lk",
+      "title": "Forward Deployed Engineer (FDE)",
+      "company": "Veracity Managed Services (Pvt) Ltd",
+      "location": "Colombo 1, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=7&ac=DEFZZZ&jc=0001578448&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Veracity Managed Services (Pvt) Ltd. Location: Colombo 1, Sri Lanka. Closing: Thu Dec 17 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 03 2026",
+      "discovered_at": "2026-12-03T19:28:00.720587",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Forward Deployed Engineer (FDE)",
+          "Company: Veracity Managed Services (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Veracity Managed Services (Pvt) Ltd for Forward Deployed Engineer (FDE). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001578478",
+      "external_id": "0001578478",
+      "source": "topjobs_lk",
+      "title": "Flutter Developer",
+      "company": "Fortunaglobal (Pvt) Limited",
+      "location": "Colombo 3, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=5&ac=DEFZZZ&jc=0001578478&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Fortunaglobal (Pvt) Limited. Location: Colombo 3, Sri Lanka. Closing: Thu Dec 17 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 03 2026",
+      "discovered_at": "2026-12-03T19:27:58.650113",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Flutter Developer",
+          "Company: Fortunaglobal (Pvt) Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Fortunaglobal (Pvt) Limited for Flutter Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001578545",
+      "external_id": "0001578545",
+      "source": "topjobs_lk",
+      "title": "Software Engineer",
+      "company": "Shimon Softhouse (Pvt) Ltd",
+      "location": "Colombo 9, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=1&ac=DEFZZZ&jc=0001578545&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Shimon Softhouse (Pvt) Ltd. Location: Colombo 9, Sri Lanka. Closing: Thu Dec 17 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 03 2026",
+      "discovered_at": "2026-12-03T19:27:56.585488",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Shimon Softhouse (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Shimon Softhouse (Pvt) Ltd for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497132802",
+      "external_id": "4497132802",
+      "source": "linkedin_guest",
+      "title": "Software Engineer",
+      "company": "Thomson Reuters",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-at-thomson-reuters-4497132802",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-03T19:27:44.301605",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Thomson Reuters"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Thomson Reuters for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
