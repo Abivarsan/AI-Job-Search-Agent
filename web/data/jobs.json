@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T19:28:12.423761Z",
+    "generated_at": "2026-12-04T10:36:25.938630Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 635
+    "total_count": 640
   },
   "stats": {
-    "total_jobs": 635,
-    "evaluated_jobs": 635,
-    "high_matches": 635,
+    "total_jobs": 640,
+    "evaluated_jobs": 640,
+    "high_matches": 640,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 120,
-      "linkedin_guest": 260,
-      "linkedin_posts": 112,
+      "linkedin_guest": 264,
+      "linkedin_posts": 113,
       "rooster_jobs": 19,
       "topjobs_lk": 94,
       "xpress_jobs": 30
@@ -24,6 +24,45 @@
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "lipost_7532845592495099905",
+      "external_id": "7532845592495099905",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "Varhavix",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/mahidhar07_were-hiring-associate-software-engineer-share-7532845592495099905-YrpU",
+      "description": "📩 Apply / Contact Email: careers@varhavix.com\n🔗 Direct Link in Post: https://lnkd.in/g7KRskke\n👤 Posted by: Mahidhar A\n\n---\n🚀 We're Hiring: Associate Software Engineer \n\n📍 Remote (India) | Full-time | 1–2 yrs | Immediate joiners preferred\n🌎 US client | Partial overlap with US Central Time\n💼 The Role:\nBuild features for a live US CRM platform: workflows, approvals, role-based access, integrations, dashboards and data. You'll work across front end, back end and cloud.\n✅ Must-Haves:\n• Backend: Python / Node.js / TypeScript / C#\n• Frontend: React or similar\n• Strong SQL + REST APIs\n• Git, SDLC, Agile\n• Clean code, SOLID, refactoring\n• Cloud: AWS / Azure / GCP\n• Docker, CI/CD, NoSQL/Redis, message queues\n• Exposure to ETL/data tools and CRM/ERP products\n• GitHub or projects with real code\n🧠 You Are\nA fast learner, critical thinker and owner, with clear English communication.\n🎯 Why Join\nLive US product from day one • Mentorship • Fixed monthly pay • Long-term growth\n🔁 Process\nProfile review → 2 Technical rounds → Manager discussion → Client round → Offer\n🎓 B.E/B.Tech in CS/IT or equivalent experience with 1 - 2 years of experience\n\n📩 Apply: Send your resume, GitHub/portfolio and 2 lines on a project you're proud of to careers@varhavix.com\n\nFollow the NexusHub valut channel on WhatsApp: https://lnkd.in/g7KRskke",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-29",
+      "discovered_at": "2026-12-04T10:36:22.436491",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Varhavix"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Varhavix for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "lipost_7531974086256648192",
       "external_id": "7531974086256648192",
@@ -1002,6 +1041,46 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498296794",
+      "external_id": "4498296794",
+      "source": "linkedin_guest",
+      "title": "Technical Leads - Full Stack",
+      "company": "InTalent Asia",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/technical-leads-full-stack-at-intalent-asia-4498296794",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-04T10:36:10.604478",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Technical Leads - Full Stack",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Technical Leads - Full Stack. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8364,6 +8443,115 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497388092",
+      "external_id": "4497388092",
+      "source": "linkedin_guest",
+      "title": "Data Engineer",
+      "company": "Talent Studio",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/data-engineer-at-talent-studio-4497388092",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-04T10:36:16.306469",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Data Engineer",
+          "Company: Talent Studio"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Talent Studio for Data Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4495776309",
+      "external_id": "4495776309",
+      "source": "linkedin_guest",
+      "title": "Data Engineer - 4 months Contract",
+      "company": "CuSolid",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/data-engineer-4-months-contract-at-cusolid-4495776309",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-04T10:36:05.462571",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Data Engineer - 4 months Contract",
+          "Company: CuSolid"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at CuSolid for Data Engineer - 4 months Contract. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498289261",
+      "external_id": "4498289261",
+      "source": "linkedin_guest",
+      "title": "Machine Learning Engineer - Data & Analytics",
+      "company": "Matific",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/machine-learning-engineer-data-analytics-at-matific-4498289261",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-04T10:35:59.738601",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Machine Learning Engineer - Data & Analytics",
+          "Company: Matific"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Matific for Machine Learning Engineer - Data & Analytics. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
