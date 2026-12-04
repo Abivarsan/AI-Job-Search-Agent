@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T10:36:25.938630Z",
+    "generated_at": "2026-12-04T20:40:28.791703Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 640
+    "total_count": 646
   },
   "stats": {
-    "total_jobs": 640,
-    "evaluated_jobs": 640,
-    "high_matches": 640,
+    "total_jobs": 646,
+    "evaluated_jobs": 646,
+    "high_matches": 646,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 120,
-      "linkedin_guest": 264,
-      "linkedin_posts": 113,
+      "itpro_lk": 121,
+      "linkedin_guest": 267,
+      "linkedin_posts": 114,
       "rooster_jobs": 19,
-      "topjobs_lk": 94,
+      "topjobs_lk": 95,
       "xpress_jobs": 30
     },
     "min_match_score_threshold": 70
@@ -1041,6 +1041,82 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001579070",
+      "external_id": "0001579070",
+      "source": "topjobs_lk",
+      "title": "Associate Full-Stack Software Developer",
+      "company": "eHathcare Solutions Pvt Ltd",
+      "location": "Colombo 8, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=6&ac=DEFZZZ&jc=0001579070&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: eHathcare Solutions Pvt Ltd. Location: Colombo 8, Sri Lanka. Closing: Fri Dec 18 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Fri Dec 04 2026",
+      "discovered_at": "2026-12-04T20:40:23.529283",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Full-Stack Software Developer",
+          "Company: eHathcare Solutions Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at eHathcare Solutions Pvt Ltd for Associate Full-Stack Software Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534536620126134272",
+      "external_id": "7534536620126134272",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Full Stack",
+      "company": "InTalent Asia",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/intalentasialk_intalentasia-softwareengineer-fullstackdeveloper-activity-7534536620126134272-__8k",
+      "description": "📩 Apply / Contact Email: cv@intalent.asia\n🔗 Direct Link in Post: https://lnkd.in/gKXD5WBm\n👤 Posted by: InTalent Asia\n\n---\n🚀 We’re Hiring | Software Engineer – Full Stack\n\n📍 Location: Sri Lanka\n💻 Industry: Software\n💼 Employment Type: Contract\n\nAre you a passionate Full Stack Developer ready to build innovative enterprise applications? An exciting opportunity awaits to work with modern technologies, develop scalable solutions, and contribute to high-quality software delivery.\n\nRole Overview\n\nDesign, develop, and maintain enterprise applications using Java, Spring Boot, ReactJS, and modern database technologies while supporting cloud integration, performance optimization, and Agile development.\n\nKey Responsibilities\n• Design, develop, test, and maintain full-stack enterprise applications.\n• Build scalable backend services using Java and Spring Boot.\n• Develop secure and reliable RESTful APIs.\n• Create responsive frontend applications using ReactJS.\n• Integrate frontend systems with backend services.\n• Design and optimize relational and NoSQL databases.\n• Perform code reviews, testing, troubleshooting, and performance improvements.\n• Support Agile delivery, DevOps practices, and CI/CD processes.\n\nCandidate Profile\n• Bachelor's Degree in Computer Science, Software Engineering, IT, or equivalent.\n• Minimum 1–2 years of experience developing production-grade enterprise applications.\n• Strong knowledge of Java, Spring Boot, RESTful APIs, and ReactJS.\n• Understanding of synchronous and asynchronous programming.\n• Experience with frontend state management and side-effect handling.\n• Knowledge of SQL/NoSQL databases, data modelling, and query optimization.\n• Familiarity with Agile, Git, DevOps, CI/CD, and software testing.\n• Exposure to AWS or other cloud platforms will be advantageous.\n• Strong analytical, communication, and problem-solving skills.\n\n📩 Ready to take the next step in your career?\n\nApply through our career portal:\n👉 https://lnkd.in/gKXD5WBm\n\nOr send your CV to cv@intalent.asia\n📌 Email Subject: Software Engineer – Full Stack - W346XWW9\n\n#InTalentAsia #SoftwareEngineer #FullStackDeveloper #JavaSpringBoot #ReactJS",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-04T20:40:21.698573",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Full Stack",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Software Engineer Full Stack. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8443,6 +8519,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_15994",
+      "external_id": "15994",
+      "source": "itpro_lk",
+      "title": "Full-Stack Developer (AI)",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/15994/full-stack-developer-ai-at-tilli/",
+      "description": "Software engineering opening on ITPro.lk: Full-Stack Developer (AI) at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-04T20:40:25.366537",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Developer (AI)",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full-Stack Developer (AI). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498515794",
+      "external_id": "4498515794",
+      "source": "linkedin_guest",
+      "title": "Business Intelligence Engineer",
+      "company": "InTalent Asia",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/business-intelligence-engineer-at-intalent-asia-4498515794",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "9 hours ago",
+      "discovered_at": "2026-12-04T20:40:15.763693",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Business Intelligence Engineer",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Business Intelligence Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497526514",
+      "external_id": "4497526514",
+      "source": "linkedin_guest",
+      "title": "Software QA Engineer",
+      "company": "DevUpLink",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-qa-engineer-at-devuplink-4497526514",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-04T20:40:10.458978",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software QA Engineer",
+          "Company: DevUpLink"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DevUpLink for Software QA Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497534009",
+      "external_id": "4497534009",
+      "source": "linkedin_guest",
+      "title": "Cybersecurity Detection Engineer",
+      "company": "Hatton National Bank PLC",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/cybersecurity-detection-engineer-at-hatton-national-bank-plc-4497534009",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-04T20:40:04.670735",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Cybersecurity Detection Engineer",
+          "Company: Hatton National Bank PLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Hatton National Bank PLC for Cybersecurity Detection Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
