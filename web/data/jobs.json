@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T02:51:26.441840Z",
+    "generated_at": "2026-12-05T11:44:27.062236Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 649
+    "total_count": 651
   },
   "stats": {
-    "total_jobs": 649,
-    "evaluated_jobs": 649,
-    "high_matches": 649,
+    "total_jobs": 651,
+    "evaluated_jobs": 651,
+    "high_matches": 651,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 121,
-      "linkedin_guest": 267,
+      "itpro_lk": 122,
+      "linkedin_guest": 268,
       "linkedin_posts": 117,
       "rooster_jobs": 19,
       "topjobs_lk": 95,
@@ -1041,6 +1041,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497725397",
+      "external_id": "4497725397",
+      "source": "linkedin_guest",
+      "title": "Quality Assurance Test Engineer",
+      "company": "DevUpLink",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/quality-assurance-test-engineer-at-devuplink-4497725397",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-05T11:44:17.653361",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net",
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Quality Assurance Test Engineer",
+          "Company: DevUpLink"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DevUpLink for Quality Assurance Test Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8557,6 +8595,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16003",
+      "external_id": "16003",
+      "source": "itpro_lk",
+      "title": "Intern Software Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16003/intern-software-developer-at-innovatica-system-solutions/",
+      "description": "Software engineering opening on ITPro.lk: Intern Software Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-05T11:44:23.821509",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Software Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern Software Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
