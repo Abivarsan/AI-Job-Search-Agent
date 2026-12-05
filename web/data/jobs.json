@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T20:40:28.791703Z",
+    "generated_at": "2026-12-05T02:51:26.441840Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 646
+    "total_count": 649
   },
   "stats": {
-    "total_jobs": 646,
-    "evaluated_jobs": 646,
-    "high_matches": 646,
+    "total_jobs": 649,
+    "evaluated_jobs": 649,
+    "high_matches": 649,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 121,
       "linkedin_guest": 267,
-      "linkedin_posts": 114,
+      "linkedin_posts": 117,
       "rooster_jobs": 19,
       "topjobs_lk": 95,
       "xpress_jobs": 30
@@ -1041,6 +1041,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7532528338481967104",
+      "external_id": "7532528338481967104",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Ankit Kumar (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/meankitkumar_hiring-remotejobs-contractjobs-activity-7532528338481967104-f-I2",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/d_FHqevu\n👤 Posted by: Ankit Kumar\n\n---\n📢 We're Hiring! | Software Engineer\n📍 Remote | 💰 Pay discussed during screening | 💼 Freelance | 🌍 Remote Worldwide - hiring in United States, Europe, Australia, South Asia, United Kingdom, Canada, India & more\n\nAbout the role\nHelp assess and improve AI systems through software engineering tasks. Shape better code reasoning while working on projects lasting about one month, with possible extensions.\n\nWhat you'll do\n✅ Designing solutions for software engineering and algorithmic challenges.\n✅ Writing step-by-step explanations for data structures, APIs, debugging, and code quality.\n✅ Reviewing AI-generated answers for accuracy, sound design, and practical value.\n✅ Collaborating with researchers on code generation and real-world development workflows.\n\nWhat you'll need\n✅ Four or more years as a software developer, engineer, or programmer.\n✅ A background in computer science, software engineering, or a related field.\n✅ Strong command of Python, Java, JavaScript, C++, or Go, plus data structures and system design.\n✅ Experience with Git and REST APIs, agile methods, and clear English documentation.\n\n👉 Apply here: https://lnkd.in/d_FHqevu\n\n#Hiring #RemoteJobs #ContractJobs #SoftwareEngineering #AITraining",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-28",
+      "discovered_at": "2026-12-05T02:51:22.868090",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Ankit Kumar (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ankit Kumar (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8519,6 +8557,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534540158038114304",
+      "external_id": "7534540158038114304",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Intern",
+      "company": "Change8",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/hiring-softwareengineer-internship-share-7534540158038114304-f7sk",
+      "description": "📩 Apply / Contact Email: forte@change8.co.uk\n👤 Posted by: Change8\n\n---\nWe're hiring: Software Engineer Intern 🚀\nChange8 is looking for a Software Engineer Intern to join us.\n📍 100% remote\n 🇱🇰 Sri Lanka only\nIf you're starting your career in software engineering and want to learn in a real working environment, we'd love to hear from you.\nSend your CV to forte@change8.co.uk\nKnow someone who'd be a great fit? Please share this post with them.\n#Hiring #SoftwareEngineer #Internship #SriLanka #RemoteJobs #IFS #Change8",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-05T02:51:21.011714",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Change8"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Change8 for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534180459954724864",
+      "external_id": "7534180459954724864",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Intern",
+      "company": "Astrydlabs",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/jalitha-tharindu_theastrydlabs-urgenthiring-wearehiring-share-7534180459954724864-JDd8",
+      "description": "📩 Apply / Contact Email: careers@astrydlabs.com\n🔗 Direct Link in Post: https://www.astrydlabs.com\n👤 Posted by: Jalitha Tharindu\n\n---\n🚨 URGENT HIRING | SOFTWARE ENGINEER INTERN\n\nReady to turn your coding skills into real-world experience? 💻\n\nTHE ASTRYD LABS is looking for a passionate and motivated individual to join our growing team as a Software Engineer Intern!\n\nThis is an exciting opportunity to work on real-world projects, collaborate with a talented team, gain valuable industry experience, and take the next step in your software engineering career.\n\n📍 Location: Colombo, Sri Lanka\n\n📩 How to Apply:\nSend your updated CV to:  \ncareers@astrydlabs.com\n\n📌 Email Subject: Software Engineer Intern\n\n🌐 Website: https://www.astrydlabs.com\n\n⚡ This is an urgent vacancy! Interested candidates are encouraged to apply as soon as possible.\n\nKnow someone who would be a great fit? Share this opportunity with them!\nBuild your skills. Work on real solutions. Grow with us.\n#TheAstrydLabs #UrgentHiring #WeAreHiring #SoftwareEngineering #SoftwareEngineerIntern #InternshipOpportunity #TechCareers #SriLankaJobs #ITJobs #ColomboJobs #FreshGraduates #CareerOpportunities",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-03",
+      "discovered_at": "2026-12-05T02:51:18.537404",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Astrydlabs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Astrydlabs for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
