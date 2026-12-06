@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T02:13:58.811970Z",
+    "generated_at": "2026-12-06T11:41:45.571644Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 652
+    "total_count": 657
   },
   "stats": {
-    "total_jobs": 652,
-    "evaluated_jobs": 652,
-    "high_matches": 652,
+    "total_jobs": 657,
+    "evaluated_jobs": 657,
+    "high_matches": 657,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 123,
-      "linkedin_guest": 268,
-      "linkedin_posts": 117,
+      "linkedin_guest": 270,
+      "linkedin_posts": 120,
       "rooster_jobs": 19,
       "topjobs_lk": 95,
       "xpress_jobs": 30
@@ -24,6 +24,44 @@
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "li_4497785233",
+      "external_id": "4497785233",
+      "source": "linkedin_guest",
+      "title": "Associate Software Engineer",
+      "company": "Nexentra",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-software-engineer-at-nexentra-4497785233",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-06T11:41:27.099579",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Nexentra"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Nexentra for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "lipost_7532845592495099905",
       "external_id": "7532845592495099905",
@@ -1041,6 +1079,121 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7531302895800160257",
+      "external_id": "7531302895800160257",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "Iqra Baig (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/iqra-baig-b986941a3_hiringnow-hiring-softwareengineer-activity-7531302895800160257-J2ah",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/dMEgymxQ\n👤 Posted by: Iqra Baig\n\n---\n🚀 #HiringNow: Hiring an Associate Software Engineer – Agentic Development | 🌍 Remote\n\nWant to start your career building AI-powered products that solve real small business problems, with mentorship from experienced technologists?\n\nKey Responsibilities:\n-Work on products that address real small business challenges, starting with the problem, not the technology.\n-Develop, test and deploy features across frontend, backend, APIs, databases and cloud infrastructure.\n-Integrate LLMs, build intelligent workflows, and train or fine-tune models where it adds value.\n-Own features from idea to production, write clean code and take part in code reviews.\n-Contribute to architectural decisions and write clear documentation.\n-Collaborate with teammates, stakeholders and sometimes customers, explaining technical ideas in plain language.\n\nKey Requirements:\n-Recent graduate or final-year student in Computer Science or a related field.\n-Solid grasp of data structures, algorithms, operating systems, networking and databases.\n-Self-driven, with strong time management and accountability in a remote setting.\n-Deep curiosity shown through side projects, experiments or open-source work.\n-Strong written and spoken communication.\n-An entrepreneurial, owner mindset and strong integrity.\n\nNice to Have:\n-Familiarity with a modern web framework (React, Next.js, Django, FastAPI, Node.js).\n-Exposure to AWS, GCP or Azure.\n-Experience with Python and/or TypeScript.\n-Personal projects, open-source contributions or hackathons.\n-Interest or coursework in AI/ML, NLP or data engineering.\n\nHow We Work & Why Join Us:\n-Competitive USD pay.\n-A structured learning path with mentorship.\n-Real product work from day one, no bench time.\n-Exposure to AI/ML, full-stack, cloud, DevOps and product thinking.\n-A remote-first culture that values output, ownership and trust.\n-A path to senior technologist, tech lead or product engineer as WebLife scales.\n\n📩 Apply here: https://lnkd.in/dMEgymxQ\n\n#Hiring #SoftwareEngineer #GraduateJobs #AI #AgenticAI #RemoteJobs #Hackathons",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-25",
+      "discovered_at": "2026-12-06T11:41:41.926718",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Iqra Baig (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Iqra Baig (LinkedIn Post) for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7531695049110081538",
+      "external_id": "7531695049110081538",
+      "source": "linkedin_posts",
+      "title": "Software Engineer (Remote)",
+      "company": "Uziel Santiago (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/uziel-mai-santiago_hiring-softwareengineer-remotejobs-activity-7531695049110081538-ZEsc",
+      "description": "👤 Posted by: Uziel Santiago\n\n---\n🚀 We're Hiring: Software Engineer (Remote)\nWe're looking for an experienced and reliable Software Engineer to join our team and collaborate on software development and AI-related projects.\nRequirements:\n- 4+ years of professional software engineering experience.\n- Strong proficiency in Python, JavaScript, and TypeScript.\n- Hands-on experience with PostgreSQL and database management.\n- Practical experience developing AI Agents and RAG (Retrieval-Augmented Generation) applications.\n- Strong English communication skills, both written and spoken.\n- Strong problem-solving skills and the ability to work independently.\n- Comfortable collaborating with a remote engineering team.\nWhat You'll Do:\n- Develop and maintain software applications.\n- Build and integrate APIs, backend services, and databases.\n- Work on AI agents, RAG systems, and automation solutions.\n- Debug, optimize, and improve existing code.\n- Communicate regularly and collaborate on technical projects.\n💰 Compensation: $2,000–$3,000 per month, depending on your responsibilities and availability.\n🌎 Work Location: 100% Remote\n📩 Interested?\nPlease send me a DM with your resume, GitHub profile (if available), relevant experience, and availability.\nLooking forward to connecting with skilled engineers!\n#Hiring #SoftwareEngineer #RemoteJobs #Python #JavaScript #TypeScript #PostgreSQL #AIAgents #RAG #GenerativeAI",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-26",
+      "discovered_at": "2026-12-06T11:41:38.253964",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer (Remote)",
+          "Company: Uziel Santiago (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Uziel Santiago (LinkedIn Post) for Software Engineer (Remote). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4497732992",
+      "external_id": "4497732992",
+      "source": "linkedin_guest",
+      "title": "Software Engineer (Intern)",
+      "company": "CODARA (PVT) LTD",
+      "location": "Kegalle District, Sabaragamuwa Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-at-codara-pvt-ltd-4497732992",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-06T11:41:33.027362",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Javascript",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer (Intern)",
+          "Company: CODARA (PVT) LTD"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at CODARA (PVT) LTD for Software Engineer (Intern). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8595,6 +8748,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533895208082616320",
+      "external_id": "7533895208082616320",
+      "source": "linkedin_posts",
+      "title": "Software Engineer - Backend (remote contract)",
+      "company": "Ahmed Amer (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/ahmed-amer-94510687_software-engineer-backend-apply-on-job-activity-7533895208082616320-vTHl",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/e8F9qA5s\n👤 Posted by: Ahmed Amer\n\n---\nmicro1 is hiring: Software Engineer - Backend (remote, contract)\n💰 $50–$100/hr, paid per approved task\n⏰ Contractor, about 15 hours a week — typical time listed is 5 hours per task for trainers and 1.5 hours for reviewers — 100 openings\n🌍 Fully remote\n📅 Closes Jan 10, 2027\n🛠 Build challenging coding tasks from real repositories that test frontier AI models — subtle bugs, non-trivial features, refactoring and performance work — with a reproducible environment, deterministic verifiers and a reference solution\n✅ Significant hands-on expertise in at least one of Python3, Java, Rust, Go, C++ or TypeScript, plus a deep understanding of algorithms, data structures and software engineering principles. Previous AI experience is not required\nApply: https://lnkd.in/e8F9qA5s\n#RemoteJobs #Hiring #Backend #SoftwareEngineering #ContractJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-02",
+      "discovered_at": "2026-12-06T11:41:40.002419",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer - Backend (remote contract)",
+          "Company: Ahmed Amer (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ahmed Amer (LinkedIn Post) for Software Engineer - Backend (remote contract). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
