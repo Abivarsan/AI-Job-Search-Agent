@@ -1,4 +1,4 @@
-# Ignore backend Python files so Vercel serves the static web dashboard directly
+# Ignore backend Python files and non-web assets so Vercel serves the static web dashboard directly
 main.py
 scheduler.py
 pipeline.py
@@ -10,3 +10,7 @@ extractors/
 filters/
 notifiers/
 requirements.txt
+screenshots/
+.github/
+README.md
+DEPLOYMENT.md

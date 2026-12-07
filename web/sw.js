@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'job-agent-v4';
+﻿const CACHE_NAME = 'job-agent-v5';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -50,7 +50,7 @@ self.addEventListener('fetch', (event) => {
         return caches.match(event.request).then((cachedResponse) => {
           if (cachedResponse) return cachedResponse;
           if (event.request.headers.get('accept').includes('text/html')) {
-            return caches.match('/index.html');
+            return caches.match('./index.html');
           }
         });
       })

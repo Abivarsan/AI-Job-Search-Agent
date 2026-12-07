@@ -12,11 +12,9 @@ concurrency:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
-  # 1. Multi-Portal Scraping, AI Evaluation, and Dataset Sync
+  # Multi-Portal Scraping, AI Evaluation, and Dataset Sync for Vercel
   sweep:
     runs-on: ubuntu-latest
     steps:
@@ -64,15 +62,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add web/data/jobs.json
-          git diff --staged --quiet || (git commit -m "chore: update web dashboard job listings [skip ci]" && git push origin HEAD)
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: 'web'
+          git diff --staged --quiet || (git commit -m "chore: update web dashboard job listings" && git push origin HEAD)
 
       - name: Upload Database Backup Artifact
         uses: actions/upload-artifact@v4
@@ -81,15 +71,3 @@ jobs:
           name: jobs-database-backup
           path: jobs.db
           retention-days: 90
-
-  # 2. Dedicated GitHub Pages Deployment Job
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: sweep
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
