@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T02:25:28.639935Z",
+    "generated_at": "2026-12-07T13:02:57.555676Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 668
+    "total_count": 678
   },
   "stats": {
-    "total_jobs": 668,
-    "evaluated_jobs": 668,
-    "high_matches": 668,
+    "total_jobs": 678,
+    "evaluated_jobs": 678,
+    "high_matches": 678,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 123,
-      "linkedin_guest": 271,
+      "linkedin_guest": 277,
       "linkedin_posts": 122,
-      "rooster_jobs": 19,
-      "topjobs_lk": 96,
+      "rooster_jobs": 20,
+      "topjobs_lk": 99,
       "xpress_jobs": 37
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,42 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498072395",
+      "external_id": "4498072395",
+      "source": "linkedin_guest",
+      "title": "Associate Consultant - Azure Kubernetes",
+      "company": "HCLTech Sri Lanka",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-consultant-azure-kubernetes-at-hcltech-sri-lanka-4498072395",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-07T13:02:32.181216",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Consultant - Azure Kubernetes",
+          "Company: HCLTech Sri Lanka"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at HCLTech Sri Lanka for Associate Consultant - Azure Kubernetes. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8863,6 +8899,334 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "rooster_520192",
+      "external_id": "520192",
+      "source": "rooster_jobs",
+      "title": "Software Engineer",
+      "company": "Sri Lankan Company",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://rooster.jobs/jobs/520192",
+      "description": "The MJF Group is a vertically integrated business with a strong foundation in the tea industry, spanning tea growing, manufacturing, branding, and marketing. As home to the world-renowned Dilmah brand, the Group has established itself as a leading international player with a diversified portfolio that extends beyond tea into hospitality, leisure, and other dynamic business sectors. Guided by a commitment to quality, authenticity, and purpose, the Group continues to expand its global presence across multiple industries. We now invite applications from dynamic and high-calibre professionals to join Sri Lanka’s leading international brand for the following position.\n\n## Tea is our heritage. The future is yours to shape.\n\nDilmah began with one man's belief that business should serve people and nature. That belief took a family-owned Ceylon tea brand from the garden to the world. Now, we're looking for a small group of exceptional graduates to help write the next chapter.\n\nDilmah Next is our initiative to bring fresh thinking into a purpose-led business. You'll work across tea, cinnamon, beverage innovation, global markets and sustainability. Over 18 months, you'll rotate through key departments and be mentored by senior leaders. You'll also lead a live innovation project directly with the leadership team.\n\n## YOU WILL:\n\n- Rotate through Brand & Marketing, International Sales, Tea Production & Quality, F&B, Innovation, Plantations, and Sustainability & Conservation.\n- Bring new ideas for products, consumer engagement, digital innovation and ways of working, and put them to the test.\n- Lead a Dilmah Next project from initial insight to a recommendation ready for a board-level decision.\n\n## WHAT WE LOOK FOR\n\n- A graduate with a First or Upper Second Class degree (or equivalent) from a leading university, completed within the last two years.\n- Someone curious, analytical, creative and solution-oriented, who questions how things are done and suggests better ways of doing them.\n- A confident communicator in English, with proficiency in Sinhala or Tamil considered an advantage.\n- Comfortable working with data, digital tools and AI.\n- Driven by purpose, with a genuine commitment to quality, ethics and the natural world.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-07T13:02:53.858102",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Sri Lankan Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Company for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001579414",
+      "external_id": "0001579414",
+      "source": "topjobs_lk",
+      "title": "Digital Transformation Engineer",
+      "company": "Sri Lanka Insurance Corporation Life Ltd",
+      "location": "Colombo 2, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=6&ac=DEFZZZ&jc=0001579414&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Sri Lanka Insurance Corporation Life Ltd. Location: Colombo 2, Sri Lanka. Closing: Mon Dec 14 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 07 2026",
+      "discovered_at": "2026-12-07T13:02:52.022368",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Digital Transformation Engineer",
+          "Company: Sri Lanka Insurance Corporation Life Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lanka Insurance Corporation Life Ltd for Digital Transformation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001579415",
+      "external_id": "0001579415",
+      "source": "topjobs_lk",
+      "title": "QA Automation Engineer (Contract)",
+      "company": "Intrepid Travel",
+      "location": "Colombo 4, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=5&ac=DEFZZZ&jc=0001579415&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Intrepid Travel. Location: Colombo 4, Sri Lanka. Closing: Mon Dec 21 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 07 2026",
+      "discovered_at": "2026-12-07T13:02:50.243506",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Automation Engineer (Contract)",
+          "Company: Intrepid Travel"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Intrepid Travel for QA Automation Engineer (Contract). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001579572",
+      "external_id": "0001579572",
+      "source": "topjobs_lk",
+      "title": "QA Automation Engineer",
+      "company": "Intrepid Travel",
+      "location": "Colombo 4, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001579572&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Intrepid Travel. Location: Colombo 4, Sri Lanka. Closing: Mon Dec 21 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 07 2026",
+      "discovered_at": "2026-12-07T13:02:48.422750",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Automation Engineer",
+          "Company: Intrepid Travel"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Intrepid Travel for QA Automation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499233042",
+      "external_id": "4499233042",
+      "source": "linkedin_guest",
+      "title": "QA Automation Engineer, Sri Lanka",
+      "company": "Intrepid Travel",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/qa-automation-engineer-sri-lanka-at-intrepid-travel-4499233042",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-07T13:02:43.048540",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Automation Engineer, Sri Lanka",
+          "Company: Intrepid Travel"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Intrepid Travel for QA Automation Engineer, Sri Lanka. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499225226",
+      "external_id": "4499225226",
+      "source": "linkedin_guest",
+      "title": "QA Automation Engineer (Contract), Sri Lanka",
+      "company": "Intrepid Travel",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/qa-automation-engineer-contract-sri-lanka-at-intrepid-travel-4499225226",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-07T13:02:38.098370",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Automation Engineer (Contract), Sri Lanka",
+          "Company: Intrepid Travel"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Intrepid Travel for QA Automation Engineer (Contract), Sri Lanka. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498066781",
+      "external_id": "4498066781",
+      "source": "linkedin_guest",
+      "title": "Unity Developer",
+      "company": "Envision Studio Pvt Ltd",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/unity-developer-at-envision-studio-pvt-ltd-4498066781",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-07T13:02:26.408968",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "Git"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Unity Developer",
+          "Company: Envision Studio Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Envision Studio Pvt Ltd for Unity Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498035904",
+      "external_id": "4498035904",
+      "source": "linkedin_guest",
+      "title": "Machine Learning Engineer",
+      "company": "IronOne",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/machine-learning-engineer-at-ironone-4498035904",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-07T13:02:20.596229",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Machine Learning Engineer",
+          "Company: IronOne"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at IronOne for Machine Learning Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498078305",
+      "external_id": "4498078305",
+      "source": "linkedin_guest",
+      "title": "Software Engineer - Frontend (React.js / Next.js)",
+      "company": "Lassana Group of Companies",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-frontend-react-js-next-js-at-lassana-group-of-companies-4498078305",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-07T13:02:14.903201",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer - Frontend (React.js / Next.js)",
+          "Company: Lassana Group of Companies"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Lassana Group of Companies for Software Engineer - Frontend (React.js / Next.js). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
