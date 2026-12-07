@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T20:18:42.555123Z",
+    "generated_at": "2026-12-07T02:25:28.639935Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 664
+    "total_count": 668
   },
   "stats": {
-    "total_jobs": 664,
-    "evaluated_jobs": 664,
-    "high_matches": 664,
+    "total_jobs": 668,
+    "evaluated_jobs": 668,
+    "high_matches": 668,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 123,
-      "linkedin_guest": 270,
-      "linkedin_posts": 120,
+      "linkedin_guest": 271,
+      "linkedin_posts": 122,
       "rooster_jobs": 19,
-      "topjobs_lk": 95,
+      "topjobs_lk": 96,
       "xpress_jobs": 37
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,84 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534599306192822272",
+      "external_id": "7534599306192822272",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Converger",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://it.linkedin.com/posts/linda-pagni-68bbb15b_hiring-seniordeveloper-fullstackdeveloper-activity-7534599306192822272-9JgZ",
+      "description": "📩 Apply / Contact Email: l.pagni@converger.it\n👤 Posted by: Linda Pagni\n\n---\n🚀 Converger S.p.A. cerca un/a SENIOR FULL STACK DEVELOPER | 🏠 100% Remote\n\nConverger è una società di consulenza ICT con sede a Roma. Per un progetto presso una società cliente di primario livello cerchiamo Senior Full Stack Developer per la realizzazione di soluzioni applicative enterprise, nel rispetto degli standard tecnologici, architetturali e di sicurezza del cliente.\n\n🔹 Di cosa ti occuperai\nSviluppo degli artefatti a partire dalle specifiche funzionali e gestione delle fasi di sviluppo e deploy.\n\n🔹 Competenze richieste\n✔️ Java, TypeScript, Spring Boot, Angular\n✔️ OpenShift / Kubernetes / Docker, Apache HTTP Server / JBoss / WildFly, Kafka\n✔️ IBM BAMOE / Red Hat Process Automation Manager\n✔️ Oracle DB, SQL Server, MongoDB\n✔️ API REST, WS SOAP, BPMN 2.0, architetture a microservizi\n✔️ CI/CD (Jenkins, GitLab CI), Azure DevOps, Git, JUnit\n✔️ Italiano fluente, buona conoscenza dell'inglese\n\n🔹 Nice to have\n➕ .NET, PL/SQL, T-SQL\n➕ IBM Process Mining, Power BI, AI Prompt Engineering\n\n💼 Cosa offriamo\n🏠 Full remote\n💶 Rate: fino a 300 €/giorno, in base all'esperienza e al profilo o ral equivalente\n\n📩 Come candidarti\nInvia il CV con autorizzazione al trattamento dei dati personali (GDPR – Reg. UE 2016/679) a l.pagni@converger.it, oggetto: \"Senior Full Stack Developer\".\n\nL'annuncio è rivolto a candidati di entrambi i sessi (L. 903/77 e D.Lgs. 198/2006). \n\nConverger è certificata UNI/PdR 125:2022 sulla parità di genere.\n\n#Hiring #SeniorDeveloper #FullStackDeveloper #Java #Angular #SpringBoot #Kafka #BAMOE #OpenShift #RemoteWork #LavoroIT #Converger",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-07T02:25:21.654387",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net",
+          "Java",
+          "Spring Boot",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Converger"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Converger for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498994940",
+      "external_id": "4498994940",
+      "source": "linkedin_guest",
+      "title": "Artificial Intelligence Engineer",
+      "company": "SunnySide Recruitment",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/artificial-intelligence-engineer-at-sunnyside-recruitment-4498994940",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-07T02:25:15.653112",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Artificial Intelligence Engineer",
+          "Company: SunnySide Recruitment"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SunnySide Recruitment for Artificial Intelligence Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8785,6 +8863,79 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001579271",
+      "external_id": "0001579271",
+      "source": "topjobs_lk",
+      "title": "System Engineer - Uga Resorts (1)",
+      "company": "Uga Resorts",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=9&ac=0000000439&jc=0001579271&ec=0000000581&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Uga Resorts. Location: Colombo, Sri Lanka. Closing: Sun Dec 20 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Sun Dec 06 2026",
+      "discovered_at": "2026-12-07T02:25:25.259729",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: System Engineer - Uga Resorts (1)",
+          "Company: Uga Resorts"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Uga Resorts for System Engineer - Uga Resorts (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7532815779545706496",
+      "external_id": "7532815779545706496",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Jiwar1st",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ae.linkedin.com/posts/ahmed-almleaky_وظيفة-شاغرة-مطور-فل-ستاك-full-stack-developer-activity-7532815779545706496-wTyb",
+      "description": "📩 Apply / Contact Email: hr@jiwar1st.com\n👤 Posted by: Ahmed Almleaky\n\n---\nشاغر وظيفي: مطوّر Full Stack\nجوار الأولى العقارية | عن بُعد | دوام كامل\n\nJob Vacancy: Full Stack Developer\nJiwar Aloula Real Estate | Remote | Full-Time\nSwipe the document for full details\n\nللتقديم | To apply: hr@jiwar1st.com\n\n#وظائف_شاغرة #وظائف_تقنية #FullStackDeveloper #React #Hiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-29",
+      "discovered_at": "2026-12-07T02:25:23.452666",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Jiwar1st"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Jiwar1st for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
