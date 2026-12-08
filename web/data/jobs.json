@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T04:12:29.925954Z",
+    "generated_at": "2026-12-08T18:03:02.605460Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 682
+    "total_count": 691
   },
   "stats": {
-    "total_jobs": 682,
-    "evaluated_jobs": 682,
-    "high_matches": 682,
+    "total_jobs": 691,
+    "evaluated_jobs": 691,
+    "high_matches": 691,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 123,
-      "linkedin_guest": 279,
+      "itpro_lk": 128,
+      "linkedin_guest": 282,
       "linkedin_posts": 123,
       "rooster_jobs": 20,
-      "topjobs_lk": 100,
+      "topjobs_lk": 101,
       "xpress_jobs": 37
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,82 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580058",
+      "external_id": "0001580058",
+      "source": "topjobs_lk",
+      "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
+      "company": "KOMODO Development Pvt Ltd",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=6&ac=DEFZZZ&jc=0001580058&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: KOMODO Development Pvt Ltd. Location: Colombo, Sri Lanka. Closing: Tue Dec 22 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 08 2026",
+      "discovered_at": "2026-12-08T18:02:49.351717",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
+          "Company: KOMODO Development Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at KOMODO Development Pvt Ltd for Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499013056",
+      "external_id": "4499013056",
+      "source": "linkedin_guest",
+      "title": "Software Engineer Intern",
+      "company": "ORVA IT",
+      "location": "Kurunegala, North Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-at-orva-it-4499013056",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-08T18:02:37.659255",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: ORVA IT"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at ORVA IT for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -8975,6 +9051,264 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16029",
+      "external_id": "16029",
+      "source": "itpro_lk",
+      "title": "Software Engineer - Java / .NET",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16029/software-engineer-java-net-at-vitalhub-innovations-lab/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer - Java / .NET at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-08T18:02:59.120560",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net",
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Software Engineer - Java / .NET",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer - Java / .NET. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16032",
+      "external_id": "16032",
+      "source": "itpro_lk",
+      "title": "Full-Stack Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16032/full-stack-software-engineer-at-aexis-medical-lanka-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Full-Stack Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-08T18:02:57.202631",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full-Stack Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16037",
+      "external_id": "16037",
+      "source": "itpro_lk",
+      "title": "Software Development Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16037/software-development-internship-at-code-plus-technology/",
+      "description": "Software engineering opening on ITPro.lk: Software Development Internship at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-08T18:02:55.268580",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Development Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Development Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16039",
+      "external_id": "16039",
+      "source": "itpro_lk",
+      "title": "Intern Fullstack Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16039/intern-fullstack-developer-at-prologics-it-solutions/",
+      "description": "Software engineering opening on ITPro.lk: Intern Fullstack Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-08T18:02:53.306927",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Fullstack Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern Fullstack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16041",
+      "external_id": "16041",
+      "source": "itpro_lk",
+      "title": "Software Engineer Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16041/software-engineer-internship-at-codecrafters/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer Internship at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-08T18:02:51.290341",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498677543",
+      "external_id": "4498677543",
+      "source": "linkedin_guest",
+      "title": "DevOps Engineer",
+      "company": "Dijital Team",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devops-engineer-at-dijital-team-4498677543",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-08T18:02:43.566390",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevOps Engineer",
+          "Company: Dijital Team"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Dijital Team for DevOps Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499818626",
+      "external_id": "4499818626",
+      "source": "linkedin_guest",
+      "title": "Salesforce Developer – Experience Cloud",
+      "company": "Hello Better",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/salesforce-developer-%E2%80%93-experience-cloud-at-hello-better-4499818626",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "10 hours ago",
+      "discovered_at": "2026-12-08T18:02:31.594005",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Salesforce Developer – Experience Cloud",
+          "Company: Hello Better"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Hello Better for Salesforce Developer – Experience Cloud. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
