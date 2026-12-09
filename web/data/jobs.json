@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T05:29:54.137997Z",
+    "generated_at": "2026-12-09T20:32:48.868068Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 698
+    "total_count": 706
   },
   "stats": {
-    "total_jobs": 698,
-    "evaluated_jobs": 698,
-    "high_matches": 698,
+    "total_jobs": 706,
+    "evaluated_jobs": 706,
+    "high_matches": 706,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 128,
-      "linkedin_guest": 285,
-      "linkedin_posts": 127,
+      "itpro_lk": 129,
+      "linkedin_guest": 289,
+      "linkedin_posts": 129,
       "rooster_jobs": 20,
-      "topjobs_lk": 101,
+      "topjobs_lk": 102,
       "xpress_jobs": 37
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,123 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533035007091658752",
+      "external_id": "7533035007091658752",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Frontwalker",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/sekaranoja_hiring-techjobs-srilankajobs-share-7533035007091658752-k7mI",
+      "description": "📩 Apply / Contact Email: anoja.sekar@frontwalker.com\n👤 Posted by: Sekar Anoja\n\n---\n🚀 WE ARE HIRING | MULTIPLE IT OPPORTUNITIES | COLOMBO, SRI LANKA! Frontwalker Sri Lanka\nWe are expanding our talent network and looking for passionate, skilled professionals to join exciting technology projects!\n\nCurrent Openings\n 🔸 QE / SQE Engineer – 2–5 years of experience\nSelenium | Java\n 🔸 Senior / Engineer – Data  2–5 years of experience\nETL | Python | Tableau\n 🔸 Software Engineer / Senior Software Engineer – Java - 2–4 years of experience\nJava | Microservices | Spring Boot\n 🔸 Software Engineer / Senior Software Engineer – Full Stack - 2–4 years of experience\nJavaScript | Node.js | React\n 🔸 Project Manager\nJira | Agile Methodologies\n 🔸 DevOps Engineer / SRE - 2–3 years of experience \nLinux | AWS | SLI/SLO | Troubleshooting\n 🔸 Associate Tech Lead (ATL) - 6 years of experience\nJava | Spring Boot | Microservices\n\n📍 Location: Colombo, Sri Lanka\nShare your updated CV with anoja.sekar@frontwalker.com or simply drop me a DM.\n🤝 If you know someone who would be a great fit for any of these opportunities, please tag them in the comments or share this post within your network.\n\nLet's connect great talent with great opportunities!\nShabnam Nalawangsa| Samidi Amarasinghe| Kapil Jayalakshman\n\n#Hiring #TechJobs #SriLankaJobs #ITJobs #ColomboJobs #SoftwareEngineering #QualityEngineering #DataEngineering #JavaDeveloper #FullStackDeveloper #ProjectManagement #DevOps #SRE #CareerOpportunities #WeAreHiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-30",
+      "discovered_at": "2026-12-09T20:32:41.931456",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Frontwalker"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Frontwalker for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499314441",
+      "external_id": "4499314441",
+      "source": "linkedin_guest",
+      "title": "Support Engineer - L2",
+      "company": "LOLC Technologies",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/support-engineer-l2-at-lolc-technologies-4499314441",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-09T20:32:29.435010",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Javascript",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Support Engineer - L2",
+          "Company: LOLC Technologies"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at LOLC Technologies for Support Engineer - L2. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499374473",
+      "external_id": "4499374473",
+      "source": "linkedin_guest",
+      "title": "Associate Engineer - Application Security",
+      "company": "MillenniumIT ESP",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-engineer-application-security-at-millenniumit-esp-4499374473",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-09T20:32:24.406741",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Engineer - Application Security",
+          "Company: MillenniumIT ESP"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at MillenniumIT ESP for Associate Engineer - Application Security. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9205,6 +9322,190 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16058",
+      "external_id": "16058",
+      "source": "itpro_lk",
+      "title": "Software Engineer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16058/software-engineer-intern-at-optimize-solutions/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer Intern at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-09T20:32:45.479456",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580260",
+      "external_id": "0001580260",
+      "source": "topjobs_lk",
+      "title": "IT Helpdesk Engineer  (20)",
+      "company": "Micronet Global Services (Pvt) Ltd",
+      "location": "Kollupitiya, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=9&ac=0000000419&jc=0001580260&ec=0000000552&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Micronet Global Services (Pvt) Ltd. Location: Kollupitiya, Sri Lanka. Closing: Wed Dec 16 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Wed Dec 09 2026",
+      "discovered_at": "2026-12-09T20:32:43.664745",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: IT Helpdesk Engineer  (20)",
+          "Company: Micronet Global Services (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Micronet Global Services (Pvt) Ltd for IT Helpdesk Engineer  (20). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7535725759643066368",
+      "external_id": "7535725759643066368",
+      "source": "linkedin_posts",
+      "title": "We re hiring Full-Stack Software Engineers",
+      "company": "Aexis Medical Lanka (Pvt) Ltd",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/aexis-medical-lanka-pvt-ltd_hiring-softwareengineer-fullstackdeveloper-activity-7535725759643066368-0Bla",
+      "description": "📩 Apply / Contact Email: recruitment.srilanka@aexis-medical.com\n🔗 Direct Link in Post: https://lnkd.in/dYJdffmr\n👤 Posted by: Aexis Medical Lanka (Pvt) Ltd\n\n---\nWe're hiring! Full-Stack Software Engineers\n\nAexis Medical Lanka is looking for talented and motivated Full-Stack Software Engineers to join our growing team in Sri Lanka.\n\nWe're looking for candidates with: \n✅ 2+ years of full-stack development experience\n✅ Experience with Angular, Java, Spring Boot and Node.js\n✅ Knowledge of REST APIs and relational databases\n✅ A passion for building high-quality software\n\n⭐ Experience with cloud technologies and microservices is a plus!\n\nJoin a collaborative team developing innovative software solutions for the healthcare sector.\n\n📩 Apply directly today: recruitment.srilanka@aexis-medical.com\n🌐 View the full job description: https://lnkd.in/dYJdffmr\n\n#Hiring #SoftwareEngineer #FullStackDeveloper #SriLankaJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-07",
+      "discovered_at": "2026-12-09T20:32:40.189146",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: We re hiring Full-Stack Software Engineers",
+          "Company: Aexis Medical Lanka (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Aexis Medical Lanka (Pvt) Ltd for We re hiring Full-Stack Software Engineers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499332987",
+      "external_id": "4499332987",
+      "source": "linkedin_guest",
+      "title": "Trainee Security Engineer",
+      "company": "hSenid Mobile Solutions (Pvt) Ltd",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/trainee-security-engineer-at-hsenid-mobile-solutions-pvt-ltd-4499332987",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-09T20:32:35.220954",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Trainee Security Engineer",
+          "Company: hSenid Mobile Solutions (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at hSenid Mobile Solutions (Pvt) Ltd for Trainee Security Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4500272038",
+      "external_id": "4500272038",
+      "source": "linkedin_guest",
+      "title": "Test Software Engineer (m/f/d)",
+      "company": "Variosystems",
+      "location": "Badalgama, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/test-software-engineer-m-f-d-at-variosystems-4500272038",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "9 hours ago",
+      "discovered_at": "2026-12-09T20:32:18.805342",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Test Software Engineer (m/f/d)",
+          "Company: Variosystems"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Variosystems for Test Software Engineer (m/f/d). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
