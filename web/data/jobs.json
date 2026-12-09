@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T18:03:02.605460Z",
+    "generated_at": "2026-12-09T05:29:54.137997Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 691
+    "total_count": 698
   },
   "stats": {
-    "total_jobs": 691,
-    "evaluated_jobs": 691,
-    "high_matches": 691,
+    "total_jobs": 698,
+    "evaluated_jobs": 698,
+    "high_matches": 698,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 128,
-      "linkedin_guest": 282,
-      "linkedin_posts": 123,
+      "linkedin_guest": 285,
+      "linkedin_posts": 127,
       "rooster_jobs": 20,
       "topjobs_lk": 101,
       "xpress_jobs": 37
@@ -1079,6 +1079,160 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7535767216911249408",
+      "external_id": "7535767216911249408",
+      "source": "linkedin_posts",
+      "title": "NET Developer",
+      "company": "Matías Jacob (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://es.linkedin.com/posts/mati-jacob_mid-level-angular-and-net-developer-activity-7535767216911249408-KN4z",
+      "description": "👤 Posted by: Matías Jacob\n\n---\n[CLOSED]\n🚀 ¡Estamos contratando! Mid-Level Angular/.NET Developer | Remote (LATAM ONLY)\n\nEn Ewents estamos buscando un/a Mid-Level Full-Stack Developer para trabajar en la modernización de aplicaciones de próxima generación para una compañía global de tecnología de audio y video.\n[CLOSED]\n💰 Rate: USD 23–28/hr (negociable)\n🌎 Modalidad: Remote (LATAM ONLY)\n💻 Full-time contractor — 40 hs/semana\n📅 Duración: 12 meses, con posibilidad de extensión\n🗣️ Inglés: B2/C1 (requerido)\n⏰ Horarios flexibles\n\n🎯 Must-have:\n▪️ Experiencia sólida con C#/.NET y Angular en producción.\n▪️ Node.js y actualización de dependencias.\n▪️ Electron para aplicaciones desktop/híbridas.\n▪️ Git, GitFlow y buenas prácticas de desarrollo.\n▪️ Troubleshooting full-stack y metodologías Agile.\n\n➕ Nice-to-have:\n▪️ Web components y monorepos.\n▪️ Jira / Atlassian.\n▪️ Experiencia integrando funcionalidades basadas en IA.\n\n¿Te interesa sumarte al equipo?\n\nConsultá la descripción completa y postulate directamente desde nuestra plataforma:\n\n👉 [CLOSED]\n\n#Hiring #Angular #DotNet #CSharp #NodeJS #Electron #FullStackDeveloper #RemoteWork #LATAM #Ewents",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-07",
+      "discovered_at": "2026-12-09T05:29:50.446906",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "Git"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: NET Developer",
+          "Company: Matías Jacob (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Matías Jacob (LinkedIn Post) for NET Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7535661020124565506",
+      "external_id": "7535661020124565506",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Qbtor Solutions | Software Development Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/hiring-fullstackdeveloper-remotejobs-share-7535661020124565506-LM2A",
+      "description": "📩 Apply / Contact Email: hr.himel.qbtor@gmail.com\n👤 Posted by: Qbtor Solutions | Software Development Company\n\n---\nWE'RE HIRING – FULL STACK DEVELOPER\n\nRemote Opportunity | Internship (3 months)\nQbtor Solutions | Software Development Company is looking for a passionate Full Stack Developer who is excited about building AI-powered products from frontend to backend.\nIf you love full-stack development, exploring AI technologies, and turning innovative ideas into real-world applications, this opportunity is for you!\n\nPosition: Full Stack Developer\nLocation: 100% Remote\nCompensation: Unpaid\n\nKey Skills & Requirements:\nReact.js / Next.js, JavaScript / TypeScript & Tailwind CSS\nNode.js (Express), Nestjs\nMongoDB, PostgreSQL or MySQL\nREST APIs, JWT / OAuth & WebSockets\nGit & Github\n\nWhat We Offer:\n100% remote work opportunity\nTraining and professional development certificate\nReal-world projects and ownership\n\nHow to Apply: \nSend your updated CV and portfolio to:\nhr.himel.qbtor@gmail.com\nEmail Subject: Application for Full Stack Developer – [Your Name]\n\nWe're looking for people who build, experiment, solve problems, and aren't afraid to explore what's next in AI.\nApply today and build tomorrow with Qbtor!\n#Hiring #FullStackDeveloper #RemoteJobs #NextJS #ReactJS #NodeJS #TechJobs",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-07",
+      "discovered_at": "2026-12-09T05:29:48.670485",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Qbtor Solutions | Software Development Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Qbtor Solutions | Software Development Company for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7535252256775077889",
+      "external_id": "7535252256775077889",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineers (100 Remote Project-Based) EGO",
+      "company": "Suranjith Prasad",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/suranjith-prasad-44a128ba_hiring-associatesoftwareengineer-softwareengineer-activity-7535252256775077889-lmyG",
+      "description": "#hiring #associatesoftwareengineer #softwareengineer # ...\n🚀 HIRING: Associate Software Engineers (100% Remote – Project-Based) 💻🌍 EGOTECHWORLD is looking for motivated and talented Associate Software Engineers to contribute to exciting ...",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-06",
+      "discovered_at": "2026-12-09T05:29:46.860900",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineers (100 Remote Project-Based) EGO",
+          "Company: Suranjith Prasad"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Suranjith Prasad for Associate Software Engineers (100 Remote Project-Based) EGO. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4500092274",
+      "external_id": "4500092274",
+      "source": "linkedin_guest",
+      "title": "Full Stack .NET Developer - Remote Work | REF#297385",
+      "company": "BairesDev",
+      "location": "Lima, Peru",
+      "workplace_type": "Remote",
+      "apply_url": "https://pe.linkedin.com/jobs/view/full-stack-net-developer-remote-work-ref%23297385-at-bairesdev-4500092274",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-09T05:29:39.630323",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "React"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack .NET Developer - Remote Work | REF#297385",
+          "Company: BairesDev"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at BairesDev for Full Stack .NET Developer - Remote Work | REF#297385. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9051,6 +9205,116 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7536011087847133186",
+      "external_id": "7536011087847133186",
+      "source": "linkedin_posts",
+      "title": "Full-Stack Developer",
+      "company": "Radu Lepădatu (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://de.linkedin.com/posts/radu-lepadatu-lepysoft_were-hiring-join-solerte-as-a-full-time-activity-7536011087847133186-EKXn",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/eyMwqgqp\n👤 Posted by: Radu Lepădatu\n\n---\nWe're hiring! Join Solerte as a Full-Time / Part-Time Full-Stack Developer – fully remote, Austria-based. 🚀 Become part of our team!\n🔗 Job details & application: https://lnkd.in/eyMwqgqp\n\nWir stellen ein! Werde Teil von Solerte als Full-Stack Developer in Teilzeit/Vollzeit – vollständig remote, mit Standort Österreich. 🚀 Wir freuen uns auf deine Bewerbung!\n🔗 Stellenanzeige & Bewerbung: https://lnkd.in/eyMwqgqp",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-08",
+      "discovered_at": "2026-12-09T05:29:45.044811",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Developer",
+          "Company: Radu Lepădatu (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Radu Lepădatu (LinkedIn Post) for Full-Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4452916148",
+      "external_id": "4452916148",
+      "source": "linkedin_guest",
+      "title": "Software Engineer",
+      "company": "10 lonaz",
+      "location": "Ampara, Eastern Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-at-10-lonaz-4452916148",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "55 minutes ago",
+      "discovered_at": "2026-12-09T05:29:34.339024",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: 10 lonaz"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at 10 lonaz for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499824485",
+      "external_id": "4499824485",
+      "source": "linkedin_guest",
+      "title": "Salesforce Developer -  Marketing Cloud",
+      "company": "Hello Better",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/salesforce-developer-marketing-cloud-at-hello-better-4499824485",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "21 hours ago",
+      "discovered_at": "2026-12-09T05:29:28.263267",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Salesforce Developer -  Marketing Cloud",
+          "Company: Hello Better"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Hello Better for Salesforce Developer -  Marketing Cloud. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
