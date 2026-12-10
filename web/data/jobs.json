@@ -1,25 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T20:32:48.868068Z",
+    "generated_at": "2026-12-10T09:22:30.419973Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 706
+    "total_count": 723
   },
   "stats": {
-    "total_jobs": 706,
-    "evaluated_jobs": 706,
-    "high_matches": 706,
+    "total_jobs": 723,
+    "evaluated_jobs": 723,
+    "high_matches": 723,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 129,
-      "linkedin_guest": 289,
+      "itpro_lk": 132,
+      "linkedin_guest": 293,
       "linkedin_posts": 129,
       "rooster_jobs": 20,
-      "topjobs_lk": 102,
-      "xpress_jobs": 37
+      "topjobs_lk": 105,
+      "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
   },
@@ -1079,6 +1079,116 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16060",
+      "external_id": "16060",
+      "source": "itpro_lk",
+      "title": "Graduate Software Engineer - AI & Full-Stack Development",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16060/graduate-software-engineer-ai-full-stack-development-at-primepilot-ai/",
+      "description": "Software engineering opening on ITPro.lk: Graduate Software Engineer - AI & Full-Stack Development at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:14.806943",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Graduate Software Engineer - AI & Full-Stack Development",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Graduate Software Engineer - AI & Full-Stack Development. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16063",
+      "external_id": "16063",
+      "source": "itpro_lk",
+      "title": "Junior Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16063/junior-software-engineer-at-d-help-hub-private-limited/",
+      "description": "Software engineering opening on ITPro.lk: Junior Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:11.303214",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Junior Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Junior Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580635",
+      "external_id": "0001580635",
+      "source": "topjobs_lk",
+      "title": "Associate Pre-Sales Engineer - DRisk",
+      "company": "Digital400 (Pvt) Ltd",
+      "location": "Polgasowita, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=22&ac=DEFZZZ&jc=0001580635&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Digital400 (Pvt) Ltd. Location: Polgasowita, Sri Lanka. Closing: Wed Dec 23 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Wed Dec 09 2026",
+      "discovered_at": "2026-12-10T09:22:09.558759",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Pre-Sales Engineer - DRisk",
+          "Company: Digital400 (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Digital400 (Pvt) Ltd for Associate Pre-Sales Engineer - DRisk. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9322,6 +9432,523 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_360559",
+      "external_id": "360559",
+      "source": "xpress_jobs",
+      "title": "Sales Officer Real Estate One Realty Developers",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/360559/sales-officer-real-estate-one-realty-developers",
+      "description": "Vacancy on Xpress.jobs: Sales Officer Real Estate One Realty Developers. Apply directly at https://xpress.jobs/jobs/view/360559/sales-officer-real-estate-one-realty-developers.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:27.076923",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sales Officer Real Estate One Realty Developers",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sales Officer Real Estate One Realty Developers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_361507",
+      "external_id": "361507",
+      "source": "xpress_jobs",
+      "title": "Technical Officer Site Supervisor Coral Property Developers Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/361507/technical-officer-site-supervisor-coral-property-developers-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Technical Officer Site Supervisor Coral Property Developers Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/361507/technical-officer-site-supervisor-coral-property-developers-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:25.348264",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Technical Officer Site Supervisor Coral Property Developers Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Technical Officer Site Supervisor Coral Property Developers Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_360606",
+      "external_id": "360606",
+      "source": "xpress_jobs",
+      "title": "Secretary Cum Admin Officer Colombo 04 Coral Property Developers Pvt L",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/360606/secretary-cum-admin-officer-colombo-04-coral-property-developers-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Secretary Cum Admin Officer Colombo 04 Coral Property Developers Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/360606/secretary-cum-admin-officer-colombo-04-coral-property-developers-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:23.536763",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Secretary Cum Admin Officer Colombo 04 Coral Property Developers Pvt L",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Secretary Cum Admin Officer Colombo 04 Coral Property Developers Pvt L. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_361064",
+      "external_id": "361064",
+      "source": "xpress_jobs",
+      "title": "Oracle Application Technical Consultant Dms Software Technologies Pvt ",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/361064/oracle-application-technical-consultant-dms-software-technologies-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Oracle Application Technical Consultant Dms Software Technologies Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/361064/oracle-application-technical-consultant-dms-software-technologies-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:21.819363",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Oracle Application Technical Consultant Dms Software Technologies Pvt ",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Oracle Application Technical Consultant Dms Software Technologies Pvt . Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_361063",
+      "external_id": "361063",
+      "source": "xpress_jobs",
+      "title": "Google Workspace Administrators Appsheet Specialists Dms Software Tech",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/361063/google-workspace-administrators-appsheet-specialists-dms-software-technologies-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Google Workspace Administrators Appsheet Specialists Dms Software Technologies Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/361063/google-workspace-administrators-appsheet-specialists-dms-software-technologies-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:20.094161",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Google Workspace Administrators Appsheet Specialists Dms Software Tech",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Google Workspace Administrators Appsheet Specialists Dms Software Tech. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_361566",
+      "external_id": "361566",
+      "source": "xpress_jobs",
+      "title": "Software Engineer Abap Developer Lanka Tiles Plc",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/361566/software-engineer-abap-developer-lanka-tiles-plc",
+      "description": "Vacancy on Xpress.jobs: Software Engineer Abap Developer Lanka Tiles Plc. Apply directly at https://xpress.jobs/jobs/view/361566/software-engineer-abap-developer-lanka-tiles-plc.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:18.294393",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Abap Developer Lanka Tiles Plc",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Software Engineer Abap Developer Lanka Tiles Plc. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_360877",
+      "external_id": "360877",
+      "source": "xpress_jobs",
+      "title": "Software Engineer Mobitel Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/360877/software-engineer-mobitel-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Software Engineer Mobitel Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/360877/software-engineer-mobitel-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:16.560242",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Mobitel Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Software Engineer Mobitel Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16061",
+      "external_id": "16061",
+      "source": "itpro_lk",
+      "title": "Software Engineering Intern – Full-Stack Development",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16061/software-engineering-intern-full-stack-development-at-pied-piper-innovation-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineering Intern – Full-Stack Development at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-10T09:22:13.051535",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineering Intern – Full-Stack Development",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineering Intern – Full-Stack Development. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580793",
+      "external_id": "0001580793",
+      "source": "topjobs_lk",
+      "title": "WordPress Developer",
+      "company": "SMEBIZNESS Limited",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=3&ac=DEFZZZ&jc=0001580793&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: SMEBIZNESS Limited. Location: Sri Lanka. Closing: Thu Dec 24 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 10 2026",
+      "discovered_at": "2026-12-10T09:22:07.814531",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: WordPress Developer",
+          "Company: SMEBIZNESS Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SMEBIZNESS Limited for WordPress Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580899",
+      "external_id": "0001580899",
+      "source": "topjobs_lk",
+      "title": "Software Customisation Engineer",
+      "company": "InEight Sri Lanka",
+      "location": "Colombo 3, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001580899&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: InEight Sri Lanka. Location: Colombo 3, Sri Lanka. Closing: Thu Dec 24 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 10 2026",
+      "discovered_at": "2026-12-10T09:22:05.929556",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Customisation Engineer",
+          "Company: InEight Sri Lanka"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InEight Sri Lanka for Software Customisation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498332598",
+      "external_id": "4498332598",
+      "source": "linkedin_guest",
+      "title": "Software Engineer | $50-$100/hr Remote",
+      "company": "Remotefolio",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-%2450-%24100-hr-remote-at-remotefolio-4498332598",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-10T09:22:00.018505",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer | $50-$100/hr Remote",
+          "Company: Remotefolio"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Remotefolio for Software Engineer | $50-$100/hr Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498367797",
+      "external_id": "4498367797",
+      "source": "linkedin_guest",
+      "title": "DevOps Engineer",
+      "company": "Ideahub",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devops-engineer-at-ideahub-4498367797",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-10T09:21:54.394662",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevOps Engineer",
+          "Company: Ideahub"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ideahub for DevOps Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498367796",
+      "external_id": "4498367796",
+      "source": "linkedin_guest",
+      "title": "Software Engineer Intern",
+      "company": "Cambio Software",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-at-cambio-software-4498367796",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-10T09:21:49.123534",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Cambio Software"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Cambio Software for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4500654766",
+      "external_id": "4500654766",
+      "source": "linkedin_guest",
+      "title": "Software Engineer - .NET",
+      "company": "InTalent Asia",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-net-at-intalent-asia-4500654766",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-10T09:21:43.129893",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Software Engineer - .NET",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Software Engineer - .NET. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
