@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T05:44:20.454528Z",
+    "generated_at": "2026-12-11T23:14:00.396400Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 735
+    "total_count": 741
   },
   "stats": {
-    "total_jobs": 735,
-    "evaluated_jobs": 735,
-    "high_matches": 735,
+    "total_jobs": 741,
+    "evaluated_jobs": 741,
+    "high_matches": 741,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 134,
-      "linkedin_guest": 300,
-      "linkedin_posts": 130,
+      "itpro_lk": 136,
+      "linkedin_guest": 301,
+      "linkedin_posts": 131,
       "rooster_jobs": 20,
-      "topjobs_lk": 107,
+      "topjobs_lk": 109,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -9623,6 +9623,228 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16079",
+      "external_id": "16079",
+      "source": "itpro_lk",
+      "title": "Agentic Al Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16079/agentic-al-software-engineer-at-cms-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Agentic Al Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-11T23:13:57.017552",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Agentic Al Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Agentic Al Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16082",
+      "external_id": "16082",
+      "source": "itpro_lk",
+      "title": "Odoo Functional Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16082/odoo-functional-developer-at-broledco-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Odoo Functional Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-11T23:13:55.255779",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Odoo Functional Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Odoo Functional Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001581512",
+      "external_id": "0001581512",
+      "source": "topjobs_lk",
+      "title": "Agentic AI Software Engineer (1)",
+      "company": "CMS (Pvt) Ltd",
+      "location": "Colombo 2, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=5&ac=0000000271&jc=0001581512&ec=0000000350&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: CMS (Pvt) Ltd. Location: Colombo 2, Sri Lanka. Closing: Tue Jan 05 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Fri Dec 11 2026",
+      "discovered_at": "2026-12-11T23:13:53.431195",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Agentic AI Software Engineer (1)",
+          "Company: CMS (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at CMS (Pvt) Ltd for Agentic AI Software Engineer (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001581494",
+      "external_id": "0001581494",
+      "source": "topjobs_lk",
+      "title": "Embedded Software Engineer",
+      "company": "Custom Denning Sri Lanka",
+      "location": "Colombo 8, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001581494&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Custom Denning Sri Lanka. Location: Colombo 8, Sri Lanka. Closing: Sat Dec 26 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Sat Dec 12 2026",
+      "discovered_at": "2026-12-11T23:13:51.646778",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Embedded Software Engineer",
+          "Company: Custom Denning Sri Lanka"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Custom Denning Sri Lanka for Embedded Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534574241384591360",
+      "external_id": "7534574241384591360",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Ankit Kumar (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/meankitkumar_techjobs-distributedsystems-softwareengineering-activity-7534574241384591360-S1gP",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/dHwAs_rJ\n👤 Posted by: Ankit Kumar\n\n---\n🔔 Position Open! | Software Engineer\n📍 Remote | 💰 $120 USD/hr | 💼 Part-time | 🌍 Remote Worldwide - hiring in South Asia, United States, Canada, United Kingdom, Australia, India, Europe & more\n\nAbout the role\nSupport AI research with practical software engineering judgment. Review model output, shape expert scenarios, and work on flexible contract projects alongside your current role.\n\nWhat you'll do\n✅ Creating software engineering problems based on system design, architecture, and implementation work\n✅ Reviewing AI-generated answers for technical accuracy and production feasibility\n✅ Providing structured written feedback that improves model performance\n✅ Completing project tasks at your own pace with no fixed schedule or minimum hours\n\nRequirements\n✅ 5+ years of hands-on professional software engineering or research experience\n✅ Bachelor’s degree in Computer Science or a related technical field\n✅ Depth in backend systems, distributed architecture, cloud, infrastructure, DevOps, systems programming, or performance engineering\n✅ Canadian work authorization, strong written communication, and the ability to explain complex concepts in a remote asynchronous setting\n\n👉 Apply here: https://lnkd.in/dHwAs_rJ\n\n#TechJobs #DistributedSystems #SoftwareEngineering #AITraining #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-11T23:13:49.878914",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Ankit Kumar (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ankit Kumar (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499145824",
+      "external_id": "4499145824",
+      "source": "linkedin_guest",
+      "title": "Forward Deployed Engineer",
+      "company": "Acuity Analytics",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/forward-deployed-engineer-at-acuity-analytics-4499145824",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "10 hours ago",
+      "discovered_at": "2026-12-11T23:13:44.098797",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Forward Deployed Engineer",
+          "Company: Acuity Analytics"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Acuity Analytics for Forward Deployed Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
