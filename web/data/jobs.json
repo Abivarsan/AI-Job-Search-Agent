@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T09:22:30.419973Z",
+    "generated_at": "2026-12-11T05:44:20.454528Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 723
+    "total_count": 735
   },
   "stats": {
-    "total_jobs": 723,
-    "evaluated_jobs": 723,
-    "high_matches": 723,
+    "total_jobs": 735,
+    "evaluated_jobs": 735,
+    "high_matches": 735,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 132,
-      "linkedin_guest": 293,
-      "linkedin_posts": 129,
+      "itpro_lk": 134,
+      "linkedin_guest": 300,
+      "linkedin_posts": 130,
       "rooster_jobs": 20,
-      "topjobs_lk": 105,
+      "topjobs_lk": 107,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,197 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580939",
+      "external_id": "0001580939",
+      "source": "topjobs_lk",
+      "title": "Associate Web Developer",
+      "company": "eBEYONDS (Pvt) Ltd",
+      "location": "Pannipitiya, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=11&ac=DEFZZZ&jc=0001580939&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: eBEYONDS (Pvt) Ltd. Location: Pannipitiya, Sri Lanka. Closing: Thu Dec 24 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 10 2026",
+      "discovered_at": "2026-12-11T05:44:13.768282",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Web Developer",
+          "Company: eBEYONDS (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at eBEYONDS (Pvt) Ltd for Associate Web Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498749495",
+      "external_id": "4498749495",
+      "source": "linkedin_guest",
+      "title": "Full Stack Engineer (Event Streaming) - BFSI",
+      "company": "Surge Global",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-engineer-event-streaming-bfsi-at-surge-global-4498749495",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-11T05:44:04.477901",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Engineer (Event Streaming) - BFSI",
+          "Company: Surge Global"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Surge Global for Full Stack Engineer (Event Streaming) - BFSI. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498754459",
+      "external_id": "4498754459",
+      "source": "linkedin_guest",
+      "title": "Full Stack Engineer (Integration) - BFSI",
+      "company": "Surge Global",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-engineer-integration-bfsi-at-surge-global-4498754459",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-11T05:43:59.162311",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Engineer (Integration) - BFSI",
+          "Company: Surge Global"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Surge Global for Full Stack Engineer (Integration) - BFSI. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498786298",
+      "external_id": "4498786298",
+      "source": "linkedin_guest",
+      "title": "Junior Machine Learning Engineer | $60-$120/hr Remote",
+      "company": "Remotefolio",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://lk.linkedin.com/jobs/view/junior-machine-learning-engineer-%2460-%24120-hr-remote-at-remotefolio-4498786298",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "9 hours ago",
+      "discovered_at": "2026-12-11T05:43:53.571754",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Junior Machine Learning Engineer | $60-$120/hr Remote",
+          "Company: Remotefolio"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Remotefolio for Junior Machine Learning Engineer | $60-$120/hr Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498754458",
+      "external_id": "4498754458",
+      "source": "linkedin_guest",
+      "title": "Full Stack Engineer (BFSII)",
+      "company": "Surge Global",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-engineer-bfsii-at-surge-global-4498754458",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-11T05:43:36.335965",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Engineer (BFSII)",
+          "Company: Surge Global"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Surge Global for Full Stack Engineer (BFSII). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9432,6 +9623,265 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16068",
+      "external_id": "16068",
+      "source": "itpro_lk",
+      "title": "Al Agent Developer & Coordinator",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16068/al-agent-developer-coordinator-at-sri-lanka-olympiad-mathematics-foundation/",
+      "description": "Software engineering opening on ITPro.lk: Al Agent Developer & Coordinator at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-11T05:44:17.432720",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Al Agent Developer & Coordinator",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Al Agent Developer & Coordinator. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16072",
+      "external_id": "16072",
+      "source": "itpro_lk",
+      "title": "Full-Stack/AI/Backend/Devops Engineers",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16072/full-stackaibackenddevops-engineers-at-via-codos-private-limited/",
+      "description": "Software engineering opening on ITPro.lk: Full-Stack/AI/Backend/Devops Engineers at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-11T05:44:15.623087",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack/AI/Backend/Devops Engineers",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full-Stack/AI/Backend/Devops Engineers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001580943",
+      "external_id": "0001580943",
+      "source": "topjobs_lk",
+      "title": "Full Stack Developer (Java & React)",
+      "company": "Fortunaglobal (Pvt) Limited",
+      "location": "Colombo 3, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=10&ac=DEFZZZ&jc=0001580943&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Fortunaglobal (Pvt) Limited. Location: Colombo 3, Sri Lanka. Closing: Thu Dec 24 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 10 2026",
+      "discovered_at": "2026-12-11T05:44:11.940417",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer (Java & React)",
+          "Company: Fortunaglobal (Pvt) Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Fortunaglobal (Pvt) Limited for Full Stack Developer (Java & React). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7535680754970882048",
+      "external_id": "7535680754970882048",
+      "source": "linkedin_posts",
+      "title": "Full Stack Node.js Developer (Remote Full-time)",
+      "company": "Pavlo Snieda (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ua.linkedin.com/posts/pavlo-snieda-740920371_nodejs-nestjs-reactdeveloper-activity-7535680754970882048-YED8",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/dnaknc9t\n👤 Posted by: Pavlo Snieda\n\n---\n🚀 We are hiring: Full Stack Node.js Developer (Remote, Full-time)\n🔎 Вакансія: Full Stack Developer (Node.js, NestJS, React) | Remote Україна\n💼 B2B contract | Middle+ / Senior | overlap with US time zones\n\nМій знайомий підсилює продуктову команду і шукає full stack розробника на Node.js.\nПродукт довгограючий, людину беруть не під один спринт, а щоб залишилась і росла разом з проєктом.\n\nКого шукають:\n✔ Node.js + NestJS на рівні, коли архітектура застосунку і структура модулів не викликають питань\n✔ React і TypeScript як щоденний інструмент для фронтенд-частини продукту\n✔ Досвід проєктування REST API і роботи з PostgreSQL, а не перекидання тасок\nПлюсом буде:\n✔ Досвід оптимізації запитів до PostgreSQL та роботи з продуктивністю бекенду\n\nУмови:\n📍 Remote, Україна, потрібен перетин по годинах зі США\n🗣 English B2 і вище\n💼 Full-time, B2B\n\nЯк відгукнутись (будь-який зручний варіант):\n👉 Пряма заявка тут: https://lnkd.in/dnaknc9t\n💬 Або лишіть у коментарях пошту і свій стек, вам напишуть самі\n\n#NodeJS #NestJS #ReactDeveloper #FullStackDeveloper #TypeScript #PostgreSQL #RemoteJobs #WeAreHiring #ITJobsUkraine #Вакансія",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-07",
+      "discovered_at": "2026-12-11T05:44:10.129783",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Node.js Developer (Remote Full-time)",
+          "Company: Pavlo Snieda (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Pavlo Snieda (LinkedIn Post) for Full Stack Node.js Developer (Remote Full-time). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498756397",
+      "external_id": "4498756397",
+      "source": "linkedin_guest",
+      "title": "AI / ML Engineer(BFSI)",
+      "company": "Surge Global",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-ml-engineer-bfsi-at-surge-global-4498756397",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "14 hours ago",
+      "discovered_at": "2026-12-11T05:43:48.170026",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI / ML Engineer(BFSI)",
+          "Company: Surge Global"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Surge Global for AI / ML Engineer(BFSI). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499793732",
+      "external_id": "4499793732",
+      "source": "linkedin_guest",
+      "title": "Software Intern",
+      "company": "Mindox Techno",
+      "location": "Jaffna, Northern Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-intern-at-mindox-techno-4499793732",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "9 minutes ago",
+      "discovered_at": "2026-12-11T05:43:42.121568",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Software Intern",
+          "Company: Mindox Techno"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mindox Techno for Software Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4500845976",
+      "external_id": "4500845976",
+      "source": "linkedin_guest",
+      "title": "Software Engineer",
+      "company": "H2O.ai",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-at-h2o-ai-4500845976",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "12 hours ago",
+      "discovered_at": "2026-12-11T05:43:30.717568",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: H2O.ai"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at H2O.ai for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
