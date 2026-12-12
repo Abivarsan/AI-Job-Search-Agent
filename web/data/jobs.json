@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T23:14:00.396400Z",
+    "generated_at": "2026-12-12T14:34:30.813349Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 741
+    "total_count": 743
   },
   "stats": {
-    "total_jobs": 741,
-    "evaluated_jobs": 741,
-    "high_matches": 741,
+    "total_jobs": 743,
+    "evaluated_jobs": 743,
+    "high_matches": 743,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 136,
+      "itpro_lk": 138,
       "linkedin_guest": 301,
       "linkedin_posts": 131,
       "rooster_jobs": 20,
@@ -9623,6 +9623,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16087",
+      "external_id": "16087",
+      "source": "itpro_lk",
+      "title": "Software Engineering Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16087/software-engineering-internship-at-ara-ai-technologies-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineering Internship at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-12T14:34:27.083551",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineering Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineering Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16092",
+      "external_id": "16092",
+      "source": "itpro_lk",
+      "title": "Software Engineering Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Kandy, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16092/software-engineering-intern-at-moonforge-software-solutions/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineering Intern at Sri Lankan Tech Company (Kandy, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-12T14:34:25.032507",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineering Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineering Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
