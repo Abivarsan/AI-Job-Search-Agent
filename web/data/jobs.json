@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T14:34:30.813349Z",
+    "generated_at": "2026-12-13T05:54:55.624288Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 743
+    "total_count": 747
   },
   "stats": {
-    "total_jobs": 743,
-    "evaluated_jobs": 743,
-    "high_matches": 743,
+    "total_jobs": 747,
+    "evaluated_jobs": 747,
+    "high_matches": 747,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 138,
+      "itpro_lk": 139,
       "linkedin_guest": 301,
-      "linkedin_posts": 131,
+      "linkedin_posts": 134,
       "rooster_jobs": 20,
       "topjobs_lk": 109,
       "xpress_jobs": 44
@@ -1079,6 +1079,81 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16095",
+      "external_id": "16095",
+      "source": "itpro_lk",
+      "title": "Junior MERN Stack Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16095/junior-mern-stack-developer-at-centrion-lanka-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Junior MERN Stack Developer at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-13T05:54:51.942534",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Junior MERN Stack Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Junior MERN Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7532065999957864448",
+      "external_id": "7532065999957864448",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer (Laravel & React)",
+      "company": "Tec Partner",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ae.linkedin.com/posts/tec-partner_hiring-remotejobs-laravel-activity-7532065999957864448-jjPO",
+      "description": "📩 Apply / Contact Email: team@tecpartner.tech\n👤 Posted by: Tec Partner\n\n---\nTEC Partner is Hiring: Full Stack Developer (Laravel & React)\n\n\nالمسمى الوظيفي:\nFull Stack Developer (Laravel & React)\n\nمكان العمل:\nRemote (عن بُعد)\n\nالمسؤوليات:\n• تطوير  تطبيقات الويب باستخدام Laravel وReact.js\n• تصميم وبناء RESTful APIs وتكاملها مع الواجهات الأمامية\n• كتابة كود نظيف قابل للتوسع والصيانة\n• التعاون مع الفريق لتحليل المتطلبات وتسليم المشاريع في مواعيدها\n\nالمتطلبات:\n• خبرة لا تقل عن سنة في تطوير الويب\n• إتقان Laravel (PHP) وMySQL\n• خبرة عملية في React.js وبناء واجهات مستخدم تفاعلية\n• معرفة بـ Git وأساليب العمل الجماعي\n• مهارات جيدة في حل المشكلات والتواصل\n• القدرة على العمل عن بُعد والالتزام بمواعيد التسليم\n\nمميزات إضافية:\n• معرفة بـ Tailwind CSS أو Redux\n• خبرة في Docker أو CI/CD\n\nللتقديم:\nيرجى إرسال السيرة الذاتية (CV) إلى:\n📧 team@tecpartner.tech\n\n#Hiring #RemoteJobs #Laravel #React #FullStackDeveloper #WebDevelopment #TECPartner #Egypt #وظائف #عمل_عن_بعد",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-27",
+      "discovered_at": "2026-12-13T05:54:50.001203",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer (Laravel & React)",
+          "Company: Tec Partner"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Tec Partner for Full Stack Developer (Laravel & React). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9623,6 +9698,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7531217907691794432",
+      "external_id": "7531217907691794432",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Neha Jain (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/neha-jain-6a2347289_softwareengineering-hiring-remotejobs-activity-7531217907691794432-BcK7",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gmn64sny.\n👤 Posted by: Neha Jain\n\n---\nSumologic is hiring a Principal Software Engineer in a fully remote role across the USA.\n\nThis is a lead level position, ideal for someone who wants to drive technical direction and mentor other engineers while staying hands on with complex systems at scale.\n\nFull details and one click resume tailoring for this role are at https://lnkd.in/gmn64sny.\n\n#softwareengineering #hiring #remotejobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-25",
+      "discovered_at": "2026-12-13T05:54:48.046917",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Neha Jain (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Neha Jain (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7537088396075311104",
+      "external_id": "7537088396075311104",
+      "source": "linkedin_posts",
+      "title": "QA Engineer Automation & AI",
+      "company": "Mindplus",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/ahmed-rakeen_hiring-qaengineer-automationtesting-share-7537088396075311104-I4ck",
+      "description": "📩 Apply / Contact Email: jobs@mindplus.global\n👤 Posted by: Ahmed Rakeen\n\n---\nWE ARE HIRING | QA Engineer – Automation & AI\n\nAre you a QA professional with a strong background in automation testing and an interest in AI-driven technologies?\n\nOur client, a leading data, AI and technology solutions provider specialising in the financial services industry, is looking for a skilled QA Engineer to ensure the quality, accuracy and reliability of AI-enabled applications and automated workflows.\n\nWhat we are looking for:\n🔹 Minimum 3 years of experience in Software QA or Software Testing.\n🔹 Hands-on experience in automation testing frameworks and scripting.\n🔹 Strong experience in functional, integration, end-to-end and regression testing.\n🔹 Experience in API testing using Postman or similar tools.\n🔹 Understanding of AI-enabled applications, LLMs and automated workflows.\n🔹 Experience with defect management tools such as Jira.\n🔹 Strong analytical, problem-solving and communication skills.\nExposure to AI testing, Microsoft Azure, Appian or an ISTQB certification will be an added advantage.\n\nLocation: Colombo, Sri Lanka\nInterested candidates can forward their updated CV to jobs@mindplus.global\n\n#Hiring #QAEngineer #AutomationTesting #SoftwareTesting #QualityAssurance #AI #TechJobs #ITJobs #SriLanka #MindPlus",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-11",
+      "discovered_at": "2026-12-13T05:54:45.279729",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Engineer Automation & AI",
+          "Company: Mindplus"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mindplus for QA Engineer Automation & AI. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
