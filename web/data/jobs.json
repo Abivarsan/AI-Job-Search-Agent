@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T05:54:55.624288Z",
+    "generated_at": "2026-12-13T21:16:25.124519Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 747
+    "total_count": 750
   },
   "stats": {
-    "total_jobs": 747,
-    "evaluated_jobs": 747,
-    "high_matches": 747,
+    "total_jobs": 750,
+    "evaluated_jobs": 750,
+    "high_matches": 750,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 139,
+      "itpro_lk": 141,
       "linkedin_guest": 301,
-      "linkedin_posts": 134,
+      "linkedin_posts": 135,
       "rooster_jobs": 20,
       "topjobs_lk": 109,
       "xpress_jobs": 44
@@ -9698,6 +9698,117 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16098",
+      "external_id": "16098",
+      "source": "itpro_lk",
+      "title": "Fullstack Developer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16098/fullstack-developer-intern-at-chandila/",
+      "description": "Software engineering opening on ITPro.lk: Fullstack Developer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-13T21:16:21.747827",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Fullstack Developer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Fullstack Developer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_12774",
+      "external_id": "12774",
+      "source": "itpro_lk",
+      "title": "Internship - Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/12774/internship-software-engineer-at-erav-technologies-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Internship - Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-13T21:16:19.881249",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Internship - Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Internship - Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533421913872875520",
+      "external_id": "7533421913872875520",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer Intern",
+      "company": "FUTURA SOLUTIONS",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/uiuxinternship-projectmanagement-fullstackdeveloper-share-7533421913872875520-GGB4",
+      "description": "📩 Apply / Contact Email: admin@futurasolutions.tech\n🔗 Direct Link in Post: https://lnkd.in/g6rBgef8\n👤 Posted by: FUTURA SOLUTIONS\n\n---\n🚀 We're Hiring! Join the Futura Solutions Team — 3 Exciting Internship Opportunities!\n\nFutura Solutions is growing fast! We're a dynamic AI & software startup based in Colombo, Sri Lanka, building innovative SaaS products and we're looking for talented, passionate individuals to join our team! 💡\n\n🎨 UI/UX Intern\n Design intuitive and engaging user interfaces, create wireframes & prototypes, and collaborate with developers to deliver seamless digital experiences.\n\n ✅ Figma / Adobe XD / Sketch, wireframing, prototyping, responsive design\n\n📋 Project Management Intern\n Coordinate cross-functional teams, manage timelines and deliverables, and help keep our SaaS products moving from idea to launch.\n\n✅ Agile/Scrum basics, task tracking tools, communication, organization\n\n💻 Full Stack Developer Intern\n Build responsive web applications, develop scalable backend systems, and create RESTful APIs in a real-world startup environment.\n\n✅ ReactJS, Node.js, Express.js, MongoDB / PostgreSQL, Git\n\n💼 What You'll Gain:\n ✨ Paid internship based on skills & performance\n ✨ Hands-on experience with real-world projects\n ✨ Mentorship from industry professionals\n ✨ Job-ready portfolio & career growth\n ✨ Potential full-time opportunity based on performance\n\n📩 Apply Now:\n\n 🔗 Application Form: https://lnkd.in/g6rBgef8\n 📧 Email: admin@futurasolutions.tech\n\n💡 Don't miss this opportunity to grow with a forward-thinking tech team!\n\n#UIUXInternship #ProjectManagement #FullStackDeveloper #TechIntern #PaidInternship InternshipOpportunity Figma ReactJS NodeJS WebDevelopment FreshGraduates StudentsInTech CareerGrowth StartYourCareer Mentorship Innovation TeamFutura FutureReady SriLankaJobs ColomboCareers TechCareers HiringNow WeAreHiring",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-01",
+      "discovered_at": "2026-12-13T21:16:17.828246",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer Intern",
+          "Company: FUTURA SOLUTIONS"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at FUTURA SOLUTIONS for Full Stack Developer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
