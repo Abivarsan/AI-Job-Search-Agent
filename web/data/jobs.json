@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T21:16:25.124519Z",
+    "generated_at": "2026-12-14T13:43:23.727323Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 750
+    "total_count": 756
   },
   "stats": {
-    "total_jobs": 750,
-    "evaluated_jobs": 750,
-    "high_matches": 750,
+    "total_jobs": 756,
+    "evaluated_jobs": 756,
+    "high_matches": 756,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 141,
-      "linkedin_guest": 301,
+      "itpro_lk": 142,
+      "linkedin_guest": 305,
       "linkedin_posts": 135,
       "rooster_jobs": 20,
-      "topjobs_lk": 109,
+      "topjobs_lk": 110,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,82 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001581710",
+      "external_id": "0001581710",
+      "source": "topjobs_lk",
+      "title": "Associate Software Engineer - Mobile Apps (1)",
+      "company": "DTech (Pvt) Ltd",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=9&ac=0000000201&jc=0001581710&ec=0000000635&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: DTech (Pvt) Ltd. Location: Sri Lanka. Closing: Mon Dec 28 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 14 2026",
+      "discovered_at": "2026-12-14T13:43:18.415112",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer - Mobile Apps (1)",
+          "Company: DTech (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DTech (Pvt) Ltd for Associate Software Engineer - Mobile Apps (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499978293",
+      "external_id": "4499978293",
+      "source": "linkedin_guest",
+      "title": "SharePoint Developer",
+      "company": "Cambio Software",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/sharepoint-developer-at-cambio-software-4499978293",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-14T13:42:54.673427",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: SharePoint Developer",
+          "Company: Cambio Software"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Cambio Software for SharePoint Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9698,6 +9774,153 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16101",
+      "external_id": "16101",
+      "source": "itpro_lk",
+      "title": "Software Support Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16101/software-support-intern-at-sisili-projects-consortium/",
+      "description": "Software engineering opening on ITPro.lk: Software Support Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-14T13:43:20.287259",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Support Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Support Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4498347359",
+      "external_id": "4498347359",
+      "source": "linkedin_guest",
+      "title": "NetSuite Automation Engineer",
+      "company": "Skilled Search Sri Lanka",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/netsuite-automation-engineer-at-skilled-search-sri-lanka-4498347359",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "8 hours ago",
+      "discovered_at": "2026-12-14T13:43:12.559222",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: NetSuite Automation Engineer",
+          "Company: Skilled Search Sri Lanka"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Skilled Search Sri Lanka for NetSuite Automation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4501220384",
+      "external_id": "4501220384",
+      "source": "linkedin_guest",
+      "title": "QA Engineer Intern",
+      "company": "VisionRoot",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/qa-engineer-intern-at-visionroot-4501220384",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "59 minutes ago",
+      "discovered_at": "2026-12-14T13:43:06.479057",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: QA Engineer Intern",
+          "Company: VisionRoot"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at VisionRoot for QA Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4499940190",
+      "external_id": "4499940190",
+      "source": "linkedin_guest",
+      "title": "AI Application Support Engineer",
+      "company": "Mind Plus",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-application-support-engineer-at-mind-plus-4499940190",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "11 hours ago",
+      "discovered_at": "2026-12-14T13:43:01.222765",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Application Support Engineer",
+          "Company: Mind Plus"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mind Plus for AI Application Support Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
