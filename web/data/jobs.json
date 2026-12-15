@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T13:43:23.727323Z",
+    "generated_at": "2026-12-15T11:57:37.928766Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 756
+    "total_count": 762
   },
   "stats": {
-    "total_jobs": 756,
-    "evaluated_jobs": 756,
-    "high_matches": 756,
+    "total_jobs": 762,
+    "evaluated_jobs": 762,
+    "high_matches": 762,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 142,
+      "itpro_lk": 143,
       "linkedin_guest": 305,
-      "linkedin_posts": 135,
+      "linkedin_posts": 138,
       "rooster_jobs": 20,
-      "topjobs_lk": 110,
+      "topjobs_lk": 112,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7536815190588145665",
+      "external_id": "7536815190588145665",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Bacho Baiashvili (LinkedIn Post)",
+      "location": "Remote in DE",
+      "workplace_type": "Remote",
+      "apply_url": "https://de.linkedin.com/posts/bacho-b-4ba467273_softwareengineer-seniorsoftwareengineer-activity-7536815190588145665-bq8c",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/d3qZ_Np8\n👤 Posted by: Bacho Baiashvili\n\n---\nSenior Software Engineer (m/w/d) | 100% Remote in DE\n\nbitside GmbH sucht erfahrene Software Engineers & Software Consultants, die anspruchsvolle Probleme lösen und moderne Softwarelösungen mitgestalten möchten.\n\n🟢 100% Remote in Deutschland\n🟢 Senior | 5+ Jahre Berufserfahrung\n🟢 Java, TypeScript, Spring Boot, React, Vue.js & Angular\n🟢 Cloud, Node.js & Microservices\n🟢 KI-Automatisierung & agentische Engineering-Workflows\n🟢 Flexible Arbeitszeiten & 30+ Urlaubstage\n🟢 Firmenwagen, Weiterbildungs- & Konferenzbudget\n\n📍 Remote in DE | gelegentliche Reisebereitschaft (2–3 Tage/Monat)\n\n👉 Mehr Infos & Bewerbung: https://lnkd.in/d3qZ_Np8\n\n🔔 Folgt mir für weitere spannende Stellenangebote und Karrierechancen.\n\n#SoftwareEngineer #SeniorSoftwareEngineer #SoftwareDevelopment #Java #TypeScript #SpringBoot #React #VueJS #Angular #NodeJS #Microservices #Cloud #AI #RemoteJobs #ITJobs #TechJobs #Karriere #Hiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-10",
+      "discovered_at": "2026-12-15T11:57:28.797339",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Bacho Baiashvili (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bacho Baiashvili (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9774,6 +9813,190 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16109",
+      "external_id": "16109",
+      "source": "itpro_lk",
+      "title": "Software Development Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16109/software-development-internship-at-gamage-recruiters/",
+      "description": "Software engineering opening on ITPro.lk: Software Development Internship at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-15T11:57:34.199409",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Development Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Development Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001582464",
+      "external_id": "0001582464",
+      "source": "topjobs_lk",
+      "title": "Java Developer",
+      "company": "Bogo Infotech LLC",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=3&ac=DEFZZZ&jc=0001582464&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Bogo Infotech LLC. Location: Sri Lanka. Closing: Tue Dec 29 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 15 2026",
+      "discovered_at": "2026-12-15T11:57:32.425817",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Java Developer",
+          "Company: Bogo Infotech LLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bogo Infotech LLC for Java Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001582469",
+      "external_id": "0001582469",
+      "source": "topjobs_lk",
+      "title": "Angular Developer",
+      "company": "Bogo Infotech LLC",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=DEFZZZ&jc=0001582469&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Bogo Infotech LLC. Location: Sri Lanka. Closing: Tue Dec 29 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 15 2026",
+      "discovered_at": "2026-12-15T11:57:30.633204",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Angular Developer",
+          "Company: Bogo Infotech LLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bogo Infotech LLC for Angular Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7530887606931296256",
+      "external_id": "7530887606931296256",
+      "source": "linkedin_posts",
+      "title": "Full-Stack Developer Intern",
+      "company": "ZenOne Labs",
+      "location": "Jaffna, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/zenonelabs-wearehiring-hiring-share-7530887606931296256-fnNi",
+      "description": "📩 Apply / Contact Email: zenonelabs.lk@gmail.com\n👤 Posted by: ZenOne Labs\n\n---\n🚀 WE ARE HIRING! | FULL-STACK DEVELOPER INTERN\n\nAre you passionate about software development and excited to build real-world applications? Here's your opportunity to start your career with ZenOne Labs! 💻\n\nWe are looking for a motivated and enthusiastic Full-Stack Developer Intern to join our team in Jaffna.\n\n✨ What We Offer:\n- Hands-on experience with real-world projects.\n- An opportunity to develop your technical skills.\n- A collaborative and innovative working environment.\n- A Paid Internship opportunity.\n\n📍 Location: Jaffna, Sri Lanka  \n💼 Position: Full-Stack Developer Intern  \n💰 Internship: Paid\n\n📩 Ready to join our team?\n\nSend your updated CV to:  \nzenonelabs.lk@gmail.com\n\n🌐 Website: www.zenonelabs.com\n\n#ZenOneLabs #WeAreHiring #Hiring #FullStackDeveloper #DeveloperIntern #InternshipOpportunity #PaidInternship #JaffnaJobs #SriLankaJobs #SoftwareEngineering #TechCareers",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-11-24",
+      "discovered_at": "2026-12-15T11:57:26.952327",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Developer Intern",
+          "Company: ZenOne Labs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at ZenOne Labs for Full-Stack Developer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534540158793121793",
+      "external_id": "7534540158793121793",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Intern",
+      "company": "Change8",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/change8_hiring-softwareengineer-internship-activity-7534540158793121793-ffY6",
+      "description": "📩 Apply / Contact Email: forte@change8.co.uk\n👤 Posted by: Change8\n\n---\nWe're hiring: Software Engineer Intern 🚀\nChange8 is looking for a Software Engineer Intern to join us.\n📍 100% remote\n 🇱🇰 Sri Lanka only\nIf you're starting your career in software engineering and want to learn in a real working environment, we'd love to hear from you.\nSend your CV to forte@change8.co.uk\nKnow someone who'd be a great fit? Please share this post with them.\n#Hiring #SoftwareEngineer #Internship #SriLanka #RemoteJobs #IFS #Change8",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-15T11:57:24.503342",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Change8"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Change8 for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
