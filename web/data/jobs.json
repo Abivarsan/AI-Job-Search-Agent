@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T17:01:18.508335Z",
+    "generated_at": "2026-12-16T23:56:53.252255Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 776
+    "total_count": 777
   },
   "stats": {
-    "total_jobs": 776,
-    "evaluated_jobs": 776,
-    "high_matches": 776,
+    "total_jobs": 777,
+    "evaluated_jobs": 777,
+    "high_matches": 777,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 145,
       "linkedin_guest": 313,
-      "linkedin_posts": 141,
+      "linkedin_posts": 142,
       "rooster_jobs": 20,
       "topjobs_lk": 113,
       "xpress_jobs": 44
@@ -10007,6 +10007,43 @@
       }
     },
     {
+      "id": "lipost_7534605418925420544",
+      "external_id": "7534605418925420544",
+      "source": "linkedin_posts",
+      "title": "AI Trainers Software Engineering",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Remote, worldwide\nInterested",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_hiring-ai-softwareengineering-activity-7534605418925420544-YV0R",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nWe’re Hiring: AI Trainers – Software Engineering\nmicro1 is looking for skilled software engineers to help train and evaluate AI models.\nWhat we’re looking for:\nStrong software engineering and coding skills\nExperience with debugging, code review, and AI tools\nHands-on experience building real-world software\nCompensation: $60–$120/hour\nCommitment: 10+ hours/week\nLocation: Remote, worldwide\nInterested? Apply through micro1 and complete the screening process.\n\nKnow someone who might be a great fit? Tag them or share this opportunity.\n\n#Hiring #AI #SoftwareEngineering #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-16T23:56:47.799232",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Trainers Software Engineering",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for AI Trainers Software Engineering. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
       "id": "itpro_16123",
       "external_id": "16123",
       "source": "itpro_lk",
@@ -10056,7 +10093,7 @@
       "experience_level": "Entry / Associate",
       "posted_date": "Wed Dec 16 2026",
       "discovered_at": "2026-12-16T17:01:12.332772",
-      "status": "EVALUATED",
+      "status": "NOTIFIED",
       "user_status": "NEW",
       "user_notes": "",
       "evaluation": {
