@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T11:57:37.928766Z",
+    "generated_at": "2026-12-16T05:52:37.258607Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 762
+    "total_count": 768
   },
   "stats": {
-    "total_jobs": 762,
-    "evaluated_jobs": 762,
-    "high_matches": 762,
+    "total_jobs": 768,
+    "evaluated_jobs": 768,
+    "high_matches": 768,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 143,
-      "linkedin_guest": 305,
-      "linkedin_posts": 138,
+      "itpro_lk": 144,
+      "linkedin_guest": 308,
+      "linkedin_posts": 140,
       "rooster_jobs": 20,
       "topjobs_lk": 112,
       "xpress_jobs": 44
@@ -1079,6 +1079,121 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7531955461361872896",
+      "external_id": "7531955461361872896",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer",
+      "company": "Ravindu Kavishma (LinkedIn Post)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/kdeelz_were-hiring-associate-software-engineer-activity-7531955461361872896-rpyu",
+      "description": "👤 Posted by: Ravindu Kavishma\n\n---\nWe’re Hiring – Associate Software Engineer!\n\nWe’re looking for a motivated and passionate Associate Software Engineer to join our team.\n\nIf you’re interested in this opportunity and believe your skills match the role, we’d love to hear from you!\n\nShare your CV with us via LinkedIn DM or apply below.\n\nFeel free to share this post with anyone who might be a good fit!",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-11-27",
+      "discovered_at": "2026-12-16T05:52:29.915738",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer",
+          "Company: Ravindu Kavishma (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ravindu Kavishma (LinkedIn Post) for Associate Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502614637",
+      "external_id": "4502614637",
+      "source": "linkedin_guest",
+      "title": "DevOps Engineer",
+      "company": "Next",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devops-engineer-at-next-4502614637",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "22 hours ago",
+      "discovered_at": "2026-12-16T05:52:18.998465",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core",
+          "Git"
+        ],
+        "missing_skills": [
+          "Asp.Net Core Web Api",
+          "Entity Framework Core",
+          "Java"
+        ],
+        "pros": [
+          "Target role match: DevOps Engineer",
+          "Company: Next"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Next for DevOps Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502649835",
+      "external_id": "4502649835",
+      "source": "linkedin_guest",
+      "title": "Developer",
+      "company": "Oceans Talent",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/developer-at-oceans-talent-4502649835",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "17 hours ago",
+      "discovered_at": "2026-12-16T05:52:12.706517",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Developer",
+          "Company: Oceans Talent"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Oceans Talent for Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9813,6 +9928,117 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16114",
+      "external_id": "16114",
+      "source": "itpro_lk",
+      "title": "Intern - Software Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16114/intern-software-developer-at-vertex-software-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Intern - Software Developer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-16T05:52:33.897808",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern - Software Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern - Software Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533908382634921984",
+      "external_id": "7533908382634921984",
+      "source": "linkedin_posts",
+      "title": "Full-Stack Software Engineers",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Fully Remote, Worldwide\nType",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_hiring-fullstackdeveloper-softwareengineering-activity-7533908382634921984-kGD4",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nWE’RE HIRING: FULL-STACK SOFTWARE ENGINEERS | AI PROJECT\nAre you a skilled full-stack engineer who enjoys solving complex coding challenges and debugging unfamiliar systems? Use your expertise to help train next-generation AI models through real-world software engineering tasks.\nLocation: Fully Remote, Worldwide\nType: Contractor\nCommitment: Around 15 hours/week\nSchedule: Flexible\nWhat You’ll Do\n✔️ Develop, modify, and debug front-end and back-end applications.\n✔️ Build features, APIs, services, and data models.\n✔️ Troubleshoot complex issues across databases, integrations, authentication, and deployment.\n✔️ Evaluate and improve code across multiple programming languages.\n✔️ Review AI-generated solutions for correctness, security, performance, and maintainability.\n✔️ Translate complete coding builds from one programming language to another.\nWhat You’ll Need\n✔️ Strong professional experience building production full-stack applications.\n✔️ Hands-on expertise in both front-end and back-end development.\n✔️ Experience with multiple programming languages, APIs, databases, and system architecture.\n✔️ Excellent debugging and problem-solving skills.\n✔️ Ability to work confidently in unfamiliar codebases.\nApplication Process\nApply, complete the screening questions, attend an AI interview of approximately 30 minutes, and complete a technical assessment if required.\nCompensation: Output-based, paid per approved task. Minimum weekly submission requirements apply.\nSelected candidates should be ready to start within 24–48 hours after onboarding.\n\nInterested? Apply using the link in the first comment.\n\n#Hiring #FullStackDeveloper #SoftwareEngineering #AI #CodingJobs #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-02",
+      "discovered_at": "2026-12-16T05:52:31.937863",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Software Engineers",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Full-Stack Software Engineers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502622604",
+      "external_id": "4502622604",
+      "source": "linkedin_guest",
+      "title": "DevOps Engineer - Ecommerce",
+      "company": "Next",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devops-engineer-ecommerce-at-next-4502622604",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "22 hours ago",
+      "discovered_at": "2026-12-16T05:52:24.348511",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevOps Engineer - Ecommerce",
+          "Company: Next"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Next for DevOps Engineer - Ecommerce. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
