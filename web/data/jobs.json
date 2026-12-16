@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T05:52:37.258607Z",
+    "generated_at": "2026-12-16T17:01:18.508335Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 768
+    "total_count": 776
   },
   "stats": {
-    "total_jobs": 768,
-    "evaluated_jobs": 768,
-    "high_matches": 768,
+    "total_jobs": 776,
+    "evaluated_jobs": 776,
+    "high_matches": 776,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 144,
-      "linkedin_guest": 308,
-      "linkedin_posts": 140,
+      "itpro_lk": 145,
+      "linkedin_guest": 313,
+      "linkedin_posts": 141,
       "rooster_jobs": 20,
-      "topjobs_lk": 112,
+      "topjobs_lk": 113,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,82 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7537792418264522752",
+      "external_id": "7537792418264522752",
+      "source": "linkedin_posts",
+      "title": "Software Engineers",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_softwareengineering-backenddeveloper-fullstackdeveloper-share-7537792418264522752-esu6",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\n🚀 Hiring: Software Engineers | Remote Contract Opportunities\nAre you a software engineer looking to apply your coding expertise to cutting-edge AI research? Multiple remote opportunities are available for developers across different specializations.\n💻 Open Roles & Pay Rates\nBackend Engineer: $65–$120/hour \nFull Stack Developer: $65–$120/hour\nFrontend Engineer: $65–$120/hour\n🌍 Location: Remote\n⏱️ Commitment: Ad hoc, based on research needs\nWhat you'll do:\nEvaluate AI-generated code and technical outputs.\nApply your development expertise to AI research and evaluation.\nUse Claude with Google Workspace, Microsoft Office, and Claude Cowork.\nProvide structured feedback to help improve AI systems.\nKey Skills\nBackend: Python, Java, Go, Rust, C++, APIs, databases.\nFull Stack: Node.js, TypeScript, React, Angular, API integrations.\nFrontend: JavaScript, TypeScript, React, HTML, CSS.\nRequirements:\nBachelor's degree or higher in a relevant technical field.\nHands-on software development experience.\nExperience using Claude, Google Workspace, Microsoft Office, and Claude Cowork.\nAn active paid Microsoft 365 subscription.\nStrong analytical, problem-solving, and communication skills.\nAI training experience isn't required. However, prior experience with Claude and Claude Cowork is required.\n\n⚠️ These are task-based contract opportunities. Work availability depends on research needs, so a consistent flow of tasks is not guaranteed.\n\nInterested? Apply using the link in the first comment.\n\n#SoftwareEngineering #BackendDeveloper #FullStackDeveloper #FrontendDeveloper #AI #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-13",
+      "discovered_at": "2026-12-16T17:01:10.356541",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineers",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Software Engineers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502146869",
+      "external_id": "4502146869",
+      "source": "linkedin_guest",
+      "title": "Associate Data Engineer",
+      "company": "iLabs",
+      "location": "Battaramulla, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-data-engineer-at-ilabs-4502146869",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "21 minutes ago",
+      "discovered_at": "2026-12-16T17:00:35.474595",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Data Engineer",
+          "Company: iLabs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at iLabs for Associate Data Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -9928,6 +10004,227 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16123",
+      "external_id": "16123",
+      "source": "itpro_lk",
+      "title": "Full Stack Software Engineering Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16123/full-stack-software-engineering-intern-at-veyrion/",
+      "description": "Software engineering opening on ITPro.lk: Full Stack Software Engineering Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-16T17:01:14.271202",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Software Engineering Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full Stack Software Engineering Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001582973",
+      "external_id": "0001582973",
+      "source": "topjobs_lk",
+      "title": "Data & AI Engineer",
+      "company": "Thevaki Industries (Pvt) Ltd",
+      "location": "Batticaloa, Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=4&ac=DEFZZZ&jc=0001582973&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Thevaki Industries (Pvt) Ltd. Location: Batticaloa, Colombo, Sri Lanka. Closing: Wed Dec 30 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Wed Dec 16 2026",
+      "discovered_at": "2026-12-16T17:01:12.332772",
+      "status": "EVALUATED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Data & AI Engineer",
+          "Company: Thevaki Industries (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Thevaki Industries (Pvt) Ltd for Data & AI Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4501152643",
+      "external_id": "4501152643",
+      "source": "linkedin_guest",
+      "title": "GDS Consulting_Senior AI Engineer",
+      "company": "EY",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/gds-consulting-senior-ai-engineer-at-ey-4501152643",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-16T17:01:05.008138",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: GDS Consulting_Senior AI Engineer",
+          "Company: EY"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at EY for GDS Consulting_Senior AI Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4501897218",
+      "external_id": "4501897218",
+      "source": "linkedin_guest",
+      "title": "Database Reliability Engineer",
+      "company": "PLMM - Medical Marketing",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/database-reliability-engineer-at-plmm-medical-marketing-4501897218",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "10 hours ago",
+      "discovered_at": "2026-12-16T17:00:59.887786",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Database Reliability Engineer",
+          "Company: PLMM - Medical Marketing"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at PLMM - Medical Marketing for Database Reliability Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503083012",
+      "external_id": "4503083012",
+      "source": "linkedin_guest",
+      "title": "Assistant Engineer - Business Excellence (m/f/d)",
+      "company": "Variosystems",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/assistant-engineer-business-excellence-m-f-d-at-variosystems-4503083012",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-16T17:00:51.941541",
+      "status": "EVALUATED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Assistant Engineer - Business Excellence (m/f/d)",
+          "Company: Variosystems"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Variosystems for Assistant Engineer - Business Excellence (m/f/d). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502165105",
+      "external_id": "4502165105",
+      "source": "linkedin_guest",
+      "title": "Quality Assurance Engineer (Manual + Automation)",
+      "company": "iLabs",
+      "location": "Battaramulla, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/quality-assurance-engineer-manual-%2B-automation-at-ilabs-4502165105",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "22 minutes ago",
+      "discovered_at": "2026-12-16T17:00:46.407425",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Quality Assurance Engineer (Manual + Automation)",
+          "Company: iLabs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at iLabs for Quality Assurance Engineer (Manual + Automation). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
