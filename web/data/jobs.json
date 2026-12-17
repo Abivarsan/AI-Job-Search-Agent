@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:38:06.294466Z",
+    "generated_at": "2026-12-17T12:48:22.448015Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 777
+    "total_count": 783
   },
   "stats": {
-    "total_jobs": 777,
-    "evaluated_jobs": 777,
-    "high_matches": 777,
+    "total_jobs": 783,
+    "evaluated_jobs": 783,
+    "high_matches": 783,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 145,
-      "linkedin_guest": 313,
-      "linkedin_posts": 142,
+      "itpro_lk": 146,
+      "linkedin_guest": 316,
+      "linkedin_posts": 143,
       "rooster_jobs": 20,
-      "topjobs_lk": 113,
+      "topjobs_lk": 114,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001583328",
+      "external_id": "0001583328",
+      "source": "topjobs_lk",
+      "title": "Associate - Information Security Analyst",
+      "company": "MBSL Insurance Co. Ltd",
+      "location": "Colombo 10, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=DEFZZZ&jc=0001583328&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: MBSL Insurance Co. Ltd. Location: Colombo 10, Sri Lanka. Closing: Thu Dec 31 2026",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 17 2026",
+      "discovered_at": "2026-12-17T12:48:16.688879",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate - Information Security Analyst",
+          "Company: MBSL Insurance Co. Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at MBSL Insurance Co. Ltd for Associate - Information Security Analyst. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538902221774741505",
+      "external_id": "7538902221774741505",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer (Remote)",
+      "company": "Ankush Singh (LinkedIn Post)",
+      "location": "Location",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/ankush-singh-baa186373_hiring-freshersjobs-remotejobs-share-7538902221774741505-wZ_r",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/d-seNiDF\n👤 Posted by: Ankush Singh\n\n---\n🚀 ColeDev is Hiring\n\nRole: Associate Software Engineer (Remote)\n\nLooking to start your career in Software Development? Here's an exciting opportunity for fresh graduates!\n\nCompany is hiring Full Stack Software Engineers to work on AI automations, LLMs, MCP protocols, and modern full-stack development projects.\n\n📍 Location: Remote (Work From Anywhere)\n💼 Job Type: Full-Time\n🎓 Experience: Freshers\n\nKey Responsibilities:\n\nBuild and deploy AI automation solutions.\n\nDevelop reusable components and full-stack applications.\n\nWork with LLMs, MCP protocols, and modern technologies.\n\nContribute to model training, evaluation, and fine-tuning.\n\nRequirements:\n\nBachelor's degree in Computer Science or equivalent.\n\nWillingness to learn new programming languages.\n\nGood verbal and written communication skills.\n\nBenefits:\n✅ Fully Remote Work\n✅ Flexible Working Hours\n✅ Medical Insurance (IPD & OPD)\n✅ Annual Leaves & Performance Bonuses\n✅ Training & Learning Opportunities\n\nApply link: https://lnkd.in/d-seNiDF\n\n📢 Follow @nxthiring for more job updates.\n\n#Hiring #FreshersJobs #RemoteJobs #SoftwareEngineer #FullStackDeveloper #AIJobs #LLM #NxtHiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-16",
+      "discovered_at": "2026-12-17T12:48:14.793955",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer (Remote)",
+          "Company: Ankush Singh (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ankush Singh (LinkedIn Post) for Associate Software Engineer (Remote). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10004,6 +10078,153 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_13211",
+      "external_id": "13211",
+      "source": "itpro_lk",
+      "title": "Software Engineer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/13211/software-engineer-intern-at-sisenco-digital/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-17T12:48:18.549808",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502383701",
+      "external_id": "4502383701",
+      "source": "linkedin_guest",
+      "title": "Systems & DevOps Engineer",
+      "company": "Tigernix",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/systems-devops-engineer-at-tigernix-4502383701",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 minute ago",
+      "discovered_at": "2026-12-17T12:48:09.225716",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Systems & DevOps Engineer",
+          "Company: Tigernix"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Tigernix for Systems & DevOps Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502344977",
+      "external_id": "4502344977",
+      "source": "linkedin_guest",
+      "title": "Quality Assurance Automation Engineer",
+      "company": "Mitra AI",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-mitra-ai-4502344977",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-17T12:48:03.213998",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          "Java"
+        ],
+        "missing_skills": [
+          ".Net",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Quality Assurance Automation Engineer",
+          "Company: Mitra AI"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mitra AI for Quality Assurance Automation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502341609",
+      "external_id": "4502341609",
+      "source": "linkedin_guest",
+      "title": "DevSecOps Engineer",
+      "company": "Dialog Finance PLC",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devsecops-engineer-at-dialog-finance-plc-4502341609",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-17T12:47:57.446467",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevSecOps Engineer",
+          "Company: Dialog Finance PLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Dialog Finance PLC for DevSecOps Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
