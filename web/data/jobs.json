@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T12:48:22.448015Z",
+    "generated_at": "2026-12-17T19:39:40.429617Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 783
+    "total_count": 784
   },
   "stats": {
-    "total_jobs": 783,
-    "evaluated_jobs": 783,
-    "high_matches": 783,
+    "total_jobs": 784,
+    "evaluated_jobs": 784,
+    "high_matches": 784,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 146,
       "linkedin_guest": 316,
-      "linkedin_posts": 143,
+      "linkedin_posts": 144,
       "rooster_jobs": 20,
       "topjobs_lk": 114,
       "xpress_jobs": 44
@@ -10078,6 +10078,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533988031909838849",
+      "external_id": "7533988031909838849",
+      "source": "linkedin_posts",
+      "title": "Backend Engineer",
+      "company": "Nexo-es",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://es.linkedin.com/posts/kevinmenjivarmkt_nexoengineeringpartners-hiring-backendengineer-activity-7533988031909838849-8js9",
+      "description": "📩 Apply / Contact Email: kevin@nexo-es.com\n👤 Posted by: Kevin Menjívar\n\n---\n🚀 New Global Opportunity | Senior Backend & Data Engineer\nEn NEXO Engineering Partners seguimos conectando talento tecnológico de Latinoamérica con oportunidades internacionales.\nEstamos buscando un Senior Backend & Data Engineer para un proyecto internacional del sector fintech, enfocado en construir infraestructura de datos, servicios backend y sistemas de forecasting para optimizar la planificación de equipos y operaciones.\n🌎 Ubicación: LATAM (prioridad para Brasil y Argentina)\n💻 Modalidad: 100% remoto\n🌐 Idioma: Inglés avanzado obligatorio\nTech Stack:\nGo · Python · SQL · Snowflake · Airflow\n¿Qué buscamos?\nUn perfil senior con 7+ años de experiencia, capaz de liderar iniciativas técnicas, desarrollar servicios backend escalables y llevar pipelines de datos y modelos predictivos a producción.\nRequisitos principales:\n• Backend Engineering: experiencia sólida en Go, Python y SQL avanzado.\n• Data Pipelines: construcción de pipelines en producción, ingesta de múltiples fuentes y orquestación con Airflow.\n• Forecasting: implementación de modelos predictivos y series temporales en producción, incluyendo monitoreo y retraining.\n• Data Processing: experiencia en streaming, CDC o micro-batch processing.\n• Data Warehousing: dominio de Snowflake o Databricks.\n• AI Development: uso habitual de herramientas como Claude Code o Cursor.\n• Technical Ownership: autonomía para tomar decisiones de arquitectura y colaborar con equipos de negocio.\n• English Proficiency: inglés avanzado para participar en reuniones técnicas, comunicar decisiones de arquitectura y colaborar con equipos internacionales.\nNice to have:\nExperiencia en Workforce Management (WFM), Amazon Connect, dbt, AWS, Looker, Hex o integraciones con Assembled, NICE, inContact y Rippling.\nBuscamos profesionales con comunicación efectiva, pensamiento estratégico y capacidad para desarrollar soluciones técnicas en entornos dinámicos.\n📩 ¿Te interesa aplicar?\nEnvía tu CV en inglés a:\nkevin@nexo-es.com\nConoce más oportunidades en:\nwww.nexo-es.com\nSi conoces a alguien que pueda hacer match con este perfil, ¡comparte esta publicación!\nLATAM talent. Global impact.\n#NEXOEngineeringPartners #Hiring #BackendEngineer #DataEngineer #Golang #Python #SQL #Snowflake #Airflow #Fintech #RemoteWork #LATAMTech",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-02",
+      "discovered_at": "2026-12-17T19:39:36.345910",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Backend Engineer",
+          "Company: Nexo-es"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Nexo-es for Backend Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
