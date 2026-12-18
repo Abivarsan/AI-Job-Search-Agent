@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T00:23:06.520695Z",
+    "generated_at": "2026-12-18T09:23:04.043317Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 785
+    "total_count": 788
   },
   "stats": {
-    "total_jobs": 785,
-    "evaluated_jobs": 785,
-    "high_matches": 785,
+    "total_jobs": 788,
+    "evaluated_jobs": 788,
+    "high_matches": 788,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 146,
-      "linkedin_guest": 317,
+      "linkedin_guest": 318,
       "linkedin_posts": 144,
       "rooster_jobs": 20,
-      "topjobs_lk": 114,
+      "topjobs_lk": 116,
       "xpress_jobs": 44
     },
     "min_match_score_threshold": 70
@@ -10078,6 +10078,117 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001583678",
+      "external_id": "0001583678",
+      "source": "topjobs_lk",
+      "title": "Executive - Server Infrastructure & System Software",
+      "company": "Singer (Sri Lanka) PLC",
+      "location": "Colombo 5, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=11&ac=DEFZZZ&jc=0001583678&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Singer (Sri Lanka) PLC. Location: Colombo 5, Sri Lanka. Closing: Fri Jan 01 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Fri Dec 18 2026",
+      "discovered_at": "2026-12-18T09:23:00.305296",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Executive - Server Infrastructure & System Software",
+          "Company: Singer (Sri Lanka) PLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Singer (Sri Lanka) PLC for Executive - Server Infrastructure & System Software. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001583829",
+      "external_id": "0001583829",
+      "source": "topjobs_lk",
+      "title": "MLOPS Engineer",
+      "company": "ORYSYS Limited",
+      "location": "Colombo 3, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=DEFZZZ&jc=0001583829&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: ORYSYS Limited. Location: Colombo 3, Sri Lanka. Closing: Fri Jan 01 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Fri Dec 18 2026",
+      "discovered_at": "2026-12-18T09:22:58.484321",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: MLOPS Engineer",
+          "Company: ORYSYS Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at ORYSYS Limited for MLOPS Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502078193",
+      "external_id": "4502078193",
+      "source": "linkedin_guest",
+      "title": "Software Engineer Intern (UnPaid)",
+      "company": "Ryzite",
+      "location": "Kilinochchi District, Northern Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-unpaid-at-ryzite-4502078193",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-18T09:22:51.625373",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern (UnPaid)",
+          "Company: Ryzite"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ryzite for Software Engineer Intern (UnPaid). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
