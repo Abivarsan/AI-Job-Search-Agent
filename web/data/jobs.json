@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T19:39:40.429617Z",
+    "generated_at": "2026-12-18T00:23:06.520695Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 784
+    "total_count": 785
   },
   "stats": {
-    "total_jobs": 784,
-    "evaluated_jobs": 784,
-    "high_matches": 784,
+    "total_jobs": 785,
+    "evaluated_jobs": 785,
+    "high_matches": 785,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 146,
-      "linkedin_guest": 316,
+      "linkedin_guest": 317,
       "linkedin_posts": 144,
       "rooster_jobs": 20,
       "topjobs_lk": 114,
@@ -10078,6 +10078,42 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502327216",
+      "external_id": "4502327216",
+      "source": "linkedin_guest",
+      "title": "DevOps / Platform Engineer",
+      "company": "Comun Labs",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/devops-platform-engineer-at-comun-labs-4502327216",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "21 hours ago",
+      "discovered_at": "2026-12-18T00:22:58.665128",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: DevOps / Platform Engineer",
+          "Company: Comun Labs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Comun Labs for DevOps / Platform Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
