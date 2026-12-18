@@ -1,25 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T09:23:04.043317Z",
+    "generated_at": "2026-12-18T17:38:45.858480Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 788
+    "total_count": 800
   },
   "stats": {
-    "total_jobs": 788,
-    "evaluated_jobs": 788,
-    "high_matches": 788,
+    "total_jobs": 800,
+    "evaluated_jobs": 800,
+    "high_matches": 800,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 146,
-      "linkedin_guest": 318,
+      "linkedin_guest": 320,
       "linkedin_posts": 144,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
-      "xpress_jobs": 44
+      "xpress_jobs": 54
     },
     "min_match_score_threshold": 70
   },
@@ -1079,6 +1079,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_364327",
+      "external_id": "364327",
+      "source": "xpress_jobs",
+      "title": "Associate Software Engineer Department Of It Sri Lanka Institute Of In",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/364327/associate-software-engineer-department-of-it-sri-lanka-institute-of-information-technology-sliit",
+      "description": "Vacancy on Xpress.jobs: Associate Software Engineer Department Of It Sri Lanka Institute Of Information Technology Sliit. Apply directly at https://xpress.jobs/jobs/view/364327/associate-software-engineer-department-of-it-sri-lanka-institute-of-information-technology-sliit.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:23.682837",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer Department Of It Sri Lanka Institute Of In",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Associate Software Engineer Department Of It Sri Lanka Institute Of In. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10078,6 +10115,413 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_363270",
+      "external_id": "363270",
+      "source": "xpress_jobs",
+      "title": "Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/363270/technical-officer-nugegoda-ripoma-property-developers-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/363270/technical-officer-nugegoda-ripoma-property-developers-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:42.631018",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_362881",
+      "external_id": "362881",
+      "source": "xpress_jobs",
+      "title": "Sales Officers Male One Realty Developers",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/362881/sales-officers-male-one-realty-developers",
+      "description": "Vacancy on Xpress.jobs: Sales Officers Male One Realty Developers. Apply directly at https://xpress.jobs/jobs/view/362881/sales-officers-male-one-realty-developers.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:41.019600",
+      "status": "EVALUATED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sales Officers Male One Realty Developers",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sales Officers Male One Realty Developers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_363748",
+      "external_id": "363748",
+      "source": "xpress_jobs",
+      "title": "Technical Assistant Pos Hardware Software Support Welisara Ragama Iya ",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/363748/technical-assistant-pos-hardware-software-support-welisara-ragama-iya-pos-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Technical Assistant Pos Hardware Software Support Welisara Ragama Iya Pos Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/363748/technical-assistant-pos-hardware-software-support-welisara-ragama-iya-pos-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:34.343170",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Technical Assistant Pos Hardware Software Support Welisara Ragama Iya ",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Technical Assistant Pos Hardware Software Support Welisara Ragama Iya . Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_364278",
+      "external_id": "364278",
+      "source": "xpress_jobs",
+      "title": "Full Stack Backend Developer Php Laravel Pc Recruitments",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/364278/full-stack-backend-developer-php-laravel-pc-recruitments",
+      "description": "Vacancy on Xpress.jobs: Full Stack Backend Developer Php Laravel Pc Recruitments. Apply directly at https://xpress.jobs/jobs/view/364278/full-stack-backend-developer-php-laravel-pc-recruitments.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:32.618304",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Backend Developer Php Laravel Pc Recruitments",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Full Stack Backend Developer Php Laravel Pc Recruitments. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_364248",
+      "external_id": "364248",
+      "source": "xpress_jobs",
+      "title": "Backend Game Developer Pc Recruitments",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/364248/backend-game-developer-pc-recruitments",
+      "description": "Vacancy on Xpress.jobs: Backend Game Developer Pc Recruitments. Apply directly at https://xpress.jobs/jobs/view/364248/backend-game-developer-pc-recruitments.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:30.897178",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Backend Game Developer Pc Recruitments",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Backend Game Developer Pc Recruitments. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_364247",
+      "external_id": "364247",
+      "source": "xpress_jobs",
+      "title": "Frontend Game Developer Pc Recruitments",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/364247/frontend-game-developer-pc-recruitments",
+      "description": "Vacancy on Xpress.jobs: Frontend Game Developer Pc Recruitments. Apply directly at https://xpress.jobs/jobs/view/364247/frontend-game-developer-pc-recruitments.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:29.041115",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Frontend Game Developer Pc Recruitments",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Frontend Game Developer Pc Recruitments. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_363695",
+      "external_id": "363695",
+      "source": "xpress_jobs",
+      "title": "Software Engineer Industrial Machinery Division Hayleys Aventura Pvt L",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/363695/software-engineer-industrial-machinery-division-hayleys-aventura-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Software Engineer Industrial Machinery Division Hayleys Aventura Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/363695/software-engineer-industrial-machinery-division-hayleys-aventura-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:27.313282",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Industrial Machinery Division Hayleys Aventura Pvt L",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Software Engineer Industrial Machinery Division Hayleys Aventura Pvt L. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_364587",
+      "external_id": "364587",
+      "source": "xpress_jobs",
+      "title": "Graphic Interior Designer Colombo 04 Coral Property Developers Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/364587/graphic-interior-designer-colombo-04-coral-property-developers-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Graphic Interior Designer Colombo 04 Coral Property Developers Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/364587/graphic-interior-designer-colombo-04-coral-property-developers-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:25.550949",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Graphic Interior Designer Colombo 04 Coral Property Developers Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Graphic Interior Designer Colombo 04 Coral Property Developers Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_363714",
+      "external_id": "363714",
+      "source": "xpress_jobs",
+      "title": "Assistant Professor Department Of Software Engineering Faculty Of Comp",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/363714/assistant-professor-department-of-software-engineering-faculty-of-computing-sri-lanka-institute-of-information-technology-sliit",
+      "description": "Vacancy on Xpress.jobs: Assistant Professor Department Of Software Engineering Faculty Of Computing Sri Lanka Institute Of Information Technology Sliit. Apply directly at https://xpress.jobs/jobs/view/363714/assistant-professor-department-of-software-engineering-faculty-of-computing-sri-lanka-institute-of-information-technology-sliit.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-18T17:38:21.946950",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Assistant Professor Department Of Software Engineering Faculty Of Comp",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Assistant Professor Department Of Software Engineering Faculty Of Comp. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502949311",
+      "external_id": "4502949311",
+      "source": "linkedin_guest",
+      "title": "Quality Assurance Engineer",
+      "company": "EverestX Technologies",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/quality-assurance-engineer-at-everestx-technologies-4502949311",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-18T17:38:16.375260",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Quality Assurance Engineer",
+          "Company: EverestX Technologies"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at EverestX Technologies for Quality Assurance Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4502929947",
+      "external_id": "4502929947",
+      "source": "linkedin_guest",
+      "title": "Sr.Specialist AI Engineer",
+      "company": "no name",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/sr-specialist-ai-engineer-at-no-name-4502929947",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-18T17:38:10.881012",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sr.Specialist AI Engineer",
+          "Company: no name"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at no name for Sr.Specialist AI Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
