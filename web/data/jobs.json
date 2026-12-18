@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T17:38:45.858480Z",
+    "generated_at": "2026-12-18T21:50:17.679450Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 800
+    "total_count": 803
   },
   "stats": {
-    "total_jobs": 800,
-    "evaluated_jobs": 800,
-    "high_matches": 800,
+    "total_jobs": 803,
+    "evaluated_jobs": 803,
+    "high_matches": 803,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 146,
-      "linkedin_guest": 320,
-      "linkedin_posts": 144,
+      "linkedin_guest": 321,
+      "linkedin_posts": 146,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -1079,6 +1079,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534646559104262145",
+      "external_id": "7534646559104262145",
+      "source": "linkedin_posts",
+      "title": "Full-Stack Developer",
+      "company": "Cloudageio",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ro.linkedin.com/posts/andrei-caunic-a0060b132_cloudageio-outsourcing-hiring-activity-7534646559104262145-ydvH",
+      "description": "📩 Apply / Contact Email: contact@cloudageio.com\n👤 Posted by: Andrei Caunic\n\n---\n🔷 Z111 | Senior Full-Stack Developer (Vue 3 / Kotlin-Java) | Remote | 💰 230-280 €/day\n\nLa CloudAge IO căutăm un Senior Full-Stack Developer pentru un partener enterprise din zona retail & e-commerce.\n\nVei sprijini o echipă de produs aflată în tranziție: predai CMS-ul intern către o altă echipă, păstrând operațiunile stabile, și vei dezvolta zona de Promotions și viitorul scope de Loyalty, cu focus pe Customer Engagement. Lucrezi full-stack, cu Vue 3 și TypeScript pe frontend și Kotlin/Java cu Spring Boot pe backend. Participarea la on-call este obligatorie.\n\nRolul este full remote, cu start pe 04.01.2027, până pe 30.06.2027, cu posibilitate de prelungire pe termen lung.\n\n📩 Astept CVurile si recomandarile voastre la adresa: contact@cloudageio.com\n\n🔷 Must Have\n• Vue 3 and TypeScript\n• Strong Kotlin and/or Java with Spring Boot\n• Some experience with Kubernetes and DevOps practices\n• Regular, daily use of AI-assisted development tools\n• Willingness to take part in on-call support — mandatory\n\n🔷 Nice to Have\n• Nuxt 3 and/or Nuxt 4\n\n#CloudAgeIO #Outsourcing #Hiring #FullStackDeveloper #VueJS #KotlinDeveloper #JavaDeveloper",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-04",
+      "discovered_at": "2026-12-18T21:50:14.066146",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Spring Boot",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Developer",
+          "Company: Cloudageio"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Cloudageio for Full-Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10115,6 +10153,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539655433066696704",
+      "external_id": "7539655433066696704",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Techtalent",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ro.linkedin.com/posts/silvana-oprea-35796138_senior-software-engineer-c-network-activity-7539655433066696704-U_hd",
+      "description": "📩 Apply / Contact Email: silvana.oprea@techtalent.ro\n👤 Posted by: Silvana Oprea\n\n---\n🚀 Senior Software Engineer (C++) - Network Observability and Cybersecurity | Remote - Romania | CIM / B2B\nCautam un Senior Software Engineer cu experienta solida in C/C++, pentru dezvoltarea unei platforme high-performance de network observability si cybersecurity, care proceseaza volume masive de date si necesita performanta si scalabilitate ridicate.\nCe vei face:\n- Dezvoltare si optimizare intr-un codebase C++ complex si matur.\n- Design si implementare de functionalitati pentru sisteme distribuite, cu volume mari de date.\n- Utilizarea AI coding tools (Claude sau similare) pentru dezvoltare, cu responsabilitate asupra review-ului si validarii codului generat.\n- Code review, refactoring, optimizare de performanta si testare automata.\n- Colaborare cu echipele de Engineering si QA, participare la decizii tehnice si mentoring.\nMust-have:\n- Minimum 5 ani experienta in software development;  cunostinte solide de C/C++ si experienta cu codebase-uri mari/legacy.\n- Experienta in software design, data modeling si distributed systems.\n- Experienta practica in utilizarea AI coding tools in proiecte reale.\n- Capacitatea de a scrie specificatii tehnice si acceptance criteria.\nTech stack and skills:\n- Agentic coding si CLI-based workflows.\n- Linux, Windows, Visual Studio, Docker.\n- SQL/NoSQL, PostgreSQL, time-series si columnar databases.\n- TCP/IP, OSI Layer 7, REST APIs, event streaming si message queues.\n- Cloud-native architectures si optimizarea sistemelor high-throughput.\nCautam un inginer hands-on, cu gandire arhitecturala, autonomie tehnica si capacitatea de a folosi AI ca instrument de lucru, evaluand critic si asumandu-si calitatea codului livrat.\n📍 Remote – Romania\n📄 CIM / B2B\n📩 CV-uri: silvana.oprea@techtalent.ro\n#Hiring #CPlusPlus #Cpp #SeniorSoftwareEngineer #AIcoding #ClaudeAI #Cybersecurity #NetworkObservability #DistributedSystems #RemoteJobs #Romania",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-18",
+      "discovered_at": "2026-12-18T21:50:12.221604",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Techtalent"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Techtalent for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504143735",
+      "external_id": "4504143735",
+      "source": "linkedin_guest",
+      "title": "Full Stack Intern",
+      "company": "SprintCode Labs",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-intern-at-sprintcode-labs-4504143735",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-18T21:50:07.028063",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Intern",
+          "Company: SprintCode Labs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SprintCode Labs for Full Stack Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
