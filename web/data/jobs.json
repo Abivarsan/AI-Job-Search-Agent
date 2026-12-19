@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T16:53:44.493681Z",
+    "generated_at": "2026-12-19T21:08:07.208483Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 807
+    "total_count": 809
   },
   "stats": {
-    "total_jobs": 807,
-    "evaluated_jobs": 807,
-    "high_matches": 807,
+    "total_jobs": 809,
+    "evaluated_jobs": 809,
+    "high_matches": 809,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 149,
-      "linkedin_guest": 322,
-      "linkedin_posts": 146,
+      "linkedin_guest": 323,
+      "linkedin_posts": 147,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -10153,6 +10153,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539136977502224386",
+      "external_id": "7539136977502224386",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "INOVIXA BUSINESS GROUP",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://id.linkedin.com/posts/inovixagroup_inovixa-hiring-careeropportunity-activity-7539136977502224386-8jwD",
+      "description": "📩 Apply / Contact Email: careers@inovixa.biz.id.\n🔗 Direct Link in Post: https://lnkd.in/gjvF4hzf\n👤 Posted by: INOVIXA BUSINESS GROUP\n\n---\nWe're Hiring!\n\nINOVIXA BUSINESS GROUP membuka kesempatan bagi talenta yang ingin bertumbuh dan berkontribusi bersama kami di bidang:\n\n• Marketing\n• Business Development\n• Software Engineering\n\nKami menawarkan sistem kerja remote, waktu kerja fleksibel, dan remunerasi berbasis proyek.\n\nTertarik bergabung? Kunjungi https://lnkd.in/gjvF4hzf atau kirimkan CV melalui careers@inovixa.biz.id.\n\nLet's grow together.\n\n#INOVIXA #Hiring #CareerOpportunity #SoftwareEngineering #BusinessDevelopment",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-17",
+      "discovered_at": "2026-12-19T21:08:03.561423",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: INOVIXA BUSINESS GROUP"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at INOVIXA BUSINESS GROUP for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503371834",
+      "external_id": "4503371834",
+      "source": "linkedin_guest",
+      "title": "INTERN SOFTWARE SUPPORT ENGINEER",
+      "company": "Infoxty Technologies",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/intern-software-support-engineer-at-infoxty-technologies-4503371834",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-19T21:07:57.465851",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: INTERN SOFTWARE SUPPORT ENGINEER",
+          "Company: Infoxty Technologies"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Infoxty Technologies for INTERN SOFTWARE SUPPORT ENGINEER. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
