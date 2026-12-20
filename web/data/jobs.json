@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T17:08:34.463338Z",
+    "generated_at": "2026-12-20T21:25:03.197542Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 812
+    "total_count": 813
   },
   "stats": {
-    "total_jobs": 812,
-    "evaluated_jobs": 812,
-    "high_matches": 812,
+    "total_jobs": 813,
+    "evaluated_jobs": 813,
+    "high_matches": 813,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 150,
       "linkedin_guest": 323,
-      "linkedin_posts": 149,
+      "linkedin_posts": 150,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -10191,6 +10191,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538786776241356800",
+      "external_id": "7538786776241356800",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Backend",
+      "company": "Zacchaeus tha’ Great (LinkedIn Post)",
+      "location": "Fully Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/zacchaeus-tha’-great-49a199133_software-engineer-backend-apply-on-job-activity-7538786776241356800-N0tL",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gQQgvzYJ\n👤 Posted by: Zacchaeus tha’ Great\n\n---\n🚀 NOW HIRING: SOFTWARE ENGINEER – BACKEND | REMOTE\n\nmicro1 is recruiting 100 Backend Software Engineers for an exciting project-based opportunity supporting the development of advanced AI systems.\n\nThis role is ideal for experienced developers who enjoy solving complex engineering problems, debugging software, implementing features, and optimizing performance.\n\n💰 Compensation: $50–$100/hour\n🌎 Location: Fully Remote\n⏰ Commitment: Approximately 15 hours per week\n📋 Engagement: Project-Based / Paid Per Approved Task\n👥 Openings: 100\n\nRequired Technical Skills:\n\n* Python3\n* Java\n* Rust\n* C++\n* TypeScript\n* Algorithms and data structures\n* Bug fixing and troubleshooting\n* Feature implementation\n* Codebase refactoring\n* Performance optimization\n\nWhat You’ll Be Doing:\n\nYou’ll create realistic software engineering challenges using real-world repositories, develop reproducible testing environments, build deterministic verifiers, and provide reference solutions to help evaluate and improve frontier AI models.\n\nApplication Process:\n\n1. Submit your application and screening questions.\n2. Complete the AI interview.\n3. Profile review.\n4. Complete onboarding and get started.\n\nQualified candidates should be prepared to begin within 24–48 hours of completing onboarding.\n\n📩 Interested? Apply here:\n\n[https://lnkd.in/gQQgvzYJ]\n\nKnow a developer who would be a great fit? Share this opportunity with them!\n\n#micro1 #SoftwareEngineering #BackendEngineering #RemoteJobs #PythonDeveloper #JavaDeveloper #Rust #ArtificialIntelligence #TechCareers #Hiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-16",
+      "discovered_at": "2026-12-20T21:24:59.608410",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Backend",
+          "Company: Zacchaeus tha’ Great (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Zacchaeus tha’ Great (LinkedIn Post) for Software Engineer Backend. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
