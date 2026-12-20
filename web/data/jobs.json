@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T21:08:07.208483Z",
+    "generated_at": "2026-12-20T04:40:15.188955Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 809
+    "total_count": 810
   },
   "stats": {
-    "total_jobs": 809,
-    "evaluated_jobs": 809,
-    "high_matches": 809,
+    "total_jobs": 810,
+    "evaluated_jobs": 810,
+    "high_matches": 810,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 149,
       "linkedin_guest": 323,
-      "linkedin_posts": 147,
+      "linkedin_posts": 148,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -1079,6 +1079,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7533770512104321024",
+      "external_id": "7533770512104321024",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Md. Tanvir (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/mdtanvirsiam_hiring-remotejobs-fullstackdeveloper-share-7533770512104321024-W3gS",
+      "description": "👤 Posted by: Md. Tanvir\n\n---\n🚀 We’re Hiring a Full Stack Developer (Remote)\n\nHey Creative Developers! 👋\nOur agency, Full Stack Website Developer, is growing, and we’re looking for a skilled, reliable Full Stack Developer to join our remote team for long-term collaboration.\n\nWe work with international founders and businesses to build real, impactful products from the ground up ranging from SaaS MVPs and marketplaces to custom CRMs and AI-powered web apps.\n\nInstead of a stiff corporate checklist, here’s what working with us actually looks like:\n\nWhat you’ll be doing:\n-Building complete, responsive web apps from start to finish\n-Crafting clean frontends and solid backend APIs\n-Designing databases and integrating payments (like Stripe) or AI workflows\n-Working directly with us to turn client ideas into smooth, fast, production-ready products\n\nThe tech stack we love:\nFrontend: React.js, Next.js, TypeScript, Tailwind CSS\nBackend: Node.js, Express.js, or NestJS\nDatabase & Cloud: PostgreSQL, MongoDB, Supabase/Firebase, AWS, Vercel\nNice to have: Experience with OpenAI/Claude APIs or automation tools like n8n\n\nWho we’re looking for:\n-You have real-world experience shipping full-stack projects (not just tutorials)\n-You care about clean code, good UI/UX, and performance\n-You communicate clearly, take ownership, and hit deadlines without needing to be micromanaged\n-You want a steady, long-term partnership rather than a quick one-off gig\n\nWhat’s in it for you:\n-Competitive fixed monthly pay (or flexible project-based setup)\n-100% remote work from wherever you're most productive\n-Consistent international projects with zero boring filler work\n-A supportive, builder-first environment where you can grow with us\n\nWe’re not looking for someone who just closes tickets we want a true builder who takes pride in their craft.\n\n📩 Sound like you? \nShoot me a DM with a quick intro, your GitHub or portfolio link, and 1–2 projects you’re really proud of. Let’s chat!\n\nKnow someone who might be a good fit? Feel free to share this post! 🙌\n\nMd. Tanvir \nFounder & CEO, \nFull Stack Website Developer\n\n#Hiring #RemoteJobs #FullStackDeveloper #WebDevelopment #ReactJS #NextJS #NodeJS #TypeScript #TechJobs #RemoteWork #SaaS #SoftwareDeveloper #WorkFromHome #RemoteOpportunities #DeveloperJobs #HiringNow",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-02",
+      "discovered_at": "2026-12-20T04:40:10.719567",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Md. Tanvir (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Md. Tanvir (LinkedIn Post) for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
