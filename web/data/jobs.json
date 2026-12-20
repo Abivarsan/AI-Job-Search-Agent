@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T04:40:15.188955Z",
+    "generated_at": "2026-12-20T11:56:26.787276Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 810
+    "total_count": 811
   },
   "stats": {
-    "total_jobs": 810,
-    "evaluated_jobs": 810,
-    "high_matches": 810,
+    "total_jobs": 811,
+    "evaluated_jobs": 811,
+    "high_matches": 811,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 149,
       "linkedin_guest": 323,
-      "linkedin_posts": 148,
+      "linkedin_posts": 149,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -10194,6 +10194,43 @@
       }
     },
     {
+      "id": "lipost_7538996065673375745",
+      "external_id": "7538996065673375745",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Backend",
+      "company": "Me H. (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/me-h-06b914284_hiring-remotejobs-backendengineer-activity-7538996065673375745-DJeR",
+      "description": "📩 Apply / Contact Email: mztalentpartners@gmail.com\n👤 Posted by: Me H.\n\n---\nHiring: Remote Backend Software Engineer (Freelance / Contract) 💻🚀\n\nWe are looking for experienced Backend Software Engineers to join an exciting remote AI training project. You will work on building realistic, challenging coding environments to test and train frontier AI models.\n\nRole Snapshot:\n• Role: Software Engineer – Backend\n• Engagement: Project-based / Contractor (~15 hours/week, flexible schedule)\n• Location: 100% Remote\n• Compensation: $50 – $100/hour (Output-based, paid per approved task)\n• Start Timeline: Immediate (Roles typically fill within 48 hours)\n\nWhat You’ll Do:\n• Design realistic, complex coding tasks from real repositories (subtle bug fixing, non-trivial feature implementation, codebase refactoring, and performance optimization).\n• Build reproducible environments and write deterministic verifiers to evaluate AI-generated solutions.\n• Provide clean, working reference solutions.\n\nWhat We’re Looking For:\n• Strong hands-on expertise in at least one of the following: Python3, Java, Rust, Go, C++, or TypeScript.\n• Deep understanding of algorithms, data structures, and core software engineering principles.\n• Proven experience debugging complex systems, refactoring large codebases, and optimizing performance.\n• Strong documentation and technical communication skills. (Prior AI experience is not required—just a keen interest in solving tough engineering problems!)\n\nHow to Apply:\nInterested candidates can share their updated resume at mztalentpartners@gmail.com with the subject line: Application – Backend Software Engineer (Remote).\n\n#Hiring #RemoteJobs #BackendEngineer #SoftwareEngineering #Python #Java #Rust #Golang #CPlusPlus #TypeScript #FreelanceJobs #ContractJobs #AITraining #TechHiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-16",
+      "discovered_at": "2026-12-20T11:56:21.539320",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Backend",
+          "Company: Me H. (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Me H. (LinkedIn Post) for Software Engineer Backend. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
       "id": "lipost_7539136977502224386",
       "external_id": "7539136977502224386",
       "source": "linkedin_posts",
@@ -10539,7 +10576,7 @@
       "experience_level": "Entry / Associate",
       "posted_date": "Recent",
       "discovered_at": "2026-12-18T17:38:41.019600",
-      "status": "EVALUATED",
+      "status": "NOTIFIED",
       "user_status": "NEW",
       "user_notes": "",
       "evaluation": {
