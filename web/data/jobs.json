@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T11:56:26.787276Z",
+    "generated_at": "2026-12-20T17:08:34.463338Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 811
+    "total_count": 812
   },
   "stats": {
-    "total_jobs": 811,
-    "evaluated_jobs": 811,
-    "high_matches": 811,
+    "total_jobs": 812,
+    "evaluated_jobs": 812,
+    "high_matches": 812,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 149,
+      "itpro_lk": 150,
       "linkedin_guest": 323,
       "linkedin_posts": 149,
       "rooster_jobs": 20,
@@ -10191,6 +10191,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16164",
+      "external_id": "16164",
+      "source": "itpro_lk",
+      "title": "Full-Stack Developer & Systems Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16164/full-stack-developer-systems-engineer-at-macs-technologies/",
+      "description": "Software engineering opening on ITPro.lk: Full-Stack Developer & Systems Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-20T17:08:31.350798",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Developer & Systems Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full-Stack Developer & Systems Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
