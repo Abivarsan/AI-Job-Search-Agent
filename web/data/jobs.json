@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T21:25:03.197542Z",
+    "generated_at": "2026-12-21T05:08:51.691543Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 813
+    "total_count": 817
   },
   "stats": {
-    "total_jobs": 813,
-    "evaluated_jobs": 813,
-    "high_matches": 813,
+    "total_jobs": 817,
+    "evaluated_jobs": 817,
+    "high_matches": 817,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 150,
-      "linkedin_guest": 323,
-      "linkedin_posts": 150,
+      "itpro_lk": 151,
+      "linkedin_guest": 325,
+      "linkedin_posts": 151,
       "rooster_jobs": 20,
       "topjobs_lk": 116,
       "xpress_jobs": 54
@@ -10191,6 +10191,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16167",
+      "external_id": "16167",
+      "source": "itpro_lk",
+      "title": "Forward Deployed Engineer - Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16167/forward-deployed-engineer-internship-at-pandyt/",
+      "description": "Software engineering opening on ITPro.lk: Forward Deployed Engineer - Internship at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-21T05:08:47.667489",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Forward Deployed Engineer - Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Forward Deployed Engineer - Internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538974332975403009",
+      "external_id": "7538974332975403009",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Dhanraj G (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/dhanraj-shinemaven_were-hiring-software-engineer-backend-share-7538974332975403009-O03F",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/dmyGVYX2\n👤 Posted by: Dhanraj G\n\n---\nWe’re Hiring!\nSoftware Engineer – Backend | Remote | Contract\nLooking for experienced backend engineers who are strong in coding, problem-solving, and system design.\nKey Details:\nExperience: 3–5 Years\nWork Mode: 100% Remote\nEngagement: Contract\nCompensation: $50–$100/hour\nSkills: Python, Java, Go, Rust, C++, TypeScript\nStrong DSA and problem-solving skills required.\nInterested candidates can check the complete JD and apply directly:\nhttps://lnkd.in/dmyGVYX2",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-16",
+      "discovered_at": "2026-12-21T05:08:45.719819",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Dhanraj G (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Dhanraj G (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504542826",
+      "external_id": "4504542826",
+      "source": "linkedin_guest",
+      "title": "Business Intelligence Engineer",
+      "company": "InTalent Asia",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/business-intelligence-engineer-at-intalent-asia-4504542826",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "55 minutes ago",
+      "discovered_at": "2026-12-21T05:08:39.814031",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Business Intelligence Engineer",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Business Intelligence Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504552445",
+      "external_id": "4504552445",
+      "source": "linkedin_guest",
+      "title": "Full Stack Engineer",
+      "company": "Voigue",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-engineer-at-voigue-4504552445",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-21T05:08:32.906952",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Engineer",
+          "Company: Voigue"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Voigue for Full Stack Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
