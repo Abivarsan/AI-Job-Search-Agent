@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:08:51.691543Z",
+    "generated_at": "2026-12-21T14:52:50.500865Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 817
+    "total_count": 825
   },
   "stats": {
-    "total_jobs": 817,
-    "evaluated_jobs": 817,
-    "high_matches": 817,
+    "total_jobs": 825,
+    "evaluated_jobs": 825,
+    "high_matches": 825,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 151,
-      "linkedin_guest": 325,
-      "linkedin_posts": 151,
+      "linkedin_guest": 329,
+      "linkedin_posts": 153,
       "rooster_jobs": 20,
-      "topjobs_lk": 116,
+      "topjobs_lk": 118,
       "xpress_jobs": 54
     },
     "min_match_score_threshold": 70
@@ -10191,6 +10191,302 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001584357",
+      "external_id": "0001584357",
+      "source": "topjobs_lk",
+      "title": "PHP - Software Engineer",
+      "company": "Senska (Private) Limited",
+      "location": "Colombo 6, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=4&ac=DEFZZZ&jc=0001584357&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Senska (Private) Limited. Location: Colombo 6, Sri Lanka. Closing: Mon Jan 04 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 21 2026",
+      "discovered_at": "2026-12-21T14:52:47.087269",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: PHP - Software Engineer",
+          "Company: Senska (Private) Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Senska (Private) Limited for PHP - Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001584566",
+      "external_id": "0001584566",
+      "source": "topjobs_lk",
+      "title": "Full Stack Data Engineer (1)",
+      "company": "DirectFN",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=0&ac=0000000492&jc=0001584566&ec=0000000661&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: DirectFN. Location: Sri Lanka. Closing: Mon Jan 04 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 21 2026",
+      "discovered_at": "2026-12-21T14:52:45.262328",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Data Engineer (1)",
+          "Company: DirectFN"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DirectFN for Full Stack Data Engineer (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539295304760659969",
+      "external_id": "7539295304760659969",
+      "source": "linkedin_posts",
+      "title": "Software Developer",
+      "company": "Yulia Kotygoroshko (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://ua.linkedin.com/posts/yulia-kotygoroshko-312581178_hiring-rust-deftech-activity-7539295304760659969-T5UJ",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/djVWjwJn\n👤 Posted by: Yulia Kotygoroshko\n\n---\n🚀 Шукаю Rust Software Developer у DefTech-команду!\nШукаємо спеціаліста, який має:\n▪️ Від 4 років комерційного досвіду розробки на Rust.\n▪️ Розуміння системної розробки, асинхронності та багатопоточності.\n▪️ Досвід роботи з високопродуктивними системами.\n▪️ Розуміння кінематики та базової фізики руху.\nПропонуємо:\n🔹 Віддалений формат роботи.\n🔹 Бронювання.\nБільше кар'єрних можливостей у DefTech:\n🔗 https://lnkd.in/djVWjwJn\nЯкщо серед ваших контактів є спеціалісти, які цікавляться DefTech або розглядають можливість переходу в цю сферу, — поділіться з ними посиланням. Можливо, саме тут їхній наступний професійний виклик 🙌\n#Hiring #Rust #DefTech #MilTech #Remote #Recruitment #Engineering",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-17",
+      "discovered_at": "2026-12-21T14:52:43.452055",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Developer",
+          "Company: Yulia Kotygoroshko (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Yulia Kotygoroshko (LinkedIn Post) for Software Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538684784798134273",
+      "external_id": "7538684784798134273",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Backend (100 openings)",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Fully remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_hiring-backenddeveloper-softwareengineer-activity-7538684784798134273-aQqN",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nWe're hiring: Software Engineer, Backend 💻\nBackend engineers: get paid to build the coding challenges that test frontier AI.\n🔹 Role: Software Engineer, Backend (100 openings)\n🔹 Pay: $50-$100/hr, project-based (paid per approved task)\n🔹 Location: Fully remote\n🔹 Type: Contractor, ~15 hrs/week\n🔹 Skills: hands-on expertise in at least one of Python, Java, Rust, Go, C++ or TypeScript\n🔹 No prior AI experience needed\nYou'll: create realistic coding tasks from real repositories (subtle bugs, new features, refactoring, performance work), build reproducible environments, and write reference solutions with verifiers.\nHiring fast: the listing says roles are typically filled within 48 hours.\n\n👉 Apply here: link in the first comment 👇\nKnow a backend engineer who'd be a fit? Tag them. ♻️\n\n#Hiring #BackendDeveloper #SoftwareEngineer #Python #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-15",
+      "discovered_at": "2026-12-21T14:52:41.671541",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Backend (100 openings)",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Software Engineer Backend (100 openings). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503678214",
+      "external_id": "4503678214",
+      "source": "linkedin_guest",
+      "title": "UI/UX Engineer",
+      "company": "Pambahinna Super App",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ui-ux-engineer-at-pambahinna-super-app-4503678214",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-21T14:52:36.614748",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: UI/UX Engineer",
+          "Company: Pambahinna Super App"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Pambahinna Super App for UI/UX Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503657708",
+      "external_id": "4503657708",
+      "source": "linkedin_guest",
+      "title": "BI Developer",
+      "company": "Dialog Finance PLC",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/bi-developer-at-dialog-finance-plc-4503657708",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-21T14:52:30.745321",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: BI Developer",
+          "Company: Dialog Finance PLC"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Dialog Finance PLC for BI Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503661613",
+      "external_id": "4503661613",
+      "source": "linkedin_guest",
+      "title": "Trainee Software Engineer",
+      "company": "99x",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/trainee-software-engineer-at-99x-4503661613",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-21T14:52:25.558163",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Trainee Software Engineer",
+          "Company: 99x"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at 99x for Trainee Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503660753",
+      "external_id": "4503660753",
+      "source": "linkedin_guest",
+      "title": "Intern - Software Engineer",
+      "company": "Mindox Techno",
+      "location": "Jaffna, Northern Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/intern-software-engineer-at-mindox-techno-4503660753",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-21T14:52:20.162737",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Intern - Software Engineer",
+          "Company: Mindox Techno"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Mindox Techno for Intern - Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
