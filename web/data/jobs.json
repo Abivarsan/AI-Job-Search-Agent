@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T14:52:50.500865Z",
+    "generated_at": "2026-12-21T22:29:21.245470Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 825
+    "total_count": 828
   },
   "stats": {
-    "total_jobs": 825,
-    "evaluated_jobs": 825,
-    "high_matches": 825,
+    "total_jobs": 828,
+    "evaluated_jobs": 828,
+    "high_matches": 828,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 151,
-      "linkedin_guest": 329,
-      "linkedin_posts": 153,
+      "itpro_lk": 152,
+      "linkedin_guest": 330,
+      "linkedin_posts": 154,
       "rooster_jobs": 20,
       "topjobs_lk": 118,
       "xpress_jobs": 54
@@ -1079,6 +1079,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534300720561467393",
+      "external_id": "7534300720561467393",
+      "source": "linkedin_posts",
+      "title": "Associate Software Engineer - DevOps",
+      "company": "ApexTech Career",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/apextech-career_hiring-jobs-associate-activity-7534300720561467393-QlLl",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/eDV6P3Hw\n👤 Posted by: ApexTech Career\n\n---\n🚀 WE ARE HIRING: Associate Software Engineer - DevOps 🚀\n\nDevsinc is looking for a talented Associate Software Engineer - DevOps to join our team in Lahore, PPB, Pakistan (Remote)!\n\n📝 Job Summary:\nLooking for a hands-on engineer to improve DevOps infrastructure, automated deployments, and cloud CI/CD workflows.\n\n💰 Pay & Compensation:\nNot specified\n\nKey Responsibilities & Requirements:\n• 2-4 years of DevOps or engineering experience\n• Solid Linux systems administration and scripting\n• Bachelor's degree or equivalent experience\n• Strong troubleshooting and collaboration skills\n\n🛠 Required Skills:\n• OpenStack\n• Ceph\n• Kubernetes\n• Docker\n• Python\n• Ansible\n• Jenkins\n• Linux\n\n🎁 What We Offer:\n• Remote work environment\n• Cloud environment exposure\n• Continuous learning workflows\n\n🏢 About Company:\nDevsinc is a technology company providing innovative software and engineering solutions.\n\n📌 Apply Now:\nhttps://lnkd.in/eDV6P3Hw\n\nAbout Apextech\nWe source and publish the latest career opportunities from across Pakistan.\n\nFollow us for regular job updates, and share your field of interest in the comments below.\n\n#Hiring #Jobs #Associate #Software #Engineer #Devops #OpenStack #Ceph #Kubernetes #Docker #Python #Ansible #Jenkins #Linux",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-03",
+      "discovered_at": "2026-12-21T22:29:15.749849",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Software Engineer - DevOps",
+          "Company: ApexTech Career"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at ApexTech Career for Associate Software Engineer - DevOps. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10191,6 +10228,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16188",
+      "external_id": "16188",
+      "source": "itpro_lk",
+      "title": "Software Development Intern Laravel/Python",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16188/software-development-intern-laravelpython-at-csquare-technologies/",
+      "description": "Software engineering opening on ITPro.lk: Software Development Intern Laravel/Python at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-21T22:29:17.529150",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Development Intern Laravel/Python",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Development Intern Laravel/Python. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504066448",
+      "external_id": "4504066448",
+      "source": "linkedin_guest",
+      "title": "Mobile App Developer Intern",
+      "company": "VisionRoot",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/mobile-app-developer-intern-at-visionroot-4504066448",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-21T22:29:10.464356",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Mobile App Developer Intern",
+          "Company: VisionRoot"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at VisionRoot for Mobile App Developer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
