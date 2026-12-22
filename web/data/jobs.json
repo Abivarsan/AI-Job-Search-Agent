@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T22:29:21.245470Z",
+    "generated_at": "2026-12-22T06:26:53.875275Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 828
+    "total_count": 831
   },
   "stats": {
-    "total_jobs": 828,
-    "evaluated_jobs": 828,
-    "high_matches": 828,
+    "total_jobs": 831,
+    "evaluated_jobs": 831,
+    "high_matches": 831,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 152,
-      "linkedin_guest": 330,
+      "linkedin_guest": 332,
       "linkedin_posts": 154,
       "rooster_jobs": 20,
-      "topjobs_lk": 118,
+      "topjobs_lk": 119,
       "xpress_jobs": 54
     },
     "min_match_score_threshold": 70
@@ -1079,6 +1079,46 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504422466",
+      "external_id": "4504422466",
+      "source": "linkedin_guest",
+      "title": "Software Engineer Intern",
+      "company": "Veloz Marketing",
+      "location": "kandy, Central Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-intern-at-veloz-marketing-4504422466",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "17 minutes ago",
+      "discovered_at": "2026-12-22T06:26:36.402892",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Javascript",
+          "Mysql",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Veloz Marketing"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Veloz Marketing for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10228,6 +10268,79 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001584569",
+      "external_id": "0001584569",
+      "source": "topjobs_lk",
+      "title": "JAVA Full Stack  Developer (1)",
+      "company": "DirectFN",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=19&ac=0000000492&jc=0001584569&ec=0000000661&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: DirectFN. Location: Sri Lanka. Closing: Mon Jan 04 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 21 2026",
+      "discovered_at": "2026-12-22T06:26:48.909766",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: JAVA Full Stack  Developer (1)",
+          "Company: DirectFN"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DirectFN for JAVA Full Stack  Developer (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504002981",
+      "external_id": "4504002981",
+      "source": "linkedin_guest",
+      "title": "Specialist AI Engineer",
+      "company": "no name",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/specialist-ai-engineer-at-no-name-4504002981",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "13 hours ago",
+      "discovered_at": "2026-12-22T06:26:43.334015",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Specialist AI Engineer",
+          "Company: no name"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at no name for Specialist AI Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
