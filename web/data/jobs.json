@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T16:38:14.444822Z",
+    "generated_at": "2026-12-22T22:55:41.969280Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 836
+    "total_count": 839
   },
   "stats": {
-    "total_jobs": 836,
-    "evaluated_jobs": 836,
-    "high_matches": 836,
+    "total_jobs": 839,
+    "evaluated_jobs": 839,
+    "high_matches": 839,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 153,
-      "linkedin_guest": 333,
+      "itpro_lk": 155,
+      "linkedin_guest": 334,
       "linkedin_posts": 154,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
@@ -24,6 +24,45 @@
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "li_4505436597",
+      "external_id": "4505436597",
+      "source": "linkedin_guest",
+      "title": "(Junior) Software Engineer (a)",
+      "company": "Consult & Pepper AG",
+      "location": "St Gallen, Switzerland",
+      "workplace_type": "On-site",
+      "apply_url": "https://ch.linkedin.com/jobs/view/junior-software-engineer-a-at-consult-pepper-ag-4505436597",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "4 hours ago",
+      "discovered_at": "2026-12-22T22:55:30.406177",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "Java",
+          "React"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: (Junior) Software Engineer (a)",
+          "Company: Consult & Pepper AG"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Consult & Pepper AG for (Junior) Software Engineer (a). Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "li_4497785233",
       "external_id": "4497785233",
@@ -1079,6 +1118,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16210",
+      "external_id": "16210",
+      "source": "itpro_lk",
+      "title": "Junior Software Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Kandy, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16210/junior-software-developer-at-kreethya/",
+      "description": "Software engineering opening on ITPro.lk: Junior Software Developer at Sri Lankan Tech Company (Kandy, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-22T22:55:36.477409",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Junior Software Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Junior Software Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10268,6 +10344,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16209",
+      "external_id": "16209",
+      "source": "itpro_lk",
+      "title": "Intern Software Developer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Kandy, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16209/intern-software-developer-at-kreethya/",
+      "description": "Software engineering opening on ITPro.lk: Intern Software Developer at Sri Lankan Tech Company (Kandy, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-22T22:55:38.230178",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Software Developer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern Software Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
