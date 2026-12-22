@@ -1,25 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T06:26:53.875275Z",
+    "generated_at": "2026-12-22T16:38:14.444822Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 831
+    "total_count": 836
   },
   "stats": {
-    "total_jobs": 831,
-    "evaluated_jobs": 831,
-    "high_matches": 831,
+    "total_jobs": 836,
+    "evaluated_jobs": 836,
+    "high_matches": 836,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 152,
-      "linkedin_guest": 332,
+      "itpro_lk": 153,
+      "linkedin_guest": 333,
       "linkedin_posts": 154,
       "rooster_jobs": 20,
-      "topjobs_lk": 119,
-      "xpress_jobs": 54
+      "topjobs_lk": 120,
+      "xpress_jobs": 56
     },
     "min_match_score_threshold": 70
   },
@@ -10268,6 +10268,190 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_365239",
+      "external_id": "365239",
+      "source": "xpress_jobs",
+      "title": "Sales Officer Real Estate One Realty Developers",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/365239/sales-officer-real-estate-one-realty-developers",
+      "description": "Vacancy on Xpress.jobs: Sales Officer Real Estate One Realty Developers. Apply directly at https://xpress.jobs/jobs/view/365239/sales-officer-real-estate-one-realty-developers.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-22T16:38:10.891476",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sales Officer Real Estate One Realty Developers",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sales Officer Real Estate One Realty Developers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_365919",
+      "external_id": "365919",
+      "source": "xpress_jobs",
+      "title": "Cnc Programmer Universal Outsourcing Consultancy Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/365919/cnc-programmer-universal-outsourcing-consultancy-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Cnc Programmer Universal Outsourcing Consultancy Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/365919/cnc-programmer-universal-outsourcing-consultancy-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-22T16:38:08.762237",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Cnc Programmer Universal Outsourcing Consultancy Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Cnc Programmer Universal Outsourcing Consultancy Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16203",
+      "external_id": "16203",
+      "source": "itpro_lk",
+      "title": "Intern Software Engineer",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16203/intern-software-engineer-at-neirah-tech-solution/",
+      "description": "Software engineering opening on ITPro.lk: Intern Software Engineer at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-22T16:38:06.748431",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Software Engineer",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Intern Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001584736",
+      "external_id": "0001584736",
+      "source": "topjobs_lk",
+      "title": "Full - Stack Engineer - Java & React",
+      "company": "Acentura Pvt Ltd",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=6&ac=0000000494&jc=0001584736&ec=0000000666&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Acentura Pvt Ltd. Location: Colombo, Sri Lanka. Closing: Tue Jan 05 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 22 2026",
+      "discovered_at": "2026-12-22T16:38:04.707516",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full - Stack Engineer - Java & React",
+          "Company: Acentura Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Acentura Pvt Ltd for Full - Stack Engineer - Java & React. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4503522257",
+      "external_id": "4503522257",
+      "source": "linkedin_guest",
+      "title": "Applied ML Engineer",
+      "company": "Digital Turtles",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/applied-ml-engineer-at-digital-turtles-4503522257",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "20 minutes ago",
+      "discovered_at": "2026-12-22T16:37:58.403037",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Applied ML Engineer",
+          "Company: Digital Turtles"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Digital Turtles for Applied ML Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
