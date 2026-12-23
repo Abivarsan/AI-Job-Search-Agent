@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T22:55:41.969280Z",
+    "generated_at": "2026-12-23T05:45:05.883461Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 839
+    "total_count": 841
   },
   "stats": {
-    "total_jobs": 839,
-    "evaluated_jobs": 839,
-    "high_matches": 839,
+    "total_jobs": 841,
+    "evaluated_jobs": 841,
+    "high_matches": 841,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,10 +16,10 @@
     "source_breakdown": {
       "itpro_lk": 155,
       "linkedin_guest": 334,
-      "linkedin_posts": 154,
+      "linkedin_posts": 155,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
-      "xpress_jobs": 56
+      "xpress_jobs": 57
     },
     "min_match_score_threshold": 70
   },
@@ -1118,6 +1118,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539547653399810048",
+      "external_id": "7539547653399810048",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Edwin Rajadurai (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/edwin-rajadurai-82602b25a_full-stack-developer-apply-on-job-activity-7539547653399810048-13tb",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gKWexjBc\n👤 Posted by: Edwin Rajadurai\n\n---\n🚀 Full Stack Developer – 50 Openings\n\n💰 $65 – $120/hour\n\n🌎 Remote Opportunity | Global Talent\n\nAre you an experienced Full Stack Developer with expertise in modern frontend and backend technologies? Here's an opportunity to showcase your development skills, build scalable applications, and work on challenging software projects.\n\nPosition Highlights:\n🔹 Job Title: Full Stack Developer\n🔹 Openings: 50\n🔹 Compensation: $65 – $120 per hour\n🔹 Required Skills: Node.js, TypeScript, React + 9 additional skills\n🔹 Hiring Platform: micro1\n\nKey Technical Skills:\n✅ Node.js – Backend development\n✅ TypeScript – Strong programming fundamentals\n✅ React – Modern frontend development\n✅ Full stack application development\n✅ Frontend and backend integration\n✅ API development and integration\n✅ Database management\n✅ Building scalable and responsive applications\n\nWho Should Apply?\n✔️ Experienced Full Stack Developers\n✔️ Frontend and backend engineers\n✔️ Professionals proficient in JavaScript-based technologies\n✔️ Developers with experience building modern web applications\n✔️ Software engineers with strong problem-solving skills\n\nWhy Explore This Opportunity?\n✨ Competitive compensation of $65–$120 per hour.\n✨ 50 available openings.\n✨ Opportunity to demonstrate your technical expertise.\n✨ International professional opportunities.\n\n📢 If you have strong full stack development experience, explore the requirements and apply today!\n\n👉 Apply Now:\nhttps://lnkd.in/gKWexjBc\n\n#FullStackDeveloper #NodeJS #TypeScript #ReactJS #WebDevelopment #SoftwareDeveloper #FrontendDeveloper #BackendDeveloper #FullStackJobs #RemoteJobs #RemoteWork #WorkFromAnywhere #ITJobs #TechJobs #ProgrammingJobs #DeveloperJobs #GlobalHiring #HiringNow #micro1",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-18",
+      "discovered_at": "2026-12-23T05:45:00.746751",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Edwin Rajadurai (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Edwin Rajadurai (LinkedIn Post) for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10344,6 +10383,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_366139",
+      "external_id": "366139",
+      "source": "xpress_jobs",
+      "title": "Software Engineer Abap Developer Lanka Tiles Plc",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/366139/software-engineer-abap-developer-lanka-tiles-plc",
+      "description": "Vacancy on Xpress.jobs: Software Engineer Abap Developer Lanka Tiles Plc. Apply directly at https://xpress.jobs/jobs/view/366139/software-engineer-abap-developer-lanka-tiles-plc.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-23T05:45:02.574590",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Abap Developer Lanka Tiles Plc",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Software Engineer Abap Developer Lanka Tiles Plc. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
