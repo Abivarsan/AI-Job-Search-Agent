@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T13:32:12.439793Z",
+    "generated_at": "2026-12-23T20:33:36.981954Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 844
+    "total_count": 850
   },
   "stats": {
-    "total_jobs": 844,
-    "evaluated_jobs": 844,
-    "high_matches": 844,
+    "total_jobs": 850,
+    "evaluated_jobs": 850,
+    "high_matches": 850,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 155,
-      "linkedin_guest": 337,
-      "linkedin_posts": 155,
+      "linkedin_guest": 341,
+      "linkedin_posts": 157,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1118,6 +1118,159 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539889602954739712",
+      "external_id": "7539889602954739712",
+      "source": "linkedin_posts",
+      "title": "Associate Forward Deployed Engineer (aFDE)",
+      "company": "Part-Time Work From Home Jobs | Remote & Generative AI Evaluator Roles",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/remote-wfh-jobs-work-from-home-jobs-remote-careers_fullyremote-remotejobs-forwarddeployedengineer-activity-7539889602954739712-GxKw",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gTvhqH5y\n👤 Posted by: Part-Time Work From Home Jobs | Remote & Generative AI Evaluator Roles\n\n---\n📢 HIRING: Associate Forward Deployed Engineer (aFDE) | FULLY REMOTE\n\nSoftware engineers and technical specialists familiar with client-facing integrations and deployment cycles can explore this opportunity. This Fully Remote Associate Forward Deployed Engineer (aFDE) position integrates technical problem-solving with direct implementation work.\n\nProfessionals in this role will collaborate closely with users and engineering teams to deploy software solutions, troubleshoot complex technical blockers, and ensure smooth system integrations. \n\nThis position suits technical practitioners with strong coding fundamentals, debugging skills, and a background in working across engineering and operational domains. \n\nInterested in this fully remote position? Review the complete requirements and application details here:\nhttps://lnkd.in/gTvhqH5y\n\n#FullyRemote #RemoteJobs #ForwardDeployedEngineer #SoftwareEngineer #TechJobs #SystemIntegration #SoftwareEngineering",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-19",
+      "discovered_at": "2026-12-23T20:33:33.286300",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Forward Deployed Engineer (aFDE)",
+          "Company: Part-Time Work From Home Jobs | Remote & Generative AI Evaluator Roles"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Part-Time Work From Home Jobs | Remote & Generative AI Evaluator Roles for Associate Forward Deployed Engineer (aFDE). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539889491096797184",
+      "external_id": "7539889491096797184",
+      "source": "linkedin_posts",
+      "title": "Associate Forward Deployed Engineer (aFDE)",
+      "company": "Part-Time Remote Writing Jobs | Work From Home, Freelance Writer, Editor & Generative AI Evaluato",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/writing-work-from-home-part-time_fullyremote-remotejobs-forwarddeployedengineer-activity-7539889491096797184-yFO6",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gTvhqH5y\n👤 Posted by: Part-Time Remote Writing Jobs | Work From Home, Freelance Writer, Editor & Generative AI Evaluato\n\n---\n📢 HIRING: Associate Forward Deployed Engineer (aFDE) | FULLY REMOTE\n\nSoftware engineers and technical specialists familiar with client-facing integrations and deployment cycles can explore this opportunity. This Fully Remote Associate Forward Deployed Engineer (aFDE) position integrates technical problem-solving with direct implementation work.\n\nProfessionals in this role will collaborate closely with users and engineering teams to deploy software solutions, troubleshoot complex technical blockers, and ensure smooth system integrations. \n\nThis position suits technical practitioners with strong coding fundamentals, debugging skills, and a background in working across engineering and operational domains. \n\nInterested in this fully remote position? Review the complete requirements and application details here:\nhttps://lnkd.in/gTvhqH5y\n\n#FullyRemote #RemoteJobs #ForwardDeployedEngineer #SoftwareEngineer #TechJobs #SystemIntegration #SoftwareEngineering",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-19",
+      "discovered_at": "2026-12-23T20:33:31.293324",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Forward Deployed Engineer (aFDE)",
+          "Company: Part-Time Remote Writing Jobs | Work From Home, Freelance Writer, Editor & Generative AI Evaluato"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Part-Time Remote Writing Jobs | Work From Home, Freelance Writer, Editor & Generative AI Evaluato for Associate Forward Deployed Engineer (aFDE). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4473074174",
+      "external_id": "4473074174",
+      "source": "linkedin_guest",
+      "title": "JavaScript Engineer",
+      "company": "SME Careers",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/javascript-engineer-at-sme-careers-4473074174",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-23T20:33:13.947659",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: JavaScript Engineer",
+          "Company: SME Careers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SME Careers for JavaScript Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505964316",
+      "external_id": "4505964316",
+      "source": "linkedin_guest",
+      "title": "Full Stack Developer",
+      "company": "Umbrella Connect U.K. - Highly Trained Virtual Personal Assistants",
+      "location": "Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/full-stack-developer-at-umbrella-connect-u-k-highly-trained-virtual-personal-assistants-4505964316",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-23T20:33:08.119159",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          ".Net",
+          "Java",
+          "React",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          "Asp.Net Core",
+          "Asp.Net Core Web Api"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Umbrella Connect U.K. - Highly Trained Virtual Personal Assistants"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Umbrella Connect U.K. - Highly Trained Virtual Personal Assistants for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10383,6 +10536,78 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4487865554",
+      "external_id": "4487865554",
+      "source": "linkedin_guest",
+      "title": "Community Engineer (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487865554",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-23T20:33:25.407380",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Community Engineer (multiple roles and seniority levels)",
+          "Company: Canonical"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Canonical for Community Engineer (multiple roles and seniority levels). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505984221",
+      "external_id": "4505984221",
+      "source": "linkedin_guest",
+      "title": "Databricks Data Engineer",
+      "company": "Bridge BSS Talent",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/databricks-data-engineer-at-bridge-bss-talent-4505984221",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-23T20:33:19.821026",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Databricks Data Engineer",
+          "Company: Bridge BSS Talent"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bridge BSS Talent for Databricks Data Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
