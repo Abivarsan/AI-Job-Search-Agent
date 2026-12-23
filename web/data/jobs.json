@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T05:45:05.883461Z",
+    "generated_at": "2026-12-23T13:32:12.439793Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 841
+    "total_count": 844
   },
   "stats": {
-    "total_jobs": 841,
-    "evaluated_jobs": 841,
-    "high_matches": 841,
+    "total_jobs": 844,
+    "evaluated_jobs": 844,
+    "high_matches": 844,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 155,
-      "linkedin_guest": 334,
+      "linkedin_guest": 337,
       "linkedin_posts": 155,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
@@ -10383,6 +10383,115 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505486730",
+      "external_id": "4505486730",
+      "source": "linkedin_guest",
+      "title": "Java & Kotlin Developer – Spring Framework - Remote Work | REF#303384",
+      "company": "BairesDev",
+      "location": "Cajamarca, Peru",
+      "workplace_type": "Remote",
+      "apply_url": "https://pe.linkedin.com/jobs/view/java-kotlin-developer-%E2%80%93-spring-framework-remote-work-ref%23303384-at-bairesdev-4505486730",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "13 hours ago",
+      "discovered_at": "2026-12-23T13:32:04.710764",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Java & Kotlin Developer – Spring Framework - Remote Work | REF#303384",
+          "Company: BairesDev"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at BairesDev for Java & Kotlin Developer – Spring Framework - Remote Work | REF#303384. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505927686",
+      "external_id": "4505927686",
+      "source": "linkedin_guest",
+      "title": "ZeBu Emulation Product Engineering internship",
+      "company": "Synopsys Inc",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/zebu-emulation-product-engineering-internship-at-synopsys-inc-4505927686",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-23T13:31:59.284117",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: ZeBu Emulation Product Engineering internship",
+          "Company: Synopsys Inc"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Synopsys Inc for ZeBu Emulation Product Engineering internship. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504660994",
+      "external_id": "4504660994",
+      "source": "linkedin_guest",
+      "title": "Platform & Middleware Engineering Intern | Middleware Engineering Intern",
+      "company": "South Asian Technologies (Pvt) Ltd.",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/platform-middleware-engineering-intern-middleware-engineering-intern-at-south-asian-technologies-pvt-ltd-4504660994",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-23T13:31:53.894378",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Platform & Middleware Engineering Intern | Middleware Engineering Intern",
+          "Company: South Asian Technologies (Pvt) Ltd."
+        ],
+        "concerns": [],
+        "summary": "Opportunities at South Asian Technologies (Pvt) Ltd. for Platform & Middleware Engineering Intern | Middleware Engineering Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
