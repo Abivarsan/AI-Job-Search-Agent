@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T10:03:20.901860Z",
+    "generated_at": "2026-12-24T18:37:36.644289Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 854
+    "total_count": 857
   },
   "stats": {
-    "total_jobs": 854,
-    "evaluated_jobs": 854,
-    "high_matches": 854,
+    "total_jobs": 857,
+    "evaluated_jobs": 857,
+    "high_matches": 857,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 156,
-      "linkedin_guest": 344,
+      "linkedin_guest": 347,
       "linkedin_posts": 157,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
@@ -1118,6 +1118,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4496924660",
+      "external_id": "4496924660",
+      "source": "linkedin_guest",
+      "title": "AI Automation Developer (Remote | Sri Lanka)",
+      "company": "magentIQ",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-automation-developer-remote-sri-lanka-at-magentiq-4496924660",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-24T18:37:29.277956",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Automation Developer (Remote | Sri Lanka)",
+          "Company: magentIQ"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at magentIQ for AI Automation Developer (Remote | Sri Lanka). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10573,6 +10612,79 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4506177050",
+      "external_id": "4506177050",
+      "source": "linkedin_guest",
+      "title": "R&D Engineer",
+      "company": "Synopsys Inc",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/r-d-engineer-at-synopsys-inc-4506177050",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "6 hours ago",
+      "discovered_at": "2026-12-24T18:37:23.334851",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: R&D Engineer",
+          "Company: Synopsys Inc"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Synopsys Inc for R&D Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4487868395",
+      "external_id": "4487868395",
+      "source": "linkedin_guest",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487868395",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-24T18:37:17.312507",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+          "Company: Canonical"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Canonical for Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
