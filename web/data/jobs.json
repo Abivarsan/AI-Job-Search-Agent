@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T01:19:11.396354Z",
+    "generated_at": "2026-12-24T10:03:20.901860Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 851
+    "total_count": 854
   },
   "stats": {
-    "total_jobs": 851,
-    "evaluated_jobs": 851,
-    "high_matches": 851,
+    "total_jobs": 854,
+    "evaluated_jobs": 854,
+    "high_matches": 854,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 155,
-      "linkedin_guest": 342,
+      "itpro_lk": 156,
+      "linkedin_guest": 344,
       "linkedin_posts": 157,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
@@ -1118,6 +1118,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16221",
+      "external_id": "16221",
+      "source": "itpro_lk",
+      "title": "Junior Software Engineer – Backend Development",
+      "company": "Sri Lankan Tech Company",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://itpro.lk/job/16221/junior-software-engineer-backend-development-at-zecureright-pty-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Junior Software Engineer – Backend Development at Sri Lankan Tech Company (Remote).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-24T10:03:17.184640",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Junior Software Engineer – Backend Development",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Junior Software Engineer – Backend Development. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10536,6 +10573,79 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4504963581",
+      "external_id": "4504963581",
+      "source": "linkedin_guest",
+      "title": "VAPT Engineer",
+      "company": "Scybers",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/vapt-engineer-at-scybers-4504963581",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-24T10:03:11.521848",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: VAPT Engineer",
+          "Company: Scybers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Scybers for VAPT Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4506131592",
+      "external_id": "4506131592",
+      "source": "linkedin_guest",
+      "title": "AI Engineer",
+      "company": "H2O.ai",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-engineer-at-h2o-ai-4506131592",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-24T10:03:05.493947",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Engineer",
+          "Company: H2O.ai"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at H2O.ai for AI Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
