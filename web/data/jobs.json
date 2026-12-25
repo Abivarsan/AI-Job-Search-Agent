@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T01:13:04.602400Z",
+    "generated_at": "2026-12-25T10:09:52.485384Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 857
+    "total_count": 858
   },
   "stats": {
-    "total_jobs": 857,
-    "evaluated_jobs": 857,
-    "high_matches": 857,
+    "total_jobs": 858,
+    "evaluated_jobs": 858,
+    "high_matches": 858,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 156,
       "linkedin_guest": 347,
-      "linkedin_posts": 157,
+      "linkedin_posts": 158,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -24,6 +24,44 @@
     "min_match_score_threshold": 70
   },
   "jobs": [
+    {
+      "id": "lipost_7540277079481909248",
+      "external_id": "7540277079481909248",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Entry Level",
+      "company": "SHILPA GOSH",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/shilpa-gosh_remotejobs-freshershiring-softwareengineer-activity-7540277079481909248-FcOx",
+      "description": "📩 Apply / Contact Email: hiring@talentjobora.com\n🔗 Direct Link in Post: https://rb.gy/egb3ab\n👤 Posted by: SHILPA GOSH\n\n---\n🚀 REMOTE HIRING | SOFTWARE ENGINEER – FRESHERS\n\n🏢 Company: Sadhana IT Solutions\n💼 Position: Software Engineer – Entry Level\n🌍 Work Mode: Remote (India) / Pune\n🎓 Experience: Freshers\n📌 Employment: Full-Time\n\nRequired Skills:\n\n- Java / Python / JavaScript\n- Basic Data Structures & Algorithms\n- Database fundamentals\n- React / Node.js knowledge (Bonus)\n- Good problem-solving skills\n\nEligibility:\n\n- MCA / BE / B.Tech / M.Tech or equivalent.\n- Coding projects or internship experience preferred.\n\nWhat You'll Do:\n\n- Develop web applications.\n- Build frontend and backend features.\n- Work with experienced engineers.\n- Learn modern technologies.\n\n📩 How to Apply:\n\nSend your updated resume to:\n\n\nSubject: Software Engineer – Fresher\n\n📢 Share with your friends who are searching for remote IT jobs!\n📌 Apply here : https://rb.gy/egb3ab\nsend resume on hiring@talentjobora.com\nFollow  for daily hiring updates.\n\n#RemoteJobs #FreshersHiring #SoftwareEngineer #WorkFromHome #ITJobs #SoftwareDeveloper #IndiaJobs",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-20",
+      "discovered_at": "2026-12-25T10:09:48.751106",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 95,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Entry Level",
+          "Company: SHILPA GOSH"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SHILPA GOSH for Software Engineer Entry Level. Relevant for candidates with Python/Full Stack background."
+      }
+    },
     {
       "id": "li_4505436597",
       "external_id": "4505436597",
