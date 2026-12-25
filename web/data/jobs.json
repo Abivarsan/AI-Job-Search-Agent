@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T10:09:52.485384Z",
+    "generated_at": "2026-12-25T18:38:37.571751Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 858
+    "total_count": 859
   },
   "stats": {
-    "total_jobs": 858,
-    "evaluated_jobs": 858,
-    "high_matches": 858,
+    "total_jobs": 859,
+    "evaluated_jobs": 859,
+    "high_matches": 859,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 156,
       "linkedin_guest": 347,
-      "linkedin_posts": 158,
+      "linkedin_posts": 159,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -10650,6 +10650,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538684783661527041",
+      "external_id": "7538684783661527041",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Backend (100 openings)",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Fully remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_hiring-backenddeveloper-softwareengineer-share-7538684783661527041-p9a_",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nWe're hiring: Software Engineer, Backend 💻\nBackend engineers: get paid to build the coding challenges that test frontier AI.\n🔹 Role: Software Engineer, Backend (100 openings)\n🔹 Pay: $50-$100/hr, project-based (paid per approved task)\n🔹 Location: Fully remote\n🔹 Type: Contractor, ~15 hrs/week\n🔹 Skills: hands-on expertise in at least one of Python, Java, Rust, Go, C++ or TypeScript\n🔹 No prior AI experience needed\nYou'll: create realistic coding tasks from real repositories (subtle bugs, new features, refactoring, performance work), build reproducible environments, and write reference solutions with verifiers.\nHiring fast: the listing says roles are typically filled within 48 hours.\n\n👉 Apply here: link in the first comment 👇\nKnow a backend engineer who'd be a fit? Tag them. ♻️\n\n#Hiring #BackendDeveloper #SoftwareEngineer #Python #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-15",
+      "discovered_at": "2026-12-25T18:38:34.119604",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Backend (100 openings)",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Software Engineer Backend (100 openings). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
