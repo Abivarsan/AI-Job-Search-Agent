@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:36:59.732488Z",
+    "generated_at": "2026-12-26T21:39:13.331075Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 863
+    "total_count": 864
   },
   "stats": {
-    "total_jobs": 863,
-    "evaluated_jobs": 863,
-    "high_matches": 863,
+    "total_jobs": 864,
+    "evaluated_jobs": 864,
+    "high_matches": 864,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 156,
       "linkedin_guest": 347,
-      "linkedin_posts": 162,
+      "linkedin_posts": 163,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1156,6 +1156,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7537474764228141057",
+      "external_id": "7537474764228141057",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developers",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Remote, worldwide",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_fullstackdeveloper-webdevelopment-reactjs-share-7537474764228141057-tq57",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nHiring: Full Stack Developers | Remote | $65–$120/hr\nAre you a Full Stack Developer who can work across frontend and backend systems? Put your development skills to work on an AI research project focused on improving next-generation AI systems.\nmicro1 is looking for developers who can apply real-world engineering judgment to evaluate AI-generated outputs and workflows.\n💻 What you’ll do\nApply your full-stack expertise to AI research and evaluation tasks.\nReview AI-generated code and technical outputs for accuracy, quality, and usability.\nWork with Claude, Google Workspace, Microsoft Office, and Claude Cowork.\nProvide structured feedback to help improve AI model performance.\n🎯 What you need\nA bachelor's degree or higher in Computer Science, Software Engineering, IT, or a related field.\nHands-on experience in both frontend and backend development.\nFamiliarity with JavaScript, TypeScript, Python, or Go.\nExperience with frameworks and tools such as React, Angular, Node.js, REST APIs, and databases.\nPractical experience using Claude, Google Workspace, Microsoft Office, and Claude Cowork.\nAn active paid Microsoft 365 subscription, including Word, Excel, and PowerPoint.\n💰 Pay: $65–$120/hour\n🌍 Location: Remote, worldwide\n📄 Type: Contractor | Flexible, ad hoc tasks\n✨ No previous AI training experience is required. Developers with 1+ year of hands-on full-stack experience are encouraged to explore this opportunity.\n⚠️ Task availability depends on research needs, so consistent work is not guaranteed.\nKnow a Full Stack Developer who would be a great fit? Share this post or tag them in the comments! 🤝\n\nInterested? Apply through the link in the first comment! 👇\n\n#FullStackDeveloper #WebDevelopment #ReactJS #NodeJS #TypeScript #SoftwareEngineering #AIJobs #RemoteWork #DeveloperJobs",
+      "experience_level": "Junior (1-2 Years)",
+      "posted_date": "2026-12-12",
+      "discovered_at": "2026-12-26T21:39:09.122718",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developers",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Full Stack Developers. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
