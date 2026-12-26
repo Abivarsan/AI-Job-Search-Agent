@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T18:38:37.571751Z",
+    "generated_at": "2026-12-26T01:02:14.525663Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 859
+    "total_count": 860
   },
   "stats": {
-    "total_jobs": 859,
-    "evaluated_jobs": 859,
-    "high_matches": 859,
+    "total_jobs": 860,
+    "evaluated_jobs": 860,
+    "high_matches": 860,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 156,
       "linkedin_guest": 347,
-      "linkedin_posts": 159,
+      "linkedin_posts": 160,
       "rooster_jobs": 20,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1156,6 +1156,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539692576883249152",
+      "external_id": "7539692576883249152",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Rawan Soliman (LinkedIn Post)",
+      "location": "Remote, global",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/rawan-soliman-15b75a237_hiring-softwareengineer-devops-activity-7539692576883249152-uBK1",
+      "description": "👤 Posted by: Rawan Soliman\n\n---\nNo AI experience needed. Just strong engineering. 💻\nWe're hiring 10 Senior Software Engineers to build the environments that test how well AI solves real engineering problems.\n🔹 Pay: $80-$120/hr, paid per accepted task\n🔹 Location: Remote, global\n🔹 Type: Contractor, ~15 hrs/week\n🔹 Skills: Python, C++, Java, Go, TypeScript or Rust, plus solid debugging, refactoring and performance experience\nYour job: create reproducible RL environments with golden reference solutions, built around real DevOps, CI/CD and debugging workflows (git, docker, gdb and more).\nProcess: screening questions, a ~30-minute AI interview, a technical assessment (tentative), then a hiring manager review.\nOnly 10 spots, and the listing says roles are typically filled within 48 hours.\n\n👉 Apply here: link in the first comment 👇\nKnow a senior engineer? Tag them. ♻️\n\n#Hiring #SoftwareEngineer #DevOps #CICD #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-18",
+      "discovered_at": "2026-12-26T01:02:10.500889",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Rawan Soliman (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Rawan Soliman (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
