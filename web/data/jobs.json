@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T01:02:14.525663Z",
+    "generated_at": "2026-12-26T09:41:08.840366Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 860
+    "total_count": 861
   },
   "stats": {
-    "total_jobs": 860,
-    "evaluated_jobs": 860,
-    "high_matches": 860,
+    "total_jobs": 861,
+    "evaluated_jobs": 861,
+    "high_matches": 861,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -17,7 +17,7 @@
       "itpro_lk": 156,
       "linkedin_guest": 347,
       "linkedin_posts": 160,
-      "rooster_jobs": 20,
+      "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
     },
@@ -1156,6 +1156,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "rooster_520324",
+      "external_id": "520324",
+      "source": "rooster_jobs",
+      "title": "Growth Marketing Associate (AI-native)",
+      "company": "Sri Lankan Company",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://rooster.jobs/jobs/520324",
+      "description": "**Hi, we're Brickmakr**\n\nWe turn your photo into a custom brick set in minutes, then post you the bricks and step-by-step instructions. We ship to 60+ countries, and we're looking for someone AI-pilled to help us grow. See what we make at [brickmakr.com](https://brickmakr.com/).\n\n**The role**\n\nGreat content starts with knowing the market. You'll dig into who buys, why they buy and where the next opportunity is, then turn that into content and partnerships that grow the business.\n\nYou'll start on a full-time contract (around 40 hours a week), and we hope to bring you on as a permanent employee as the business scales. The role is mostly work from home, and we'll meet in person occasionally. Being in Colombo is preferred, but not a must.\n\n**What you'll do**\n\n- **Research and growth:** study the market, customers, competitors and trends, and find new ways for us to grow\n- **Organic content:** script, film and edit videos with hooks that stop the scroll, built to go viral and turn viewers into customers\n- **Micro-influencers:** plan our collab strategy, find the right creators and run the partnerships\n- **Leads:** follow up with interested customers and close the sale\n- **Customer service:** handle a small number of daily messages, and reply promptly\n\n**You'll fit right in if you**\n\n- Use AI in everything you do, and know when it's got it wrong\n- Speak fluent English\n- Understand what makes a hook work, what goes viral and what makes people buy\n- Have great design taste, with a real eye for aesthetics and branding\n- Love figuring out how a market works\n- Are confident talking to customers and creators\n\n**What you'll get**\n\n- A camera and a laptop to work with\n- LKR 100,000 a month\n- The option to progress as the business scales\n\n**How to apply**\n\nApply here on Rooster with your CV, and include a link in it to one piece of content you have created.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-26T09:41:05.138516",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Growth Marketing Associate (AI-native)",
+          "Company: Sri Lankan Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Company for Growth Marketing Associate (AI-native). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
