@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T09:41:08.840366Z",
+    "generated_at": "2026-12-26T17:36:59.732488Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 861
+    "total_count": 863
   },
   "stats": {
-    "total_jobs": 861,
-    "evaluated_jobs": 861,
-    "high_matches": 861,
+    "total_jobs": 863,
+    "evaluated_jobs": 863,
+    "high_matches": 863,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 156,
       "linkedin_guest": 347,
-      "linkedin_posts": 160,
+      "linkedin_posts": 162,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1156,6 +1156,84 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7540857654710280192",
+      "external_id": "7540857654710280192",
+      "source": "linkedin_posts",
+      "title": "Remote Full Stack Developer",
+      "company": "Ahmed Amer (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/ahmed-amer-94510687_hiring-remotejobs-fullstack-activity-7540857654710280192-t6gv",
+      "description": "👤 Posted by: Ahmed Amer\n\n---\nWe are hiring: Remote Full Stack Developer\n💰 Competitive pay | 🌍 Remote contract, 10–40 hrs/week | 🇺🇸 US-based candidates only\nWe are looking for full-stack engineers to create and refine full-stack solutions for AI model training and evaluation.\nWhat you'll do:\n• Curate code examples, build solutions and correct code across Python and JavaScript (React, Node.js)\n• Evaluate and refine AI-generated code across backend and frontend for efficiency, scalability and reliability\n• Build agents that verify code quality and identify error patterns across full-stack applications\n• Design verification mechanisms that automatically check solutions to software engineering tasks\nWhat you need:\n✅ 3+ years of software engineering experience\n✅ Strong full-stack expertise in Python and JavaScript (React, Node.js)\n✅ Experience deploying scalable, production-grade software\n✅ Deep understanding of software architecture, debugging and code review\n✅ Excellent written and spoken English\n✅ Flexible engagement, 10–40 hrs/week (1-month contract to start)\nApply link in the first comment 👇\n#Hiring #RemoteJobs #FullStack #Python #JavaScript #AI",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-21",
+      "discovered_at": "2026-12-26T17:36:55.833251",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Remote Full Stack Developer",
+          "Company: Ahmed Amer (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Ahmed Amer (LinkedIn Post) for Remote Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7539183290973347840",
+      "external_id": "7539183290973347840",
+      "source": "linkedin_posts",
+      "title": "Intern Software Engineer",
+      "company": "Sisenco Digital",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/hiring-fullstackdeveloper-internship-share-7539183290973347840-l9ZK",
+      "description": "📩 Apply / Contact Email: careers@sisencodigital.com\n👤 Posted by: Sisenco Digital\n\n---\nSoftware Engineer Intern\nSisenco Digital \nKottawa, Sri Lanka \nFull-Time Internship | On-Site\ncareers@sisencodigital.com\n\nRole Description\n• We are looking for a Software Engineer Intern who is passionate about modern web development and building intuitive user interfaces.\n• You will work closely with experienced engineers and contribute to both frontend and backend development tasks.\n• This is a full-time, on-site internship position based at our office in Kottawa, Colombo.\n\nKey Responsibilities\n\nFrontend & UI/UX Development\n• Assist in building responsive and user-friendly interfaces using modern frontend frameworks.\n• Support the implementation of UI designs and product requirements into working frontend components.\n\nBackend & Integration\n• Design scalable backend architectures, implementing clean service-layer structures\n• Work with SQL and NoSQL databases, optimizing database queries and improving backend performance.\n• Gain exposure to deploying and running applications in containerized environments.\n\nAI & Machine Learning\n• Work with structured and unstructured datasets for AI/ML model development and experimentation.\n• Assist in data collection, cleaning, preprocessing, annotation, and preparation for model training.\n• Gain hands-on experience in training, fine-tuning, and evaluating machine learning and deep learning models.\n• Assist in integrating AI/ML models into backend services and real-world applications.\n\n\nQualifications\n• Bachelor’s degree in Computer Science, IT, or equivalent practical experience.\n• Basic understanding of JavaScript or TypeScript.\n• Familiarity with React.js (Next.js is a plus).\n• Understanding of basic frontend development concepts and component-based architecture.\n• Familiarity with Git version control (GitHub/GitLab).\n• Basic knowledge of Node.js or Python backend frameworks (FastAPI/Django) is a plus.\n• Basic understanding of SQL or NoSQL databases.\n• Strong willingness to learn, problem-solving mindset, and good teamwork skills.\n\nWhat We Offer\nExposure to modern software architecture and AI-driven product development.\nHands-on experience working on real-world software products.\nMentorship from experienced engineers and product leaders.\nFast learning environment with strong technical growth opportunities.\nOpportunity to convert to a full-time role based on performance.\n\nWho Should Apply\nThis role is ideal for students or recent graduates who enjoy building user interfaces, learning modern technologies, and contributing to real product development.\n\n#Hiring #FullStackDeveloper #Internship #TechCareers",
+      "experience_level": "Internship / Trainee",
+      "posted_date": "2026-12-17",
+      "discovered_at": "2026-12-26T17:36:53.542435",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Intern Software Engineer",
+          "Company: Sisenco Digital"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sisenco Digital for Intern Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
