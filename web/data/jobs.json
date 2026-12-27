@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T05:24:12.544339Z",
+    "generated_at": "2026-12-27T12:59:52.650178Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 864
+    "total_count": 869
   },
   "stats": {
-    "total_jobs": 864,
-    "evaluated_jobs": 864,
-    "high_matches": 864,
+    "total_jobs": 869,
+    "evaluated_jobs": 869,
+    "high_matches": 869,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 156,
-      "linkedin_guest": 347,
-      "linkedin_posts": 163,
+      "linkedin_guest": 349,
+      "linkedin_posts": 166,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1156,6 +1156,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7540432399059566592",
+      "external_id": "7540432399059566592",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "GlobalHire",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/globalhire-careers_softwareengineer-remotejobs-healthcaretech-activity-7540432399059566592-_tGq",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gt9VssQS\n👤 Posted by: GlobalHire\n\n---\nCarrot is Hiring\nJob Title: Software Engineer\nCompany: Carrot\nLocation: Remote (Anywhere)\nEmployment Type: Full-Time\nCategory: Software Engineering\nJob Description\nCarrot, a leading global fertility and family care platform, is seeking a Software Engineer to drive product and platform outcomes in a high-autonomy healthcare technology environment. The role involves designing, building, deploying, monitoring, and continuously improving software solutions while taking end-to-end ownership of reliability, observability, and incident response. The ideal candidate will leverage AI-assisted development tools such as Codex or Claude Code to deliver scalable, reliable, and impactful technology solutions.\nKey Requirements\n- 2+ years of software engineering experience with a track record of leading initiatives end to end.\n- Strong proficiency in AI-assisted development tools such as Codex or Claude Code.\n- Solid technical fundamentals in C#/.NET, TypeScript, React, SQL, and distributed systems.\n- Experience with cloud infrastructure (Azure and/or AWS) and operating production systems.\n- Strong understanding of system reliability, observability, incident response, and healthcare technology is a plus.\nApplication Deadline: 10 January 2027\nApply Now:\nOfficial Application Link: https://lnkd.in/gt9VssQS\n#SoftwareEngineer #RemoteJobs #HealthcareTech #DotNet #React",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-20",
+      "discovered_at": "2026-12-27T12:59:47.275346",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "React",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: GlobalHire"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at GlobalHire for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10842,6 +10881,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7534240913754226688",
+      "external_id": "7534240913754226688",
+      "source": "linkedin_posts",
+      "title": "Full-Stack Software Engineer",
+      "company": "QA SIN FILTROS",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://es.linkedin.com/posts/qa-sin-filtros_fullstack-fullstackdeveloper-softwareengineer-activity-7534240913754226688-o0ve",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/e9FSyeDx, https://t.me/RemoteJobsTI\n👤 Posted by: QA SIN FILTROS\n\n---\nNUEVA OPORTUNIDAD | FULL-STACK SOFTWARE ENGINEER\n\n🌍 100 % REMOTO | GLOBAL\n⏰ 15 HORAS SEMANALES APROX.\n📄 CONTRACTOR | HORARIO FLEXIBLE\n🤖 SOFTWARE ENGINEERING & AI TRAINING\n\n¿Tienes experiencia desarrollando aplicaciones Full-Stack y resolviendo problemas complejos de ingeniería de software?\n\nSe buscan profesionales con experiencia real tanto en Frontend como en Backend para participar en un proyecto de entrenamiento de sistemas avanzados de Inteligencia Artificial.\n\n ¿CUÁL SERÁ TU MISIÓN?\n\nCrear, resolver, revisar y validar desafíos técnicos de ingeniería de software que permitan mejorar las capacidades de los modelos de IA.\n\n🛠️ RESPONSABILIDADES\n\n✅ Desarrollar, modificar y depurar aplicaciones Frontend y Backend.\n✅ Implementar funcionalidades, servicios, APIs y modelos de datos.\n✅ Analizar flujos de información entre aplicaciones, servicios y bases de datos.\n✅ Trabajar con repositorios y arquitecturas desconocidas.\n✅ Diagnosticar problemas de autenticación, persistencia, networking y despliegue.\n✅ Evaluar y mejorar código en diferentes lenguajes de programación.\n✅ Adaptar implementaciones entre distintos lenguajes.\n✅ Validar código generado por IA.\n✅ Evaluar la seguridad, rendimiento, calidad y mantenibilidad del software.\n\n👤 REQUISITOS PRINCIPALES\n\n🔹 Experiencia profesional desarrollando aplicaciones Full-Stack en producción.\n🔹 Experiencia práctica tanto en Frontend como en Backend.\n🔹 Dominio de múltiples lenguajes de programación.\n🔹 Conocimientos sólidos de APIs, bases de datos e integración de servicios.\n🔹 Experiencia en arquitectura de software.\n🔹 Capacidad para trabajar con código desconocido.\n🔹 Excelentes habilidades de debugging y resolución de problemas.\n\n⭐ PERFILES QUE PODRÍAN ENCAJAR\n\n• Full-Stack Software Engineer.\n• Senior Software Developer.\n• Software Architect.\n• SDET con experiencia real en desarrollo Full-Stack.\n• Technical Lead.\n• Software Engineer.\n\n💼 CONDICIONES\n\n🌍 Remoto global.\n📄 Contractor.\n⏰ Aproximadamente 15 horas semanales.\n📅 Horario flexible, incluyendo fines de semana si lo deseas.\n💰 Remuneración por tarea aprobada.\n📋 Mínimo de entregas semanales.\n\n📋 PROCESO DE SELECCIÓN\n\n1️⃣ Solicitud y preguntas de screening.\n2️⃣ Entrevista con IA (30 minutos aproximadamente).\n3️⃣ Evaluación técnica, si se requiere.\n4️⃣ Revisión por el Hiring Manager.\n\n🔗 ¿TE INTERESA?\n\n👉 https://lnkd.in/e9FSyeDx \n\n¿Conoces a algún profesional Full-Stack que pueda encajar? ¡Compártele esta oportunidad!\n\n━━━━━━━━━━━━━━━━━━\n\n📲 ¿BUSCAS MÁS OPORTUNIDADES LABORALES EN TECNOLOGÍA?\n\nÚnete a Remote Jobs TI y descubre oportunidades profesionales \n\n👉 https://t.me/RemoteJobsTI\n\n#FullStack #FullStackDeveloper #SoftwareEngineer #Frontend #Backend #SoftwareArchitecture #SDET #AITraining #ArtificialIntelligence #RemoteJobs #Freelance #TechJobs #Hiring",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-03",
+      "discovered_at": "2026-12-27T12:59:49.050052",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full-Stack Software Engineer",
+          "Company: QA SIN FILTROS"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at QA SIN FILTROS for Full-Stack Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538812344349638656",
+      "external_id": "7538812344349638656",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Sowmya Sriram (LinkedIn Post)",
+      "location": "Fully Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/sowmya-s_hiring-backenddeveloper-softwareengineer-share-7538812344349638656-Woz-",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/giupbuZR\n👤 Posted by: Sowmya Sriram\n\n---\n#Hiring Software Engineer - Backend (Global Remote)\nAre you a hands-on software engineer who enjoys solving complex coding challenges, debugging real-world systems, and optimizing code?\nAn exciting opportunity is open for experienced engineers to contribute to next-generation AI development through practical software engineering challenges.\n\nWhat you'll work on:\n🔹 Build challenging coding problems using real-world repositories.\n🔹 Identify and resolve complex bugs.\n🔹 Develop non-trivial features and refactor existing codebases.\n🔹 Optimize performance and improve code quality.\n🔹 Create reproducible coding environments and automated verifiers.\n🔹 Develop reference solutions for engineering tasks.\n\nWho can apply?\nEngineers with strong hands-on expertise in at least one of these languages:\nPython | Java | Rust | Go | C++ | TypeScript\n\nOpportunity Details:\nCompensation: $50–$100/hour equivalent\nLocation: Fully Remote – Worldwide\nCommitment: Approximately 15 hours/week\nEngagement: Project-based contract\nPayment: Per approved task\nTime per task: 5 hours for trainers / 1.5 hours for reviewers\n\nPrevious AI experience is NOT required. Strong software engineering fundamentals and practical coding experience are what matter.\n\nApplication Process:\nApply → Screening Questions → AI Interview → Profile Review → Onboarding.\nShortlisted profiles will be considered for Hiring Manager review.\n⚡ Applications are being reviewed on an urgent basis, with onboarding expected to begin quickly.\n🔗 Apply here: https://lnkd.in/giupbuZR\n\n#BackendDeveloper #SoftwareEngineer #PythonDeveloper #JavaDeveloper #RustDeveloper #GoLang #Cpp #TypeScript #RemoteJobs #GlobalHiring #AIEngineering #SoftwareDevelopment #CodingJobs #TechJobs #WorkFromAnywhere",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-16",
+      "discovered_at": "2026-12-27T12:59:45.500625",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "Typescript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Sowmya Sriram (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sowmya Sriram (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505500846",
+      "external_id": "4505500846",
+      "source": "linkedin_guest",
+      "title": "Network Engineer Intern",
+      "company": "Shift Solutions Ltd",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/network-engineer-intern-at-shift-solutions-ltd-4505500846",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-27T12:59:40.398554",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Network Engineer Intern",
+          "Company: Shift Solutions Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Shift Solutions Ltd for Network Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505511406",
+      "external_id": "4505511406",
+      "source": "linkedin_guest",
+      "title": "Cybersecurity Engineer Intern",
+      "company": "Shift Solutions Ltd",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/cybersecurity-engineer-intern-at-shift-solutions-ltd-4505511406",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "7 hours ago",
+      "discovered_at": "2026-12-27T12:59:35.099837",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Cybersecurity Engineer Intern",
+          "Company: Shift Solutions Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Shift Solutions Ltd for Cybersecurity Engineer Intern. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
