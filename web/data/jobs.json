@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T00:52:19.663525Z",
+    "generated_at": "2026-12-28T11:08:19.108697Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 869
+    "total_count": 871
   },
   "stats": {
-    "total_jobs": 869,
-    "evaluated_jobs": 869,
-    "high_matches": 869,
+    "total_jobs": 871,
+    "evaluated_jobs": 871,
+    "high_matches": 871,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 156,
-      "linkedin_guest": 349,
+      "itpro_lk": 157,
+      "linkedin_guest": 350,
       "linkedin_posts": 166,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
@@ -1156,6 +1156,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505575315",
+      "external_id": "4505575315",
+      "source": "linkedin_guest",
+      "title": "Associate Consultant – Enterprise Networking",
+      "company": "KBSL Information Technologies Limited",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/associate-consultant-%E2%80%93-enterprise-networking-at-kbsl-information-technologies-limited-4505575315",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "15 minutes ago",
+      "discovered_at": "2026-12-28T11:08:08.618533",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Consultant – Enterprise Networking",
+          "Company: KBSL Information Technologies Limited"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at KBSL Information Technologies Limited for Associate Consultant – Enterprise Networking. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10881,6 +10918,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16238",
+      "external_id": "16238",
+      "source": "itpro_lk",
+      "title": "Software Development Internship",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16238/software-development-internship-at-raxwo-pvt-ltd/",
+      "description": "Software engineering opening on ITPro.lk: Software Development Internship at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-28T11:08:15.192130",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Development Internship",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Development Internship. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
