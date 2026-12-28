@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T11:08:19.108697Z",
+    "generated_at": "2026-12-28T22:17:07.284833Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 871
+    "total_count": 873
   },
   "stats": {
-    "total_jobs": 871,
-    "evaluated_jobs": 871,
-    "high_matches": 871,
+    "total_jobs": 873,
+    "evaluated_jobs": 873,
+    "high_matches": 873,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 157,
+      "itpro_lk": 158,
       "linkedin_guest": 350,
-      "linkedin_posts": 166,
+      "linkedin_posts": 167,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -10918,6 +10918,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16245",
+      "external_id": "16245",
+      "source": "itpro_lk",
+      "title": "Software Engineer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16245/software-engineer-intern-at-softedgelab/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-28T22:17:03.729328",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7541778391516069888",
+      "external_id": "7541778391516069888",
+      "source": "linkedin_posts",
+      "title": "Freelance Full Stack Developer (MERN / MEAN) Remote",
+      "company": "Er.Palak Batra (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/er-palak-batra-718b31302_hiring-fullstackdeveloper-mernstack-activity-7541778391516069888-cpdh",
+      "description": "👤 Posted by: Er.Palak Batra\n\n---\nWe’re Hiring: Freelance Full Stack Developer (MERN / MEAN) – Remote!\n\nHello everyone!\n\nWe are currently looking for a skilled Full Stack Developer with 2–3 years of experience in MERN or MEAN Stack development, along with mandatory AWS experience, to join us on a remote freelance basis.\n\nRequirements:\n2–3 years of hands-on experience in MERN Stack (MongoDB, Express.js, React.js, Node.js) or MEAN Stack (MongoDB, Express.js, Angular, Node.js).\n\nStrong proficiency in frontend and backend development.\nMandatory hands-on experience with AWS services and cloud deployment.\nExperience building, integrating and maintaining REST APIs.\nGood understanding of database design, authentication and application security.\nExperience deploying, managing and optimizing scalable web applications.\nAbility to write clean, maintainable and efficient code.\nStrong problem-solving skills and ability to work independently.\nAbility to meet project deadlines and collaborate remotely.\n\nWork Mode: Remote\nJob Type: Freelance\nExperience Required: 2–3 Years\nTechnical Requirement: MERN / MEAN + AWS (Mandatory)\n\nIf you're interested and have relevant experience, feel free to DM me directly with your updated resume, GitHub profile, portfolio and details of your previous projects.\nExperienced freelance developers are welcome to connect!\n\nFollow Er.Palak Batra for more updates and professional opportunities.\n#Hiring #FullStackDeveloper #MERNStack #MEANStack #AWS #NodeJS #ReactJS #Angular #MongoDB #FreelanceOpportunity #RemoteJobs #SoftwareDeveloper #WebDevelopment #CloudComputing",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-24",
+      "discovered_at": "2026-12-28T22:17:01.721855",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Freelance Full Stack Developer (MERN / MEAN) Remote",
+          "Company: Er.Palak Batra (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Er.Palak Batra (LinkedIn Post) for Freelance Full Stack Developer (MERN / MEAN) Remote. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
