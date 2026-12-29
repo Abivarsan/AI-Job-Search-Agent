@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T17:05:27.486137Z",
+    "generated_at": "2026-12-29T23:24:33.309926Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 878
+    "total_count": 883
   },
   "stats": {
-    "total_jobs": 878,
-    "evaluated_jobs": 878,
-    "high_matches": 878,
+    "total_jobs": 883,
+    "evaluated_jobs": 883,
+    "high_matches": 883,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,10 +16,10 @@
     "source_breakdown": {
       "itpro_lk": 159,
       "linkedin_guest": 353,
-      "linkedin_posts": 168,
+      "linkedin_posts": 169,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
-      "xpress_jobs": 57
+      "xpress_jobs": 61
     },
     "min_match_score_threshold": 70
   },
@@ -1156,6 +1156,45 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7541125760141668352",
+      "external_id": "7541125760141668352",
+      "source": "linkedin_posts",
+      "title": "Software Engineer",
+      "company": "Gautam Mishra (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/gautam-mishra-565238267_hiring-softwareengineer-fullstackdeveloper-activity-7541125760141668352-Zf1A",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gymcXQrH\n👤 Posted by: Gautam Mishra\n\n---\n🚀 High-Paying Remote Software Engineering Opportunity!\nmicro1 is hiring a Software Engineer – Product Engineering 🌎\n💰 Compensation: $200K–$300K/year (listed range)\n🏡 Work Mode: Fully Remote\n👨‍💻 Openings: 1\nKey Skills:\n• JavaScript / TypeScript\n• React & Node.js\n• AI-Native Engineering\n• Backend Architecture & Scalability\n• End-to-End Product Ownership\nLooking for experienced engineers who love building products from scratch, leveraging AI tools, and scaling high-growth startup products.\n🔗 Apply here: https://lnkd.in/gymcXQrH\nKnow someone who fits? Tag them or share this opportunity! 🚀\n#Hiring #SoftwareEngineer #FullStackDeveloper #RemoteJobs #JavaScript #TypeScript #React #NodeJS #AIEngineering #micro1",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-22",
+      "discovered_at": "2026-12-29T23:24:20.655391",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: Gautam Mishra (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Gautam Mishra (LinkedIn Post) for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10960,6 +10999,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_367489",
+      "external_id": "367489",
+      "source": "xpress_jobs",
+      "title": "Web Developer Wordpress Specialist Jaffna Sukan Foods",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/367489/web-developer-wordpress-specialist-jaffna-sukan-foods",
+      "description": "Vacancy on Xpress.jobs: Web Developer Wordpress Specialist Jaffna Sukan Foods. Apply directly at https://xpress.jobs/jobs/view/367489/web-developer-wordpress-specialist-jaffna-sukan-foods.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-29T23:24:29.928261",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Web Developer Wordpress Specialist Jaffna Sukan Foods",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Web Developer Wordpress Specialist Jaffna Sukan Foods. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_367679",
+      "external_id": "367679",
+      "source": "xpress_jobs",
+      "title": "Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/367679/technical-officer-nugegoda-ripoma-property-developers-pvt-ltd",
+      "description": "Vacancy on Xpress.jobs: Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd. Apply directly at https://xpress.jobs/jobs/view/367679/technical-officer-nugegoda-ripoma-property-developers-pvt-ltd.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-29T23:24:27.966848",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Technical Officer Nugegoda Ripoma Property Developers Pvt Ltd. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_367178",
+      "external_id": "367178",
+      "source": "xpress_jobs",
+      "title": "Sales Officers Male One Realty Developers",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/367178/sales-officers-male-one-realty-developers",
+      "description": "Vacancy on Xpress.jobs: Sales Officers Male One Realty Developers. Apply directly at https://xpress.jobs/jobs/view/367178/sales-officers-male-one-realty-developers.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-29T23:24:25.998263",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Sales Officers Male One Realty Developers",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Sales Officers Male One Realty Developers. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "xpress_367561",
+      "external_id": "367561",
+      "source": "xpress_jobs",
+      "title": "Assistant Professor Department Of Software Engineering Faculty Of Comp",
+      "company": "Sri Lankan Employer (via XpressJobs)",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://xpress.jobs/jobs/view/367561/assistant-professor-department-of-software-engineering-faculty-of-computing-sri-lanka-institute-of-information-technology-sliit",
+      "description": "Vacancy on Xpress.jobs: Assistant Professor Department Of Software Engineering Faculty Of Computing Sri Lanka Institute Of Information Technology Sliit. Apply directly at https://xpress.jobs/jobs/view/367561/assistant-professor-department-of-software-engineering-faculty-of-computing-sri-lanka-institute-of-information-technology-sliit.",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-29T23:24:22.722729",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Assistant Professor Department Of Software Engineering Faculty Of Comp",
+          "Company: Sri Lankan Employer (via XpressJobs)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Employer (via XpressJobs) for Assistant Professor Department Of Software Engineering Faculty Of Comp. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
