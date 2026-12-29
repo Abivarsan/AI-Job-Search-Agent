@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T06:53:29.792613Z",
+    "generated_at": "2026-12-29T17:05:27.486137Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 876
+    "total_count": 878
   },
   "stats": {
-    "total_jobs": 876,
-    "evaluated_jobs": 876,
-    "high_matches": 876,
+    "total_jobs": 878,
+    "evaluated_jobs": 878,
+    "high_matches": 878,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 158,
-      "linkedin_guest": 352,
+      "itpro_lk": 159,
+      "linkedin_guest": 353,
       "linkedin_posts": 168,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
@@ -10960,6 +10960,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16257",
+      "external_id": "16257",
+      "source": "itpro_lk",
+      "title": "Full Stack Developer Intern",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16257/full-stack-developer-intern-at-qliqqi/",
+      "description": "Software engineering opening on ITPro.lk: Full Stack Developer Intern at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-29T17:05:24.162409",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer Intern",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Full Stack Developer Intern. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4475549335",
+      "external_id": "4475549335",
+      "source": "linkedin_guest",
+      "title": "SQL Engineer",
+      "company": "SME Careers",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/sql-engineer-at-sme-careers-4475549335",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-29T17:05:18.687327",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: SQL Engineer",
+          "Company: SME Careers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SME Careers for SQL Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
