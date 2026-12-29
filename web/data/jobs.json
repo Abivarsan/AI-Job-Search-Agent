@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T22:17:07.284833Z",
+    "generated_at": "2026-12-29T06:53:29.792613Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 873
+    "total_count": 876
   },
   "stats": {
-    "total_jobs": 873,
-    "evaluated_jobs": 873,
-    "high_matches": 873,
+    "total_jobs": 876,
+    "evaluated_jobs": 876,
+    "high_matches": 876,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 158,
-      "linkedin_guest": 350,
-      "linkedin_posts": 167,
+      "linkedin_guest": 352,
+      "linkedin_posts": 168,
       "rooster_jobs": 21,
       "topjobs_lk": 120,
       "xpress_jobs": 57
@@ -1156,6 +1156,48 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7542277362470686720",
+      "external_id": "7542277362470686720",
+      "source": "linkedin_posts",
+      "title": "Full Stack AI Developer (Remote)",
+      "company": "Bolzano India",
+      "location": "Location",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/bolzano-india_hiring-fullstackdeveloper-aideveloper-activity-7542277362470686720-fXPC",
+      "description": "📩 Apply / Contact Email: india.hr@bolzanogroup.com\n👤 Posted by: Bolzano India\n\n---\n​🚀 We’re Hiring: Full Stack AI Developer (Remote)\n\n​Bolzano Group is looking for a talented Full Stack AI Developer to join our team and help build intelligent, next-generation applications.  \n\n​If you thrive at the intersection of solid full-stack engineering and cutting-edge artificial intelligence, we’d love to hear from you!\n\n​What we’re looking for:\n1. ​Strong experience in software development using .NET/C#, Java, Python, JavaScript/TypeScript, React, or Node.js\n2. ​Solid understanding of SQL, REST APIs, Git, and CI/CD\n3. ​Hands-on knowledge of Generative AI, LLMs, Machine Learning concepts, and AI APIs/frameworks.\n4. ​Experience building or integrating AI-powered applications into real-world products.\n\n​📍 Location: Remote  \n\n​📩 How to apply: Send your CV directly to india.hr@bolzanogroup.com  \n\n​Know someone who would be a great fit? Tag them in the comments or share this post with your network! 👇\n​#Hiring #FullStackDeveloper #AIDeveloper #GenerativeAI #RemoteJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-25",
+      "discovered_at": "2026-12-29T06:53:25.609865",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "C#",
+          ".Net",
+          "Java",
+          "React",
+          "Typescript",
+          "Javascript",
+          "Git"
+        ],
+        "missing_skills": [
+          "Asp.Net Core",
+          "Asp.Net Core Web Api",
+          "Entity Framework Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack AI Developer (Remote)",
+          "Company: Bolzano India"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bolzano India for Full Stack AI Developer (Remote). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10918,6 +10960,80 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505048688",
+      "external_id": "4505048688",
+      "source": "linkedin_guest",
+      "title": "Software Engineer | $240-$280/hr Remote",
+      "company": "Remotefolio",
+      "location": "Sri Lanka",
+      "workplace_type": "Remote",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-%24240-%24280-hr-remote-at-remotefolio-4505048688",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-29T06:53:19.696135",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer | $240-$280/hr Remote",
+          "Company: Remotefolio"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Remotefolio for Software Engineer | $240-$280/hr Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4505858088",
+      "external_id": "4505858088",
+      "source": "linkedin_guest",
+      "title": "AI/ML Engineer",
+      "company": "BrewStackLabs",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-ml-engineer-at-brewstacklabs-4505858088",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "16 minutes ago",
+      "discovered_at": "2026-12-29T06:53:13.385079",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI/ML Engineer",
+          "Company: BrewStackLabs"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at BrewStackLabs for AI/ML Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
