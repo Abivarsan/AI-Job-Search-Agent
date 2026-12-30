@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T05:56:19.744792Z",
+    "generated_at": "2026-12-30T14:00:29.978630Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 890
+    "total_count": 894
   },
   "stats": {
-    "total_jobs": 890,
-    "evaluated_jobs": 890,
-    "high_matches": 890,
+    "total_jobs": 894,
+    "evaluated_jobs": 894,
+    "high_matches": 894,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 159,
-      "linkedin_guest": 356,
-      "linkedin_posts": 170,
+      "itpro_lk": 160,
+      "linkedin_guest": 358,
+      "linkedin_posts": 171,
       "rooster_jobs": 21,
       "topjobs_lk": 123,
       "xpress_jobs": 61
@@ -11074,6 +11074,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16273",
+      "external_id": "16273",
+      "source": "itpro_lk",
+      "title": "Software Developer – ERP & Microsoft Power Platform",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16273/software-developer-erp-microsoft-power-platform-at-finlays-colombo-limited/",
+      "description": "Software engineering opening on ITPro.lk: Software Developer – ERP & Microsoft Power Platform at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-30T14:00:26.278490",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Developer – ERP & Microsoft Power Platform",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Developer – ERP & Microsoft Power Platform. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7541087622912385024",
+      "external_id": "7541087622912385024",
+      "source": "linkedin_posts",
+      "title": "Software Engineer Product Engineering",
+      "company": "Part-Time Evaluator AI Jobs | Remote, WFH & Flexible Roles, Including Generative AI Evaluator",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/micro1-remote-jobs_fullyremote-remotejobs-softwareengineer-activity-7541087622912385024-uXxZ",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gjGv5H-u\n👤 Posted by: Part-Time Evaluator AI Jobs | Remote, WFH & Flexible Roles, Including Generative AI Evaluator\n\n---\n📢 HIRING: Software Engineer, Product Engineering | FULLY REMOTE\nProduct engineers and software development professionals looking for a fully remote opportunity may find this role a strong match for their technical background. This position focuses on building and scaling modern product features within a collaborative software engineering environment.\n\nEngineers in this role will design, develop, and maintain robust product systems, collaborate across teams to ship high-quality features, write clean and maintainable code, and optimize application performance for users worldwide.\n\nIdeal candidates bring a solid foundation in software development, proven experience in product engineering, strong coding capabilities, and the ability to solve complex technical challenges independently in a work-from-anywhere setting.\n\nQualified professionals can review the complete job description, requirements, and application details here: https://lnkd.in/gjGv5H-u\n\n#FullyRemote #RemoteJobs #SoftwareEngineer #ProductEngineering #SoftwareDevelopment #TechJobs #Engineering",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-22",
+      "discovered_at": "2026-12-30T14:00:24.249081",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer Product Engineering",
+          "Company: Part-Time Evaluator AI Jobs | Remote, WFH & Flexible Roles, Including Generative AI Evaluator"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Part-Time Evaluator AI Jobs | Remote, WFH & Flexible Roles, Including Generative AI Evaluator for Software Engineer Product Engineering. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4475552188",
+      "external_id": "4475552188",
+      "source": "linkedin_guest",
+      "title": "Swift Engineer",
+      "company": "SME Careers",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/swift-engineer-at-sme-careers-4475552188",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-30T14:00:13.048936",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Swift Engineer",
+          "Company: SME Careers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SME Careers for Swift Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4507352495",
+      "external_id": "4507352495",
+      "source": "linkedin_guest",
+      "title": "AI-Powered Full Stack Application Developer",
+      "company": "CAREER141",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/ai-powered-full-stack-application-developer-at-career141-4507352495",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "5 hours ago",
+      "discovered_at": "2026-12-30T14:00:07.184072",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI-Powered Full Stack Application Developer",
+          "Company: CAREER141"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at CAREER141 for AI-Powered Full Stack Application Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
