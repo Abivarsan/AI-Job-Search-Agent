@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T23:24:33.309926Z",
+    "generated_at": "2026-12-30T05:56:19.744792Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 883
+    "total_count": 890
   },
   "stats": {
-    "total_jobs": 883,
-    "evaluated_jobs": 883,
-    "high_matches": 883,
+    "total_jobs": 890,
+    "evaluated_jobs": 890,
+    "high_matches": 890,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 159,
-      "linkedin_guest": 353,
-      "linkedin_posts": 169,
+      "linkedin_guest": 356,
+      "linkedin_posts": 170,
       "rooster_jobs": 21,
-      "topjobs_lk": 120,
+      "topjobs_lk": 123,
       "xpress_jobs": 61
     },
     "min_match_score_threshold": 70
@@ -1156,6 +1156,81 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001585191",
+      "external_id": "0001585191",
+      "source": "topjobs_lk",
+      "title": "Associate Engineer/ Engineer DA & AI (1)",
+      "company": "Hirdaramani - H CONNECT (PVT) LIMITED",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=21&ac=0000000064&jc=0001585191&ec=0000000603&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Hirdaramani - H CONNECT (PVT) LIMITED. Location: Sri Lanka. Closing: Mon Jan 11 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Mon Dec 28 2026",
+      "discovered_at": "2026-12-30T05:56:16.158443",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Associate Engineer/ Engineer DA & AI (1)",
+          "Company: Hirdaramani - H CONNECT (PVT) LIMITED"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Hirdaramani - H CONNECT (PVT) LIMITED for Associate Engineer/ Engineer DA & AI (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7542236867648421888",
+      "external_id": "7542236867648421888",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Cinchis Digital India Pvt Ltd",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/cinchis-digital_hiring-fullstackdeveloper-remotejobs-activity-7542236867648421888-WhGA",
+      "description": "🔗 Direct Link in Post: https://lnkd.in/gfrUwRxJ\n👤 Posted by: Cinchis Digital India Pvt Ltd\n\n---\nWe're Hiring | Full Stack Developer\n\nCinchis is looking for a passionate Full Stack Developer to join our team and contribute to building innovative SaaS products.\n\nExperience: 1–2 Years\nWork Mode: Remote | Full-time\nMandatory Skills: React, Next.js, TypeScript, Python, FastAPI & PostgreSQL &\nshare examples of your previous work.\n\nIf you enjoy building applications and solving real-world technology challenges, we'd love to hear from you!\n\nPlease submit your application on our Linkedin job posting: https://lnkd.in/gfrUwRxJ\n\n#Hiring #FullStackDeveloper #RemoteJobs #ReactJS #Python #NextJS #FastAPI #Cinchis #ITJobs",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-25",
+      "discovered_at": "2026-12-30T05:56:09.637619",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Cinchis Digital India Pvt Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Cinchis Digital India Pvt Ltd for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
@@ -10999,6 +11074,190 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001585854",
+      "external_id": "0001585854",
+      "source": "topjobs_lk",
+      "title": "Mobile Developer - iOS (1)",
+      "company": "DirectFN",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=10&ac=0000000492&jc=0001585854&ec=0000000661&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: DirectFN. Location: Sri Lanka. Closing: Tue Jan 05 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 29 2026",
+      "discovered_at": "2026-12-30T05:56:13.566165",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Mobile Developer - iOS (1)",
+          "Company: DirectFN"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at DirectFN for Mobile Developer - iOS (1). Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001585927",
+      "external_id": "0001585927",
+      "source": "topjobs_lk",
+      "title": "AI Systems Engineer",
+      "company": "Insync Information Technologies (Pvt) Ltd",
+      "location": "Colombo 5, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=5&ac=DEFZZZ&jc=0001585927&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: Insync Information Technologies (Pvt) Ltd. Location: Colombo 5, Sri Lanka. Closing: Tue Jan 12 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Tue Dec 29 2026",
+      "discovered_at": "2026-12-30T05:56:11.602785",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI Systems Engineer",
+          "Company: Insync Information Technologies (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Insync Information Technologies (Pvt) Ltd for AI Systems Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4507323909",
+      "external_id": "4507323909",
+      "source": "linkedin_guest",
+      "title": "Databricks Data Engineer",
+      "company": "Bridge BSS Talent",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/databricks-data-engineer-at-bridge-bss-talent-4507323909",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 hours ago",
+      "discovered_at": "2026-12-30T05:56:04.129500",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Databricks Data Engineer",
+          "Company: Bridge BSS Talent"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Bridge BSS Talent for Databricks Data Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4506289569",
+      "external_id": "4506289569",
+      "source": "linkedin_guest",
+      "title": "Engineer - Cyber Security",
+      "company": "LOLC Technologies",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/engineer-cyber-security-at-lolc-technologies-4506289569",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "1 hour ago",
+      "discovered_at": "2026-12-30T05:55:58.495773",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Engineer - Cyber Security",
+          "Company: LOLC Technologies"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at LOLC Technologies for Engineer - Cyber Security. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4506289786",
+      "external_id": "4506289786",
+      "source": "linkedin_guest",
+      "title": "Internship - AI Engineer",
+      "company": "Kaizens Group",
+      "location": "Colombo District, Western Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/internship-ai-engineer-at-kaizens-group-4506289786",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2 minutes ago",
+      "discovered_at": "2026-12-30T05:55:52.040681",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Internship - AI Engineer",
+          "Company: Kaizens Group"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Kaizens Group for Internship - AI Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
