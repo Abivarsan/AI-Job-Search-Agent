@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T23:43:13.559946Z",
+    "generated_at": "2026-12-31T05:57:16.328932Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 894
+    "total_count": 895
   },
   "stats": {
-    "total_jobs": 894,
-    "evaluated_jobs": 894,
-    "high_matches": 894,
+    "total_jobs": 895,
+    "evaluated_jobs": 895,
+    "high_matches": 895,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 160,
       "linkedin_guest": 358,
-      "linkedin_posts": 171,
+      "linkedin_posts": 172,
       "rooster_jobs": 21,
       "topjobs_lk": 123,
       "xpress_jobs": 61
@@ -1156,6 +1156,44 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7542270094832418817",
+      "external_id": "7542270094832418817",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "Eman Shehzad (LinkedIn Post)",
+      "location": "Remote",
+      "workplace_type": "Remote",
+      "apply_url": "https://www.linkedin.com/posts/eman-shehzad-0a09a2316_hiring-fullstackdeveloper-remotejobs-activity-7542270094832418817-ML9V",
+      "description": "👤 Posted by: Eman Shehzad\n\n---\nWe're Hiring: Full Stack Developer | Remote | Project-Based\n\nWe're looking for a skilled Full Stack Developer to join us on remote, project-based work.\n\nRequirements:\n\nStrong experience in frontend and backend development\n\nReact.js, Next.js, Node.js, TypeScript\n\nREST APIs and database integration\n\nExperience building responsive web applications\n\nAbility to work independently and meet project deadlines\n\nGood communication and problem-solving skills\n\nWork Type: Remote\nEmployment: Project-Based / Freelance\n\nIf you're interested, send us your portfolio, GitHub profile, and CV via DM.\n\n#Hiring #FullStackDeveloper #RemoteJobs #ReactJS #NextJS #NodeJS #SoftwareDevelopment",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-25",
+      "discovered_at": "2026-12-31T05:57:11.851862",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Typescript",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: Eman Shehzad (LinkedIn Post)"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Eman Shehzad (LinkedIn Post) for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
