@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T14:17:54.990617Z",
+    "generated_at": "2026-12-31T21:18:05.887114Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 899
+    "total_count": 900
   },
   "stats": {
-    "total_jobs": 899,
-    "evaluated_jobs": 899,
-    "high_matches": 899,
+    "total_jobs": 900,
+    "evaluated_jobs": 900,
+    "high_matches": 900,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
-      "itpro_lk": 160,
+      "itpro_lk": 161,
       "linkedin_guest": 360,
       "linkedin_posts": 173,
       "rooster_jobs": 21,
@@ -1156,6 +1156,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at BairesDev for Junior Fullstack React & Node Developer - Remote Work | REF#305551. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "itpro_16290",
+      "external_id": "16290",
+      "source": "itpro_lk",
+      "title": "Software Engineering Research Intern / Associate",
+      "company": "Sri Lankan Tech Company",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://itpro.lk/job/16290/software-engineering-research-intern-associate-at-alphintra/",
+      "description": "Software engineering opening on ITPro.lk: Software Engineering Research Intern / Associate at Sri Lankan Tech Company (Colombo, Sri Lanka).",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Recent",
+      "discovered_at": "2026-12-31T21:18:02.106091",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 85,
+        "match_verdict": "STRONG_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineering Research Intern / Associate",
+          "Company: Sri Lankan Tech Company"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Sri Lankan Tech Company for Software Engineering Research Intern / Associate. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
