@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T05:57:16.328932Z",
+    "generated_at": "2026-12-31T14:17:54.990617Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 895
+    "total_count": 899
   },
   "stats": {
-    "total_jobs": 895,
-    "evaluated_jobs": 895,
-    "high_matches": 895,
+    "total_jobs": 899,
+    "evaluated_jobs": 899,
+    "high_matches": 899,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
     "interviewing_count": 0,
     "source_breakdown": {
       "itpro_lk": 160,
-      "linkedin_guest": 358,
-      "linkedin_posts": 172,
+      "linkedin_guest": 360,
+      "linkedin_posts": 173,
       "rooster_jobs": 21,
-      "topjobs_lk": 123,
+      "topjobs_lk": 124,
       "xpress_jobs": 61
     },
     "min_match_score_threshold": 70
@@ -11112,6 +11112,154 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "topjobs_0001586623",
+      "external_id": "0001586623",
+      "source": "topjobs_lk",
+      "title": "Solutions Implementation Engineer",
+      "company": "MISL Holdings (Pvt) Ltd",
+      "location": "Gampaha (Gampaha), Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.topjobs.lk/employer/JobAdvertismentServlet?rid=2&ac=DEFZZZ&jc=0001586623&ec=DEFZZZ&pg=applicant/vacancybyfunctionalarea.jsp",
+      "description": "Software opening on TopJobs.lk. Company: MISL Holdings (Pvt) Ltd. Location: Gampaha (Gampaha), Sri Lanka. Closing: Thu Jan 14 2027",
+      "experience_level": "Entry / Associate",
+      "posted_date": "Thu Dec 31 2026",
+      "discovered_at": "2026-12-31T14:17:51.517717",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Solutions Implementation Engineer",
+          "Company: MISL Holdings (Pvt) Ltd"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at MISL Holdings (Pvt) Ltd for Solutions Implementation Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7543933234426949633",
+      "external_id": "7543933234426949633",
+      "source": "linkedin_posts",
+      "title": "Full Stack Developer",
+      "company": "InTalent Asia",
+      "location": "Colombo, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/intalentasia-fullstackdeveloper-aiintegration-share-7543933234426949633-Fzks",
+      "description": "📩 Apply / Contact Email: cv@intalent.asia\n🔗 Direct Link in Post: https://lnkd.in/gwvr2PtU\n👤 Posted by: InTalent Asia\n\n---\n🚀 We’re Hiring | Full Stack Developer\n\n📍 Location: Colombo, Sri Lanka\n💻 Industry: Information Technology, Artificial Intelligence & Digital Transformation\n💼 Employment Type: Full-Time\n\nAre you a passionate Full Stack Developer with an interest in AI and emerging technologies? An exciting opportunity awaits to build intelligent business applications, integrate AI solutions, and drive digital transformation!\n\nRole Overview\n\nDesign, develop, and deploy secure, scalable business applications using modern frontend, backend, cloud, and AI technologies.\n\nKey Responsibilities\n• Develop end-to-end business applications, portals, and dashboards.\n• Build responsive frontend interfaces and scalable backend services.\n• Integrate LLMs, AI APIs, and intelligent automation.\n• Design RESTful APIs and enterprise system integrations.\n• Develop and optimize relational and NoSQL databases.\n• Implement authentication, access controls, and application security.\n• Deploy and monitor applications on cloud platforms.\n• Utilize AI-assisted coding and low-code development tools.\n• Collaborate with stakeholders to deliver digital solutions.\n\nCandidate Profile\n• Bachelor's Degree in Computer Science, Software Engineering, IT, or a related field.\n• Minimum 3 years of Full Stack or Application Development experience.\n• Proven experience developing and deploying production applications.\n• Strong frontend expertise in React.js, Vue.js, or equivalent frameworks.\n• Backend proficiency in Python, Node.js, or equivalent technologies.\n• Experience with REST APIs, SQL/NoSQL databases, and system integrations.\n• Familiarity with LLM APIs, AI integration, and AI-assisted development.\n• Hands-on experience with Azure, AWS, or GCP.\n• Knowledge of Git, application security, testing, and monitoring.\n• ERP integration and low-code experience are advantageous.\n\n📩 Ready to advance your Full Stack Development career?\n\nApply through our career portal:\n👉 https://lnkd.in/gwvr2PtU\n\nOr send your CV to cv@intalent.asia\n\n📌 Email Subject: Full Stack Developer - JTAUW686\n\n#InTalentAsia #FullStackDeveloper #AIIntegration #SoftwareDevelopment #DigitalTransformation",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-30",
+      "discovered_at": "2026-12-31T14:17:49.737155",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Full Stack Developer",
+          "Company: InTalent Asia"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at InTalent Asia for Full Stack Developer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4475537754",
+      "external_id": "4475537754",
+      "source": "linkedin_guest",
+      "title": "Python Engineer",
+      "company": "SME Careers",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/python-engineer-at-sme-careers-4475537754",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-31T14:17:43.900443",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Python Engineer",
+          "Company: SME Careers"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at SME Careers for Python Engineer. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "li_4506583008",
+      "external_id": "4506583008",
+      "source": "linkedin_guest",
+      "title": "Software Engineer",
+      "company": "LeadHint",
+      "location": "kandy, Central Province, Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://lk.linkedin.com/jobs/view/software-engineer-at-leadhint-4506583008",
+      "description": "",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "3 hours ago",
+      "discovered_at": "2026-12-31T14:17:38.815575",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "Software Engineering",
+          "Problem Solving"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: Software Engineer",
+          "Company: LeadHint"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at LeadHint for Software Engineer. Relevant for candidates with Python/Full Stack background."
       }
     },
     {
