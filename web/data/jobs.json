@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T21:18:05.887114Z",
+    "generated_at": "2027-01-01T06:24:33.924638Z",
     "app_name": "AI Job Search Agent",
     "candidate_name": "Abivarsan Ketheeswaran",
-    "total_count": 900
+    "total_count": 901
   },
   "stats": {
-    "total_jobs": 900,
-    "evaluated_jobs": 900,
-    "high_matches": 900,
+    "total_jobs": 901,
+    "evaluated_jobs": 901,
+    "high_matches": 901,
     "bookmarked_count": 0,
     "applied_count": 0,
     "omitted_count": 0,
@@ -16,7 +16,7 @@
     "source_breakdown": {
       "itpro_lk": 161,
       "linkedin_guest": 360,
-      "linkedin_posts": 173,
+      "linkedin_posts": 174,
       "rooster_jobs": 21,
       "topjobs_lk": 124,
       "xpress_jobs": 61
@@ -11149,6 +11149,43 @@
         ],
         "concerns": [],
         "summary": "Opportunities at Torentify for Full Stack Developer - Remote. Relevant for candidates with Python/Full Stack background."
+      }
+    },
+    {
+      "id": "lipost_7538504424286130176",
+      "external_id": "7538504424286130176",
+      "source": "linkedin_posts",
+      "title": "AI FULL STACK DEVELOPER (Sri Lankan Nationality only)",
+      "company": "Talentbridge",
+      "location": "Sri Lanka",
+      "workplace_type": "On-site",
+      "apply_url": "https://www.linkedin.com/posts/mohamed-aman-54636431b_hiring-aifullstackdeveloper-softwareengineering-activity-7538504424286130176-vzH6",
+      "description": "📩 Apply / Contact Email: aman@talentbridge.lk\n👤 Posted by: Mohamed Aman\n\n---\n🚀 WE ARE HIRING | AI FULL STACK DEVELOPER (Sri Lankan Nationality only)\n\nAre you passionate about building innovative applications and working with emerging AI technologies? Here's an exciting opportunity to take your software development career to the next level!\n\nKey Responsibilities:\n- Develop end-to-end business applications, portals, and dashboards.\n- Integrate AI, LLMs, and automation into business applications.\n- Develop APIs and integrate enterprise systems and ERP platforms.\n- Build prototypes using AI-assisted coding and low-code tools.\n- Handle secure coding, testing, cloud deployment, and monitoring.\n\nRequirements:\n- Degree in Computer Science, Software Engineering, IT, or a related field.\n- Minimum 3 years of full-stack development experience, with applications delivered to production.\n- Experience with React or Vue.js and Python or Node.js.\n- Knowledge of SQL/NoSQL databases, REST APIs, and cloud platforms such as Azure or AWS.\n- Familiarity with LLM APIs, AI-assisted development tools, and Git.\n\n📍 Location: 157/A, Brandiyawatte Road, Wellampitiya.\n\n📩 Interested candidates can share their CVs:\n\nEmail: aman@talentbridge.lk  \nContact / WhatsApp: 076 565 7125\n\nTalent Bridge\nThe Right Talent. The Right Direction.\n\n#Hiring #AIFullStackDeveloper #SoftwareEngineering #AIJobs #TalentBridge",
+      "experience_level": "Associate / Entry Level",
+      "posted_date": "2026-12-15",
+      "discovered_at": "2027-01-01T06:24:29.448779",
+      "status": "NOTIFIED",
+      "user_status": "NEW",
+      "user_notes": "",
+      "evaluation": {
+        "match_score": 75,
+        "match_verdict": "MODERATE_MATCH",
+        "experience_fit": "Suitable for entry to associate software engineers.",
+        "matching_skills": [
+          "React",
+          "Git"
+        ],
+        "missing_skills": [
+          "C#",
+          ".Net",
+          "Asp.Net Core"
+        ],
+        "pros": [
+          "Target role match: AI FULL STACK DEVELOPER (Sri Lankan Nationality only)",
+          "Company: Talentbridge"
+        ],
+        "concerns": [],
+        "summary": "Opportunities at Talentbridge for AI FULL STACK DEVELOPER (Sri Lankan Nationality only). Relevant for candidates with Python/Full Stack background."
       }
     },
     {
